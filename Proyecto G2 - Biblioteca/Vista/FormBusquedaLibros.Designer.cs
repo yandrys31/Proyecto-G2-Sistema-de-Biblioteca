@@ -69,7 +69,7 @@
             grpFiltros.Controls.Add(btnCerrar);
             grpFiltros.Location = new Point(15, 15);
             grpFiltros.Name = "grpFiltros";
-            grpFiltros.Size = new Size(760, 170);
+            grpFiltros.Size = new Size(1171, 170);
             grpFiltros.TabIndex = 0;
             grpFiltros.TabStop = false;
             grpFiltros.Text = "Filtros de búsqueda";
@@ -79,7 +79,7 @@
             lblCategoria.AutoSize = true;
             lblCategoria.Location = new Point(20, 38);
             lblCategoria.Name = "lblCategoria";
-            lblCategoria.Size = new Size(68, 19);
+            lblCategoria.Size = new Size(84, 23);
             lblCategoria.TabIndex = 0;
             lblCategoria.Text = "Categoría";
             // 
@@ -89,7 +89,7 @@
             cboCategoria.FormattingEnabled = true;
             cboCategoria.Location = new Point(130, 35);
             cboCategoria.Name = "cboCategoria";
-            cboCategoria.Size = new Size(230, 25);
+            cboCategoria.Size = new Size(230, 31);
             cboCategoria.TabIndex = 1;
             // 
             // lblCriterio
@@ -97,7 +97,7 @@
             lblCriterio.AutoSize = true;
             lblCriterio.Location = new Point(20, 85);
             lblCriterio.Name = "lblCriterio";
-            lblCriterio.Size = new Size(54, 19);
+            lblCriterio.Size = new Size(66, 23);
             lblCriterio.TabIndex = 2;
             lblCriterio.Text = "Criterio";
             // 
@@ -105,7 +105,7 @@
             // 
             txtCriterio.Location = new Point(130, 82);
             txtCriterio.Name = "txtCriterio";
-            txtCriterio.Size = new Size(230, 25);
+            txtCriterio.Size = new Size(230, 30);
             txtCriterio.TabIndex = 3;
             // 
             // chkSoloDisponibles
@@ -113,7 +113,7 @@
             chkSoloDisponibles.AutoSize = true;
             chkSoloDisponibles.Location = new Point(130, 127);
             chkSoloDisponibles.Name = "chkSoloDisponibles";
-            chkSoloDisponibles.Size = new Size(126, 23);
+            chkSoloDisponibles.Size = new Size(155, 27);
             chkSoloDisponibles.TabIndex = 4;
             chkSoloDisponibles.Text = "Solo disponibles";
             chkSoloDisponibles.UseVisualStyleBackColor = true;
@@ -136,7 +136,7 @@
             rdoPorTitulo.Checked = true;
             rdoPorTitulo.Location = new Point(15, 30);
             rdoPorTitulo.Name = "rdoPorTitulo";
-            rdoPorTitulo.Size = new Size(61, 23);
+            rdoPorTitulo.Size = new Size(74, 27);
             rdoPorTitulo.TabIndex = 0;
             rdoPorTitulo.TabStop = true;
             rdoPorTitulo.Text = "Título";
@@ -147,7 +147,7 @@
             rdoPorAutor.AutoSize = true;
             rdoPorAutor.Location = new Point(125, 30);
             rdoPorAutor.Name = "rdoPorAutor";
-            rdoPorAutor.Size = new Size(62, 23);
+            rdoPorAutor.Size = new Size(74, 27);
             rdoPorAutor.TabIndex = 1;
             rdoPorAutor.Text = "Autor";
             rdoPorAutor.UseVisualStyleBackColor = true;
@@ -157,7 +157,7 @@
             rdoPorIsbn.AutoSize = true;
             rdoPorIsbn.Location = new Point(235, 30);
             rdoPorIsbn.Name = "rdoPorIsbn";
-            rdoPorIsbn.Size = new Size(56, 23);
+            rdoPorIsbn.Size = new Size(68, 27);
             rdoPorIsbn.TabIndex = 2;
             rdoPorIsbn.Text = "ISBN";
             rdoPorIsbn.UseVisualStyleBackColor = true;
@@ -196,7 +196,7 @@
             grpResultados.Location = new Point(15, 195);
             grpResultados.Name = "grpResultados";
             grpResultados.Padding = new Padding(10);
-            grpResultados.Size = new Size(760, 295);
+            grpResultados.Size = new Size(1171, 600);
             grpResultados.TabIndex = 1;
             grpResultados.TabStop = false;
             grpResultados.Text = "Resultados";
@@ -209,25 +209,29 @@
             dgvResultados.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvResultados.Columns.AddRange(new DataGridViewColumn[] { colIsbn, colTitulo, colAutor, colCategoria, colDisponible });
             dgvResultados.Dock = DockStyle.Fill;
-            dgvResultados.Location = new Point(10, 28);
+            dgvResultados.Location = new Point(10, 33);
             dgvResultados.MultiSelect = false;
             dgvResultados.Name = "dgvResultados";
             dgvResultados.ReadOnly = true;
             dgvResultados.RowHeadersVisible = false;
+            dgvResultados.RowHeadersWidth = 51;
             dgvResultados.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvResultados.Size = new Size(740, 257);
+            dgvResultados.Size = new Size(1151, 557);
             dgvResultados.TabIndex = 0;
             // 
             // colIsbn
             // 
             colIsbn.HeaderText = "ISBN";
+            colIsbn.MinimumWidth = 6;
             colIsbn.Name = "colIsbn";
             colIsbn.ReadOnly = true;
+            colIsbn.Width = 125;
             // 
             // colTitulo
             // 
             colTitulo.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
             colTitulo.HeaderText = "Título";
+            colTitulo.MinimumWidth = 6;
             colTitulo.Name = "colTitulo";
             colTitulo.ReadOnly = true;
             // 
@@ -235,18 +239,22 @@
             // 
             colAutor.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
             colAutor.HeaderText = "Autor";
+            colAutor.MinimumWidth = 6;
             colAutor.Name = "colAutor";
             colAutor.ReadOnly = true;
             // 
             // colCategoria
             // 
             colCategoria.HeaderText = "Categoría";
+            colCategoria.MinimumWidth = 6;
             colCategoria.Name = "colCategoria";
             colCategoria.ReadOnly = true;
+            colCategoria.Width = 125;
             // 
             // colDisponible
             // 
             colDisponible.HeaderText = "Disponible";
+            colDisponible.MinimumWidth = 6;
             colDisponible.Name = "colDisponible";
             colDisponible.ReadOnly = true;
             colDisponible.Width = 90;
@@ -255,17 +263,17 @@
             // 
             lblTotalResultados.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             lblTotalResultados.AutoSize = true;
-            lblTotalResultados.Location = new Point(15, 502);
+            lblTotalResultados.Location = new Point(15, 807);
             lblTotalResultados.Name = "lblTotalResultados";
-            lblTotalResultados.Size = new Size(120, 19);
+            lblTotalResultados.Size = new Size(147, 23);
             lblTotalResultados.TabIndex = 2;
             lblTotalResultados.Text = "Total resultados: 0";
             // 
             // FormBusquedaLibros
             // 
-            AutoScaleDimensions = new SizeF(7F, 17F);
+            AutoScaleDimensions = new SizeF(9F, 23F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(790, 535);
+            ClientSize = new Size(1201, 840);
             Controls.Add(lblTotalResultados);
             Controls.Add(grpResultados);
             Controls.Add(grpFiltros);

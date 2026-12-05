@@ -94,7 +94,7 @@
             lblIsbn.AutoSize = true;
             lblIsbn.Location = new Point(40, 43);
             lblIsbn.Name = "lblIsbn";
-            lblIsbn.Size = new Size(38, 19);
+            lblIsbn.Size = new Size(47, 23);
             lblIsbn.TabIndex = 0;
             lblIsbn.Text = "ISBN";
             // 
@@ -103,7 +103,7 @@
             txtIsbn.Location = new Point(160, 40);
             txtIsbn.MaxLength = 17;
             txtIsbn.Name = "txtIsbn";
-            txtIsbn.Size = new Size(220, 25);
+            txtIsbn.Size = new Size(220, 30);
             txtIsbn.TabIndex = 1;
             // 
             // lblTitulo
@@ -111,7 +111,7 @@
             lblTitulo.AutoSize = true;
             lblTitulo.Location = new Point(40, 88);
             lblTitulo.Name = "lblTitulo";
-            lblTitulo.Size = new Size(43, 19);
+            lblTitulo.Size = new Size(53, 23);
             lblTitulo.TabIndex = 2;
             lblTitulo.Text = "Título";
             // 
@@ -119,7 +119,7 @@
             // 
             txtTitulo.Location = new Point(160, 85);
             txtTitulo.Name = "txtTitulo";
-            txtTitulo.Size = new Size(220, 25);
+            txtTitulo.Size = new Size(220, 30);
             txtTitulo.TabIndex = 3;
             // 
             // lblAutor
@@ -127,7 +127,7 @@
             lblAutor.AutoSize = true;
             lblAutor.Location = new Point(40, 133);
             lblAutor.Name = "lblAutor";
-            lblAutor.Size = new Size(44, 19);
+            lblAutor.Size = new Size(53, 23);
             lblAutor.TabIndex = 4;
             lblAutor.Text = "Autor";
             // 
@@ -137,7 +137,7 @@
             cboAutor.FormattingEnabled = true;
             cboAutor.Location = new Point(160, 130);
             cboAutor.Name = "cboAutor";
-            cboAutor.Size = new Size(220, 25);
+            cboAutor.Size = new Size(220, 31);
             cboAutor.TabIndex = 5;
             // 
             // lblCategoria
@@ -145,7 +145,7 @@
             lblCategoria.AutoSize = true;
             lblCategoria.Location = new Point(40, 178);
             lblCategoria.Name = "lblCategoria";
-            lblCategoria.Size = new Size(68, 19);
+            lblCategoria.Size = new Size(84, 23);
             lblCategoria.TabIndex = 6;
             lblCategoria.Text = "Categoría";
             // 
@@ -155,7 +155,7 @@
             cboCategoria.FormattingEnabled = true;
             cboCategoria.Location = new Point(160, 175);
             cboCategoria.Name = "cboCategoria";
-            cboCategoria.Size = new Size(220, 25);
+            cboCategoria.Size = new Size(220, 31);
             cboCategoria.TabIndex = 7;
             // 
             // lblEditorial
@@ -163,7 +163,7 @@
             lblEditorial.AutoSize = true;
             lblEditorial.Location = new Point(430, 43);
             lblEditorial.Name = "lblEditorial";
-            lblEditorial.Size = new Size(58, 19);
+            lblEditorial.Size = new Size(72, 23);
             lblEditorial.TabIndex = 8;
             lblEditorial.Text = "Editorial";
             // 
@@ -173,7 +173,7 @@
             cboEditorial.FormattingEnabled = true;
             cboEditorial.Location = new Point(560, 40);
             cboEditorial.Name = "cboEditorial";
-            cboEditorial.Size = new Size(220, 25);
+            cboEditorial.Size = new Size(220, 31);
             cboEditorial.TabIndex = 9;
             // 
             // lblFechaPublicacion
@@ -181,7 +181,7 @@
             lblFechaPublicacion.AutoSize = true;
             lblFechaPublicacion.Location = new Point(430, 88);
             lblFechaPublicacion.Name = "lblFechaPublicacion";
-            lblFechaPublicacion.Size = new Size(116, 19);
+            lblFechaPublicacion.Size = new Size(146, 23);
             lblFechaPublicacion.TabIndex = 10;
             lblFechaPublicacion.Text = "Fecha publicación";
             // 
@@ -190,7 +190,7 @@
             dtpFechaPublicacion.Format = DateTimePickerFormat.Short;
             dtpFechaPublicacion.Location = new Point(560, 85);
             dtpFechaPublicacion.Name = "dtpFechaPublicacion";
-            dtpFechaPublicacion.Size = new Size(220, 25);
+            dtpFechaPublicacion.Size = new Size(220, 30);
             dtpFechaPublicacion.TabIndex = 11;
             // 
             // lblEjemplares
@@ -198,7 +198,7 @@
             lblEjemplares.AutoSize = true;
             lblEjemplares.Location = new Point(430, 133);
             lblEjemplares.Name = "lblEjemplares";
-            lblEjemplares.Size = new Size(74, 19);
+            lblEjemplares.Size = new Size(92, 23);
             lblEjemplares.TabIndex = 12;
             lblEjemplares.Text = "Ejemplares";
             // 
@@ -207,7 +207,7 @@
             nudEjemplares.Location = new Point(560, 130);
             nudEjemplares.Maximum = new decimal(new int[] { 999, 0, 0, 0 });
             nudEjemplares.Name = "nudEjemplares";
-            nudEjemplares.Size = new Size(220, 25);
+            nudEjemplares.Size = new Size(220, 30);
             nudEjemplares.TabIndex = 13;
             // 
             // chkDisponible
@@ -215,7 +215,7 @@
             chkDisponible.AutoSize = true;
             chkDisponible.Location = new Point(560, 177);
             chkDisponible.Name = "chkDisponible";
-            chkDisponible.Size = new Size(92, 23);
+            chkDisponible.Size = new Size(112, 27);
             chkDisponible.TabIndex = 14;
             chkDisponible.Text = "Disponible";
             chkDisponible.UseVisualStyleBackColor = true;
@@ -311,20 +311,22 @@
             dgvLibros.Columns.AddRange(new DataGridViewColumn[] { colIsbn, colTitulo, colAutor, colCategoria, colEditorial, colEjemplares });
             dgvLibros.Dock = DockStyle.Fill;
             dgvLibros.EnableHeadersVisualStyles = false;
-            dgvLibros.Location = new Point(10, 28);
+            dgvLibros.Location = new Point(10, 33);
             dgvLibros.MultiSelect = false;
             dgvLibros.Name = "dgvLibros";
             dgvLibros.ReadOnly = true;
             dgvLibros.RowHeadersVisible = false;
+            dgvLibros.RowHeadersWidth = 51;
             dgvLibros.RowTemplate.Height = 28;
             dgvLibros.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvLibros.Size = new Size(800, 257);
+            dgvLibros.Size = new Size(800, 252);
             dgvLibros.TabIndex = 0;
             // 
             // colIsbn
             // 
             colIsbn.FillWeight = 20F;
             colIsbn.HeaderText = "ISBN";
+            colIsbn.MinimumWidth = 6;
             colIsbn.Name = "colIsbn";
             colIsbn.ReadOnly = true;
             // 
@@ -332,6 +334,7 @@
             // 
             colTitulo.FillWeight = 30F;
             colTitulo.HeaderText = "Título";
+            colTitulo.MinimumWidth = 6;
             colTitulo.Name = "colTitulo";
             colTitulo.ReadOnly = true;
             // 
@@ -339,6 +342,7 @@
             // 
             colAutor.FillWeight = 25F;
             colAutor.HeaderText = "Autor";
+            colAutor.MinimumWidth = 6;
             colAutor.Name = "colAutor";
             colAutor.ReadOnly = true;
             // 
@@ -346,6 +350,7 @@
             // 
             colCategoria.FillWeight = 15F;
             colCategoria.HeaderText = "Categoría";
+            colCategoria.MinimumWidth = 6;
             colCategoria.Name = "colCategoria";
             colCategoria.ReadOnly = true;
             // 
@@ -353,6 +358,7 @@
             // 
             colEditorial.FillWeight = 15F;
             colEditorial.HeaderText = "Editorial";
+            colEditorial.MinimumWidth = 6;
             colEditorial.Name = "colEditorial";
             colEditorial.ReadOnly = true;
             // 
@@ -360,6 +366,7 @@
             // 
             colEjemplares.FillWeight = 12F;
             colEjemplares.HeaderText = "Ejemplares";
+            colEjemplares.MinimumWidth = 6;
             colEjemplares.Name = "colEjemplares";
             colEjemplares.ReadOnly = true;
             // 
@@ -379,9 +386,9 @@
             // 
             // FormLibros
             // 
-            AutoScaleDimensions = new SizeF(7F, 17F);
+            AutoScaleDimensions = new SizeF(9F, 23F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1322, 770);
+            ClientSize = new Size(1201, 840);
             Controls.Add(button1);
             Controls.Add(grpListado);
             Controls.Add(btnEliminar);

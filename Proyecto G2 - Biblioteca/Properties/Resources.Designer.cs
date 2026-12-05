@@ -59,5 +59,15 @@ namespace Proyecto_G2___Yandry_Cepeda.Properties {
                 resourceCulture = value;
             }
         }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap avatar__1_ {
+            get {
+                object obj = ResourceManager.GetObject("avatar (1)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
     }
 }

@@ -63,7 +63,7 @@
             lblCedula.ForeColor = Color.FromArgb(43, 43, 43);
             lblCedula.Location = new Point(40, 45);
             lblCedula.Name = "lblCedula";
-            lblCedula.Size = new Size(92, 19);
+            lblCedula.Size = new Size(110, 23);
             lblCedula.TabIndex = 0;
             lblCedula.Text = "Cédula / DNI";
             // 
@@ -73,7 +73,7 @@
             txtCedula.ForeColor = Color.FromArgb(43, 43, 43);
             txtCedula.Location = new Point(160, 42);
             txtCedula.Name = "txtCedula";
-            txtCedula.Size = new Size(250, 25);
+            txtCedula.Size = new Size(250, 30);
             txtCedula.TabIndex = 1;
             // 
             // lblLibro
@@ -82,7 +82,7 @@
             lblLibro.ForeColor = Color.FromArgb(43, 43, 43);
             lblLibro.Location = new Point(40, 95);
             lblLibro.Name = "lblLibro";
-            lblLibro.Size = new Size(102, 19);
+            lblLibro.Size = new Size(120, 23);
             lblLibro.TabIndex = 2;
             lblLibro.Text = "Libro Prestado";
             // 
@@ -92,7 +92,7 @@
             txtLibro.ForeColor = Color.FromArgb(43, 43, 43);
             txtLibro.Location = new Point(160, 92);
             txtLibro.Name = "txtLibro";
-            txtLibro.Size = new Size(250, 25);
+            txtLibro.Size = new Size(250, 30);
             txtLibro.TabIndex = 3;
             // 
             // btnPrestar
@@ -178,51 +178,57 @@
             dgvHistorial.ColumnHeadersHeight = 32;
             dgvHistorial.Columns.AddRange(new DataGridViewColumn[] { colCedula, colLibro, colFechaPrestamo, colFechaDevolucion, colEstado });
             dgvHistorial.Dock = DockStyle.Fill;
-            dgvHistorial.Location = new Point(10, 28);
+            dgvHistorial.Location = new Point(10, 33);
             dgvHistorial.MultiSelect = false;
             dgvHistorial.Name = "dgvHistorial";
             dgvHistorial.ReadOnly = true;
             dgvHistorial.RowHeadersVisible = false;
+            dgvHistorial.RowHeadersWidth = 51;
             dgvHistorial.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvHistorial.Size = new Size(800, 312);
+            dgvHistorial.Size = new Size(800, 307);
             dgvHistorial.TabIndex = 0;
             // 
             // colCedula
             // 
             colCedula.HeaderText = "Cédula/DNI";
+            colCedula.MinimumWidth = 6;
             colCedula.Name = "colCedula";
             colCedula.ReadOnly = true;
             // 
             // colLibro
             // 
             colLibro.HeaderText = "Libro";
+            colLibro.MinimumWidth = 6;
             colLibro.Name = "colLibro";
             colLibro.ReadOnly = true;
             // 
             // colFechaPrestamo
             // 
             colFechaPrestamo.HeaderText = "Fecha Préstamo";
+            colFechaPrestamo.MinimumWidth = 6;
             colFechaPrestamo.Name = "colFechaPrestamo";
             colFechaPrestamo.ReadOnly = true;
             // 
             // colFechaDevolucion
             // 
             colFechaDevolucion.HeaderText = "Fecha Devolución";
+            colFechaDevolucion.MinimumWidth = 6;
             colFechaDevolucion.Name = "colFechaDevolucion";
             colFechaDevolucion.ReadOnly = true;
             // 
             // colEstado
             // 
             colEstado.HeaderText = "Estado";
+            colEstado.MinimumWidth = 6;
             colEstado.Name = "colEstado";
             colEstado.ReadOnly = true;
             // 
             // FormPrestamos
             // 
-            AutoScaleDimensions = new SizeF(7F, 17F);
+            AutoScaleDimensions = new SizeF(9F, 23F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(246, 241, 231);
-            ClientSize = new Size(860, 600);
+            ClientSize = new Size(1201, 840);
             Controls.Add(grpHistorial);
             Controls.Add(grpDatosPrestamo);
             Font = new Font("Segoe UI", 10F);
