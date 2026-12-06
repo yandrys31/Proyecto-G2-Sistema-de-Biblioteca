@@ -1,6 +1,6 @@
 ﻿namespace Proyecto_G2___Yandry_Cepeda.Vistas
 {
-    partial class FormLibros
+    partial class FrmLibros
     {
         /// <summary>
         /// Required designer variable.
@@ -30,7 +30,7 @@
         {
             DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormLibros));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmLibros));
             lblIsbn = new Label();
             txtIsbn = new TextBox();
             lblTitulo = new Label();

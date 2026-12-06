@@ -6,20 +6,13 @@ using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
 
-namespace Proyecto_G2___Yandry_Cepeda.Vistas
+namespace Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores
 {
-    public partial class FormPrestamos : Form
+    public partial class FrmUsuarios : Form
     {
-        public FormPrestamos()
+        public FrmUsuarios()
         {
             InitializeComponent();
         }
-
-        private void FormPrestamos_Load(object sender, EventArgs e)
-        {
-
-        }
-
-       
     }
 }

@@ -8,9 +8,9 @@ using System.Windows.Forms;
 
 namespace Proyecto_G2___Yandry_Cepeda.Vistas
 {
-    public partial class FormLibros : Form
+    public partial class FrmLibros : Form
     {
-        public FormLibros()
+        public FrmLibros()
         {
             InitializeComponent();
         }

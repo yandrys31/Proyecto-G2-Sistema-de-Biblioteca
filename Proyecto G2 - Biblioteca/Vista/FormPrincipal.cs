@@ -18,7 +18,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
         private void mnuLibrosGestion_Click(object sender, EventArgs e)
         {
 
-            FormLibros f = new FormLibros();
+            FrmLibros f = new FrmLibros();
             f.MdiParent = this;
             f.Show();
 

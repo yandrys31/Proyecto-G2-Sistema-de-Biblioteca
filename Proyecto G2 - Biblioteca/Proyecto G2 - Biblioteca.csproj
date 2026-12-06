@@ -24,4 +24,10 @@
     </EmbeddedResource>
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Vista\GestionPrestamosDevoluciones\" />
+    <Folder Include="Vista\ConsultasReportesCatalogo\" />
+    <Folder Include="Vista\GestionSancionesNotificaciones\" />
+  </ItemGroup>
+
 </Project>
