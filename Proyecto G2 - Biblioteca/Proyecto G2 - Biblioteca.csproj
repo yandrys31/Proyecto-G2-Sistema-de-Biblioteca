@@ -32,7 +32,6 @@
 
   <ItemGroup>
     <Folder Include="Vista\GestionPrestamosDevoluciones\" />
-    <Folder Include="Vista\ConsultasReportesCatalogo\" />
   </ItemGroup>
 
 </Project>
