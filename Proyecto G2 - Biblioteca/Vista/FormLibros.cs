@@ -17,6 +17,21 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
 
         private void FormLibros_Load(object sender, EventArgs e)
         {
+            RedondeoHelper.Redondear(panel2, 15);
+            RedondeoHelper.Redondear(panel3, 15);
+            RedondeoHelper.Redondear(panel4, 15);
+            RedondeoHelper.Redondear(panel5, 15);
+            RedondeoHelper.Redondear(panel6, 15);
+            RedondeoHelper.Redondear(panel7, 15);
+            RedondeoHelper.Redondear(panel8, 15);
+            RedondeoHelper.Redondear(panel9, 15);
+            RedondeoHelper.Redondear(panel11, 15);
+            RedondeoHelper.Redondear(button1, 15);
+            RedondeoHelper.Redondear(dgvLibros, 15);
+            RedondeoHelper.Redondear(btnEliminar, 15);
+            RedondeoHelper.Redondear(btnActualizar, 15);
+            RedondeoHelper.Redondear(btnConsultar, 15);
+            RedondeoHelper.Redondear(btnCrear, 15);
             // ==========================================
             // 1. FONDO DEL FORMULARIO Y CONTENEDORES
             // ==========================================
@@ -24,51 +39,15 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             this.BackColor = ColorTranslator.FromHtml("#F6F1E7");
 
             // GroupBox de Datos (Blanco)
-            grpDatosLibro.BackColor = ColorTranslator.FromHtml("#FFFFFF");
-            grpDatosLibro.ForeColor = ColorTranslator.FromHtml("#2B2B2B"); // Color del texto "Datos del libro"
 
             // GroupBox del Listado (Blanco)
-            grpListado.BackColor = ColorTranslator.FromHtml("#FFFFFF");
-            grpListado.ForeColor = ColorTranslator.FromHtml("#2B2B2B"); // Color del texto "Listado de libros"
+            
 
-            // ==========================================
-            // 2. ETIQUETAS (LABELS)
-            // ==========================================
-            // Recorremos todos los labels del GroupBox para ponerlos en color Tinta
-            foreach (Control c in grpDatosLibro.Controls)
-            {
-                if (c is Label)
-                {
-                    c.ForeColor = ColorTranslator.FromHtml("#2B2B2B");
-                }
-                // Aprovechamos para poner los TextBox y ComboBox en blanco con texto Tinta
-                if (c is TextBox || c is ComboBox || c is NumericUpDown)
-                {
-                    c.BackColor = ColorTranslator.FromHtml("#FFFFFF");
-                    c.ForeColor = ColorTranslator.FromHtml("#2B2B2B");
-                }
-            }
+
             // El checkbox también en Tinta
             chkDisponible.ForeColor = ColorTranslator.FromHtml("#2B2B2B");
 
-            // ==========================================
-            // 3. BOTONES (CREAR, CONSULTAR, ACTUALIZAR)
-            // ==========================================
-            // Botón Crear (Azul biblioteca)
-            btnCrear.BackColor = ColorTranslator.FromHtml("#1F3A5F");
-            btnCrear.ForeColor = Color.White;
 
-            // Botón Consultar (Azul biblioteca)
-            btnConsultar.BackColor = ColorTranslator.FromHtml("#1F3A5F");
-            btnConsultar.ForeColor = Color.White;
-
-            // Botón Actualizar (Azul biblioteca)
-            btnActualizar.BackColor = ColorTranslator.FromHtml("#1F3A5F");
-            btnActualizar.ForeColor = Color.White;
-
-            // Botón Eliminar (Rojo ladrillo)
-            btnEliminar.BackColor = ColorTranslator.FromHtml("#A63D40");
-            btnEliminar.ForeColor = Color.White;
 
             // ==========================================
             // 4. DATAGRIDVIEW (LA TABLA)
@@ -92,6 +71,21 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             // Celdas seleccionadas (Azul medio)
             dgvLibros.DefaultCellStyle.SelectionBackColor = ColorTranslator.FromHtml("#2F5D8C");
             dgvLibros.DefaultCellStyle.SelectionForeColor = Color.White;
+        }
+
+        private void grpDatosLibro_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnConsultar_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void dgvLibros_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
         }
     }
 }
