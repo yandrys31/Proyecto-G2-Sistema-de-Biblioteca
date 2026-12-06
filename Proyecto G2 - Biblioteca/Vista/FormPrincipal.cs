@@ -39,9 +39,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
 
         private void prestamosYDevolucionesToolStripMenuItem1_Click(object sender, EventArgs e)
         {
-            FormPrestamos frmPrestamos = new FormPrestamos();
-            frmPrestamos.MdiParent = this;
-            frmPrestamos.Show();
         }
     }
 }

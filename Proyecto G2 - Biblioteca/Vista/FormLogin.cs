@@ -17,6 +17,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista
 
         private void FormLogin_Load(object sender, EventArgs e)
         {
+            txtUsuario.Focus();
             // 1. Redondear un control específico (ej. un botón o panel)
             RedondeoHelper.Redondear(btnIngresar, 15);
             RedondeoHelper.Redondear(pictureBox2, 8);
