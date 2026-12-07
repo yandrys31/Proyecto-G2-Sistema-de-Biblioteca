@@ -20,18 +20,18 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
         private void mnuLibrosGestion_Click(object sender, EventArgs e)
         {
 
-            FrmLibros f = new FrmLibros();
-            f.MdiParent = this;
-            f.Show();
-
+            FrmLibros libros = new FrmLibros();
+            libros.MdiParent = this;
+            libros.Show();
         }
 
         private void MnuLibrosBusqueda_Click(object sender, EventArgs e)
         {
 
-            FormBusquedaLibros c = new FormBusquedaLibros();
-            c.MdiParent = this;
-            c.Show();
+            FormBusquedaLibros busqueda = new FormBusquedaLibros();
+            busqueda.MdiParent = this;
+            busqueda.Show();
+     
         }
 
         private void prestamosYDevolucionesToolStripMenuItem_Click(object sender, EventArgs e)
