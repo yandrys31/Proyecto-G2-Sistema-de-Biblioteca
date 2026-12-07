@@ -33,6 +33,8 @@
             MnuLibrosBusqueda = new ToolStripMenuItem();
             menuStrip1 = new MenuStrip();
             prestamosYDevolucionesToolStripMenuItem = new ToolStripMenuItem();
+            registrarUsuariosToolStripMenuItem = new ToolStripMenuItem();
+            gestionUsuariosToolStripMenuItem = new ToolStripMenuItem();
             prestamosYDevolucionesToolStripMenuItem1 = new ToolStripMenuItem();
             consultaYReportesToolStripMenuItem = new ToolStripMenuItem();
             consultaToolStripMenuItem = new ToolStripMenuItem();
@@ -46,20 +48,20 @@
             // 
             mnuLibros.DropDownItems.AddRange(new ToolStripItem[] { mnuLibrosGestion, MnuLibrosBusqueda });
             mnuLibros.Name = "mnuLibros";
-            mnuLibros.Size = new Size(63, 24);
+            mnuLibros.Size = new Size(51, 20);
             mnuLibros.Text = "Libros";
             // 
             // mnuLibrosGestion
             // 
             mnuLibrosGestion.Name = "mnuLibrosGestion";
-            mnuLibrosGestion.Size = new Size(222, 26);
+            mnuLibrosGestion.Size = new Size(177, 22);
             mnuLibrosGestion.Text = "Gestion de Libros";
             mnuLibrosGestion.Click += mnuLibrosGestion_Click;
             // 
             // MnuLibrosBusqueda
             // 
             MnuLibrosBusqueda.Name = "MnuLibrosBusqueda";
-            MnuLibrosBusqueda.Size = new Size(222, 26);
+            MnuLibrosBusqueda.Size = new Size(177, 22);
             MnuLibrosBusqueda.Text = "Busqueda de Libros";
             MnuLibrosBusqueda.Click += MnuLibrosBusqueda_Click;
             // 
@@ -69,22 +71,35 @@
             menuStrip1.Items.AddRange(new ToolStripItem[] { mnuLibros, prestamosYDevolucionesToolStripMenuItem, prestamosYDevolucionesToolStripMenuItem1, consultaYReportesToolStripMenuItem, sancionesYNotificaionesToolStripMenuItem });
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
-            menuStrip1.Padding = new Padding(7, 3, 0, 3);
-            menuStrip1.Size = new Size(1519, 30);
+            menuStrip1.Size = new Size(1329, 24);
             menuStrip1.TabIndex = 1;
             menuStrip1.Text = "menuStrip1";
             // 
             // prestamosYDevolucionesToolStripMenuItem
             // 
+            prestamosYDevolucionesToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { registrarUsuariosToolStripMenuItem, gestionUsuariosToolStripMenuItem });
             prestamosYDevolucionesToolStripMenuItem.Name = "prestamosYDevolucionesToolStripMenuItem";
-            prestamosYDevolucionesToolStripMenuItem.Size = new Size(143, 24);
+            prestamosYDevolucionesToolStripMenuItem.Size = new Size(115, 20);
             prestamosYDevolucionesToolStripMenuItem.Text = "Usuario y Lectores";
-            prestamosYDevolucionesToolStripMenuItem.Click += prestamosYDevolucionesToolStripMenuItem_Click;
+            // 
+            // registrarUsuariosToolStripMenuItem
+            // 
+            registrarUsuariosToolStripMenuItem.Name = "registrarUsuariosToolStripMenuItem";
+            registrarUsuariosToolStripMenuItem.Size = new Size(168, 22);
+            registrarUsuariosToolStripMenuItem.Text = "Registrar Usuarios";
+            registrarUsuariosToolStripMenuItem.Click += registrarUsuariosToolStripMenuItem_Click;
+            // 
+            // gestionUsuariosToolStripMenuItem
+            // 
+            gestionUsuariosToolStripMenuItem.Name = "gestionUsuariosToolStripMenuItem";
+            gestionUsuariosToolStripMenuItem.Size = new Size(168, 22);
+            gestionUsuariosToolStripMenuItem.Text = "Gestion Usuarios";
+            gestionUsuariosToolStripMenuItem.Click += gestionUsuariosToolStripMenuItem_Click;
             // 
             // prestamosYDevolucionesToolStripMenuItem1
             // 
             prestamosYDevolucionesToolStripMenuItem1.Name = "prestamosYDevolucionesToolStripMenuItem1";
-            prestamosYDevolucionesToolStripMenuItem1.Size = new Size(195, 24);
+            prestamosYDevolucionesToolStripMenuItem1.Size = new Size(157, 20);
             prestamosYDevolucionesToolStripMenuItem1.Text = "Prestamos y Devoluciones";
             prestamosYDevolucionesToolStripMenuItem1.Click += prestamosYDevolucionesToolStripMenuItem1_Click;
             // 
@@ -92,45 +107,45 @@
             // 
             consultaYReportesToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { consultaToolStripMenuItem, reportesToolStripMenuItem, catalogosToolStripMenuItem });
             consultaYReportesToolStripMenuItem.Name = "consultaYReportesToolStripMenuItem";
-            consultaYReportesToolStripMenuItem.Size = new Size(154, 24);
+            consultaYReportesToolStripMenuItem.Size = new Size(124, 20);
             consultaYReportesToolStripMenuItem.Text = "Consulta y Reportes";
             // 
             // consultaToolStripMenuItem
             // 
             consultaToolStripMenuItem.Name = "consultaToolStripMenuItem";
-            consultaToolStripMenuItem.Size = new Size(224, 26);
-            consultaToolStripMenuItem.Text = "Consulta";
+            consultaToolStripMenuItem.Size = new Size(180, 22);
+            consultaToolStripMenuItem.Text = "Consultas";
             consultaToolStripMenuItem.Click += consultaToolStripMenuItem_Click;
             // 
             // reportesToolStripMenuItem
             // 
             reportesToolStripMenuItem.Name = "reportesToolStripMenuItem";
-            reportesToolStripMenuItem.Size = new Size(224, 26);
+            reportesToolStripMenuItem.Size = new Size(180, 22);
             reportesToolStripMenuItem.Text = "Reportes";
             reportesToolStripMenuItem.Click += reportesToolStripMenuItem_Click;
             // 
             // catalogosToolStripMenuItem
             // 
             catalogosToolStripMenuItem.Name = "catalogosToolStripMenuItem";
-            catalogosToolStripMenuItem.Size = new Size(224, 26);
+            catalogosToolStripMenuItem.Size = new Size(180, 22);
             catalogosToolStripMenuItem.Text = "Catalogos";
             catalogosToolStripMenuItem.Click += catalogosToolStripMenuItem_Click;
             // 
             // sancionesYNotificaionesToolStripMenuItem
             // 
             sancionesYNotificaionesToolStripMenuItem.Name = "sancionesYNotificaionesToolStripMenuItem";
-            sancionesYNotificaionesToolStripMenuItem.Size = new Size(192, 24);
+            sancionesYNotificaionesToolStripMenuItem.Size = new Size(154, 20);
             sancionesYNotificaionesToolStripMenuItem.Text = "Sanciones y Notificaiones";
+            sancionesYNotificaionesToolStripMenuItem.Click += sancionesYNotificaionesToolStripMenuItem_Click;
             // 
             // FormPrincipal
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1519, 1036);
+            ClientSize = new Size(1329, 777);
             Controls.Add(menuStrip1);
             IsMdiContainer = true;
             MainMenuStrip = menuStrip1;
-            Margin = new Padding(3, 4, 3, 4);
             Name = "FormPrincipal";
             Text = "SistemaBiblioteca";
             menuStrip1.ResumeLayout(false);
@@ -151,5 +166,7 @@
         private ToolStripMenuItem consultaToolStripMenuItem;
         private ToolStripMenuItem reportesToolStripMenuItem;
         private ToolStripMenuItem catalogosToolStripMenuItem;
+        private ToolStripMenuItem registrarUsuariosToolStripMenuItem;
+        private ToolStripMenuItem gestionUsuariosToolStripMenuItem;
     }
 }

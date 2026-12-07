@@ -82,18 +82,19 @@
             // 
             textBox6.BackColor = SystemColors.InactiveCaption;
             textBox6.BorderStyle = BorderStyle.None;
-            textBox6.Location = new Point(718, 740);
+            textBox6.Location = new Point(628, 555);
+            textBox6.Margin = new Padding(3, 2, 3, 2);
             textBox6.Name = "textBox6";
-            textBox6.Size = new Size(310, 20);
+            textBox6.Size = new Size(271, 16);
             textBox6.TabIndex = 18;
             // 
             // label10
             // 
             label10.AutoSize = true;
             label10.Font = new Font("Microsoft Tai Le", 10F, FontStyle.Bold);
-            label10.Location = new Point(685, 50);
+            label10.Location = new Point(599, 38);
             label10.Name = "label10";
-            label10.Size = new Size(166, 22);
+            label10.Size = new Size(138, 18);
             label10.TabIndex = 17;
             label10.Text = "Copias Disponibles:";
             // 
@@ -101,18 +102,20 @@
             // 
             txtEditorial.BackColor = SystemColors.InactiveCaption;
             txtEditorial.BorderStyle = BorderStyle.None;
-            txtEditorial.Location = new Point(384, 798);
+            txtEditorial.Location = new Point(336, 598);
+            txtEditorial.Margin = new Padding(3, 2, 3, 2);
             txtEditorial.Name = "txtEditorial";
-            txtEditorial.Size = new Size(310, 20);
+            txtEditorial.Size = new Size(271, 16);
             txtEditorial.TabIndex = 16;
             // 
             // txtAutor
             // 
             txtAutor.BackColor = SystemColors.InactiveCaption;
             txtAutor.BorderStyle = BorderStyle.None;
-            txtAutor.Location = new Point(384, 740);
+            txtAutor.Location = new Point(336, 555);
+            txtAutor.Margin = new Padding(3, 2, 3, 2);
             txtAutor.Name = "txtAutor";
-            txtAutor.Size = new Size(310, 20);
+            txtAutor.Size = new Size(271, 16);
             txtAutor.TabIndex = 15;
             txtAutor.KeyPress += txtAutor_KeyPress;
             txtAutor.Validating += txtAutor_Validating;
@@ -121,9 +124,9 @@
             // 
             label9.AutoSize = true;
             label9.Font = new Font("Microsoft Tai Le", 10F, FontStyle.Bold);
-            label9.Location = new Point(351, 108);
+            label9.Location = new Point(307, 81);
             label9.Name = "label9";
-            label9.Size = new Size(83, 22);
+            label9.Size = new Size(68, 18);
             label9.TabIndex = 14;
             label9.Text = "Editorial:";
             // 
@@ -131,9 +134,9 @@
             // 
             label8.AutoSize = true;
             label8.Font = new Font("Microsoft Tai Le", 10F, FontStyle.Bold);
-            label8.Location = new Point(351, 50);
+            label8.Location = new Point(307, 38);
             label8.Name = "label8";
-            label8.Size = new Size(61, 22);
+            label8.Size = new Size(50, 18);
             label8.TabIndex = 13;
             label8.Text = "Autor:";
             // 
@@ -141,18 +144,20 @@
             // 
             txtCategoria.BackColor = SystemColors.InactiveCaption;
             txtCategoria.BorderStyle = BorderStyle.None;
-            txtCategoria.Location = new Point(45, 798);
+            txtCategoria.Location = new Point(39, 598);
+            txtCategoria.Margin = new Padding(3, 2, 3, 2);
             txtCategoria.Name = "txtCategoria";
-            txtCategoria.Size = new Size(310, 20);
+            txtCategoria.Size = new Size(271, 16);
             txtCategoria.TabIndex = 12;
             // 
             // txtTitulo
             // 
             txtTitulo.BackColor = SystemColors.InactiveCaption;
             txtTitulo.BorderStyle = BorderStyle.None;
-            txtTitulo.Location = new Point(45, 740);
+            txtTitulo.Location = new Point(39, 555);
+            txtTitulo.Margin = new Padding(3, 2, 3, 2);
             txtTitulo.Name = "txtTitulo";
-            txtTitulo.Size = new Size(310, 20);
+            txtTitulo.Size = new Size(271, 16);
             txtTitulo.TabIndex = 11;
             txtTitulo.KeyPress += txtTitulo_KeyPress;
             // 
@@ -160,9 +165,9 @@
             // 
             label7.AutoSize = true;
             label7.Font = new Font("Microsoft Tai Le", 10F, FontStyle.Bold);
-            label7.Location = new Point(12, 108);
+            label7.Location = new Point(10, 81);
             label7.Name = "label7";
-            label7.Size = new Size(93, 22);
+            label7.Size = new Size(78, 18);
             label7.TabIndex = 10;
             label7.Text = "Categoria:";
             // 
@@ -170,9 +175,9 @@
             // 
             label6.AutoSize = true;
             label6.Font = new Font("Microsoft Tai Le", 10F, FontStyle.Bold);
-            label6.Location = new Point(12, 50);
+            label6.Location = new Point(10, 38);
             label6.Name = "label6";
-            label6.Size = new Size(62, 22);
+            label6.Size = new Size(50, 18);
             label6.TabIndex = 9;
             label6.Text = "Titulo:";
             // 
@@ -181,9 +186,9 @@
             label5.AutoSize = true;
             label5.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
             label5.ForeColor = Color.FromArgb(31, 58, 95);
-            label5.Location = new Point(12, 10);
+            label5.Location = new Point(10, 8);
             label5.Name = "label5";
-            label5.Size = new Size(368, 28);
+            label5.Size = new Size(294, 21);
             label5.TabIndex = 8;
             label5.Text = "DETALLES DEL LIBRO SELECCIONADO:";
             // 
@@ -192,9 +197,10 @@
             btnBuscar.BackColor = Color.FromArgb(31, 58, 95);
             btnBuscar.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold);
             btnBuscar.ForeColor = Color.White;
-            btnBuscar.Location = new Point(898, 87);
+            btnBuscar.Location = new Point(786, 65);
+            btnBuscar.Margin = new Padding(3, 2, 3, 2);
             btnBuscar.Name = "btnBuscar";
-            btnBuscar.Size = new Size(175, 46);
+            btnBuscar.Size = new Size(153, 34);
             btnBuscar.TabIndex = 5;
             btnBuscar.Text = "   Buscar";
             btnBuscar.UseVisualStyleBackColor = false;
@@ -204,9 +210,10 @@
             // 
             txtBuscarId.BackColor = Color.FromArgb(203, 213, 225);
             txtBuscarId.BorderStyle = BorderStyle.None;
-            txtBuscarId.Location = new Point(3, 9);
+            txtBuscarId.Location = new Point(3, 11);
+            txtBuscarId.Margin = new Padding(3, 2, 3, 2);
             txtBuscarId.Name = "txtBuscarId";
-            txtBuscarId.Size = new Size(346, 20);
+            txtBuscarId.Size = new Size(303, 16);
             txtBuscarId.TabIndex = 4;
             txtBuscarId.KeyPress += txtBuscarId_KeyPress;
             // 
@@ -215,9 +222,10 @@
             cmbBuscarCategoria.BackColor = Color.FromArgb(203, 213, 225);
             cmbBuscarCategoria.FlatStyle = FlatStyle.Popup;
             cmbBuscarCategoria.FormattingEnabled = true;
-            cmbBuscarCategoria.Location = new Point(8, 9);
+            cmbBuscarCategoria.Location = new Point(7, 7);
+            cmbBuscarCategoria.Margin = new Padding(3, 2, 3, 2);
             cmbBuscarCategoria.Name = "cmbBuscarCategoria";
-            cmbBuscarCategoria.Size = new Size(333, 28);
+            cmbBuscarCategoria.Size = new Size(292, 23);
             cmbBuscarCategoria.TabIndex = 2;
             cmbBuscarCategoria.Text = "Categorias";
             cmbBuscarCategoria.SelectedIndexChanged += cmbBuscarCategoria_SelectedIndexChanged;
@@ -228,9 +236,10 @@
             btnModificar.FlatStyle = FlatStyle.Popup;
             btnModificar.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold);
             btnModificar.ForeColor = Color.FromArgb(31, 58, 95);
-            btnModificar.Location = new Point(1073, 553);
+            btnModificar.Location = new Point(939, 415);
+            btnModificar.Margin = new Padding(3, 2, 3, 2);
             btnModificar.Name = "btnModificar";
-            btnModificar.Size = new Size(120, 39);
+            btnModificar.Size = new Size(105, 29);
             btnModificar.TabIndex = 19;
             btnModificar.Text = "Modificar";
             btnModificar.UseVisualStyleBackColor = false;
@@ -242,9 +251,10 @@
             btnEliminar.FlatStyle = FlatStyle.Popup;
             btnEliminar.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold);
             btnEliminar.ForeColor = Color.White;
-            btnEliminar.Location = new Point(1073, 475);
+            btnEliminar.Location = new Point(939, 356);
+            btnEliminar.Margin = new Padding(3, 2, 3, 2);
             btnEliminar.Name = "btnEliminar";
-            btnEliminar.Size = new Size(120, 39);
+            btnEliminar.Size = new Size(105, 29);
             btnEliminar.TabIndex = 20;
             btnEliminar.Text = "Eliminar";
             btnEliminar.UseVisualStyleBackColor = false;
@@ -256,9 +266,10 @@
             btnIngresar.FlatStyle = FlatStyle.Popup;
             btnIngresar.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold);
             btnIngresar.ForeColor = Color.White;
-            btnIngresar.Location = new Point(1073, 385);
+            btnIngresar.Location = new Point(939, 289);
+            btnIngresar.Margin = new Padding(3, 2, 3, 2);
             btnIngresar.Name = "btnIngresar";
-            btnIngresar.Size = new Size(120, 39);
+            btnIngresar.Size = new Size(105, 29);
             btnIngresar.TabIndex = 21;
             btnIngresar.Text = "Ingresar";
             btnIngresar.UseVisualStyleBackColor = false;
@@ -279,9 +290,10 @@
             panel1.Controls.Add(txtCategoria);
             panel1.Controls.Add(txtTitulo);
             panel1.Controls.Add(panel6);
-            panel1.Location = new Point(-4, -3);
+            panel1.Location = new Point(-4, -2);
+            panel1.Margin = new Padding(3, 2, 3, 2);
             panel1.Name = "panel1";
-            panel1.Size = new Size(1209, 845);
+            panel1.Size = new Size(1058, 634);
             panel1.TabIndex = 22;
             // 
             // dgvLibros
@@ -309,7 +321,8 @@
             dgvLibros.Columns.AddRange(new DataGridViewColumn[] { colIsbn, colTitulo, colAutor, colCategoria, colEditorial, colEjemplares });
             dgvLibros.EnableHeadersVisualStyles = false;
             dgvLibros.GridColor = SystemColors.ButtonHighlight;
-            dgvLibros.Location = new Point(35, 316);
+            dgvLibros.Location = new Point(31, 237);
+            dgvLibros.Margin = new Padding(3, 2, 3, 2);
             dgvLibros.MultiSelect = false;
             dgvLibros.Name = "dgvLibros";
             dgvLibros.ReadOnly = true;
@@ -317,7 +330,7 @@
             dgvLibros.RowHeadersWidth = 51;
             dgvLibros.RowTemplate.Height = 28;
             dgvLibros.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvLibros.Size = new Size(1021, 332);
+            dgvLibros.Size = new Size(893, 249);
             dgvLibros.TabIndex = 73;
             // 
             // colIsbn
@@ -379,18 +392,20 @@
             panel2.Controls.Add(lblCategoria);
             panel2.Controls.Add(lblCriterio);
             panel2.Controls.Add(btnBuscar);
-            panel2.Location = new Point(35, 129);
+            panel2.Location = new Point(31, 97);
+            panel2.Margin = new Padding(3, 2, 3, 2);
             panel2.Name = "panel2";
-            panel2.Size = new Size(1130, 172);
+            panel2.Size = new Size(989, 129);
             panel2.TabIndex = 72;
             // 
             // pictureBox2
             // 
             pictureBox2.BackColor = Color.FromArgb(31, 58, 95);
             pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
-            pictureBox2.Location = new Point(935, 101);
+            pictureBox2.Location = new Point(818, 76);
+            pictureBox2.Margin = new Padding(3, 2, 3, 2);
             pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(20, 21);
+            pictureBox2.Size = new Size(18, 16);
             pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox2.TabIndex = 47;
             pictureBox2.TabStop = false;
@@ -399,18 +414,20 @@
             // 
             panel4.BackColor = Color.FromArgb(203, 213, 225);
             panel4.Controls.Add(txtBuscarId);
-            panel4.Location = new Point(473, 85);
+            panel4.Location = new Point(414, 64);
+            panel4.Margin = new Padding(3, 2, 3, 2);
             panel4.Name = "panel4";
-            panel4.Size = new Size(352, 48);
+            panel4.Size = new Size(308, 36);
             panel4.TabIndex = 45;
             // 
             // panel5
             // 
             panel5.BackColor = Color.FromArgb(203, 213, 225);
             panel5.Controls.Add(cmbBuscarCategoria);
-            panel5.Location = new Point(67, 85);
+            panel5.Location = new Point(59, 64);
+            panel5.Margin = new Padding(3, 2, 3, 2);
             panel5.Name = "panel5";
-            panel5.Size = new Size(352, 48);
+            panel5.Size = new Size(308, 36);
             panel5.TabIndex = 44;
             // 
             // label14
@@ -418,26 +435,27 @@
             label14.AutoSize = true;
             label14.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label14.ForeColor = Color.FromArgb(31, 58, 95);
-            label14.Location = new Point(10, 9);
+            label14.Location = new Point(9, 7);
             label14.Name = "label14";
-            label14.Size = new Size(165, 28);
+            label14.Size = new Size(133, 21);
             label14.TabIndex = 43;
             label14.Text = "Consultar Libros";
             // 
             // btnConsultar
             // 
             btnConsultar.Location = new Point(0, 0);
+            btnConsultar.Margin = new Padding(3, 2, 3, 2);
             btnConsultar.Name = "btnConsultar";
-            btnConsultar.Size = new Size(75, 23);
+            btnConsultar.Size = new Size(66, 17);
             btnConsultar.TabIndex = 46;
             // 
             // lblCategoria
             // 
             lblCategoria.AutoSize = true;
             lblCategoria.Font = new Font("Microsoft Tai Le", 10F, FontStyle.Bold);
-            lblCategoria.Location = new Point(67, 59);
+            lblCategoria.Location = new Point(59, 44);
             lblCategoria.Name = "lblCategoria";
-            lblCategoria.Size = new Size(178, 22);
+            lblCategoria.Size = new Size(150, 18);
             lblCategoria.TabIndex = 33;
             lblCategoria.Text = "Buscar por Categoria";
             // 
@@ -445,9 +463,9 @@
             // 
             lblCriterio.AutoSize = true;
             lblCriterio.Font = new Font("Microsoft Tai Le", 10F, FontStyle.Bold);
-            lblCriterio.Location = new Point(473, 59);
+            lblCriterio.Location = new Point(414, 44);
             lblCriterio.Name = "lblCriterio";
-            lblCriterio.Size = new Size(118, 22);
+            lblCriterio.Size = new Size(98, 18);
             lblCriterio.TabIndex = 35;
             lblCriterio.Text = "Buscar por ID";
             // 
@@ -456,9 +474,10 @@
             panel3.BackColor = Color.FromArgb(31, 58, 95);
             panel3.Controls.Add(label11);
             panel3.Controls.Add(label12);
-            panel3.Location = new Point(-67, 0);
+            panel3.Location = new Point(-59, 0);
+            panel3.Margin = new Padding(3, 2, 3, 2);
             panel3.Name = "panel3";
-            panel3.Size = new Size(1268, 123);
+            panel3.Size = new Size(1110, 92);
             panel3.TabIndex = 71;
             // 
             // label11
@@ -466,9 +485,9 @@
             label11.AutoSize = true;
             label11.Font = new Font("Segoe UI Variable Display", 20F, FontStyle.Bold);
             label11.ForeColor = SystemColors.ButtonHighlight;
-            label11.Location = new Point(102, 43);
+            label11.Location = new Point(89, 32);
             label11.Name = "label11";
-            label11.Size = new Size(178, 46);
+            label11.Size = new Size(140, 36);
             label11.TabIndex = 2;
             label11.Text = "Consultas";
             // 
@@ -477,9 +496,9 @@
             label12.AutoSize = true;
             label12.Font = new Font("Palatino Linotype", 7F, FontStyle.Bold);
             label12.ForeColor = SystemColors.ButtonHighlight;
-            label12.Location = new Point(107, 26);
+            label12.Location = new Point(94, 20);
             label12.Name = "label12";
-            label12.Size = new Size(169, 17);
+            label12.Size = new Size(141, 15);
             label12.TabIndex = 1;
             label12.Text = "BIBLIOTECA / CATÁLOGO";
             // 
@@ -492,17 +511,19 @@
             panel6.Controls.Add(label8);
             panel6.Controls.Add(label9);
             panel6.Controls.Add(label10);
-            panel6.Location = new Point(35, 663);
+            panel6.Location = new Point(31, 497);
+            panel6.Margin = new Padding(3, 2, 3, 2);
             panel6.Name = "panel6";
-            panel6.Size = new Size(1034, 168);
+            panel6.Size = new Size(905, 126);
             panel6.TabIndex = 74;
             // 
             // FrmConsultas
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1201, 840);
+            ClientSize = new Size(1051, 630);
             Controls.Add(panel1);
+            Margin = new Padding(3, 2, 3, 2);
             Name = "FrmConsultas";
             Text = "Consultas";
             Load += FrmConsultas_Load;
