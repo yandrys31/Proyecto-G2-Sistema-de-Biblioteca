@@ -34,5 +34,10 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores
             RedondeoHelper.Redondear(btnCrear, 15);
             RedondeoHelper.Redondear(btnLimpiar, 15);
         }
+
+        private void panel10_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }
