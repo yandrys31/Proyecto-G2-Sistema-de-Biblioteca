@@ -21,7 +21,7 @@ public static class RedondeoHelper
         control.SizeChanged += Control_SizeChanged;
     }
 
-    public static void RedondearControles(Control.ControlCollection controles, int radio, params Type[] tiposPermitidos)
+    public static void RedondearControles(Control.ControlCollection controles, int radio, params Type[]? tiposPermitidos)
     {
         foreach (Control ctrl in controles)
         {
@@ -40,7 +40,7 @@ public static class RedondeoHelper
         }
     }
 
-    private static void Control_SizeChanged(object sender, EventArgs e)
+    private static void Control_SizeChanged(object? sender, EventArgs e)
     {
         if (sender is Control ctrl && ctrl.Tag is int radio)
         {
@@ -64,7 +64,7 @@ public static class RedondeoHelper
             path.AddArc(rect.X, rect.Bottom - diametro, diametro, diametro, 90, 90);
             path.CloseFigure();
 
-            Region regionAnterior = control.Region;
+            Region? regionAnterior = control.Region;
             control.Region = new Region(path);
             regionAnterior?.Dispose();
         }
