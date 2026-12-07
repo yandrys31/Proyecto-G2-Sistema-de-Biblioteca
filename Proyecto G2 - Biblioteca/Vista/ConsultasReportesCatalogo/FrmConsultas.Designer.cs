@@ -87,6 +87,8 @@
             txtAutor.Name = "txtAutor";
             txtAutor.Size = new Size(125, 27);
             txtAutor.TabIndex = 15;
+            txtAutor.KeyPress += txtAutor_KeyPress;
+            txtAutor.Validating += txtAutor_Validating;
             // 
             // label9
             // 
@@ -119,6 +121,7 @@
             txtTitulo.Name = "txtTitulo";
             txtTitulo.Size = new Size(125, 27);
             txtTitulo.TabIndex = 11;
+            txtTitulo.KeyPress += txtTitulo_KeyPress;
             // 
             // label7
             // 

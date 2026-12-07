@@ -102,7 +102,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.ConsultasReportesCatalogo
             {
                 DataGridViewRow fila = dgvLibros.Rows[e.RowIndex];
 
-               
+
                 txtTitulo.Text = fila.Cells[1].Value?.ToString() ?? "";
                 txtCategoria.Text = fila.Cells[2].Value?.ToString() ?? "";
                 txtAutor.Text = fila.Cells[3].Value?.ToString() ?? "";
@@ -118,12 +118,12 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.ConsultasReportesCatalogo
             {
                 DataGridViewRow fila = dgvLibros.SelectedRows[0];
 
-               
+
                 fila.Cells[1].Value = txtTitulo.Text;
                 fila.Cells[2].Value = txtCategoria.Text;
                 fila.Cells[3].Value = txtAutor.Text;
 
-                
+
                 MessageBox.Show("Libro modificado correctamente.", "Éxito",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Information);
@@ -179,7 +179,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.ConsultasReportesCatalogo
                     }
                 }
 
-               
+
                 dgvLibros!.Rows.Add(nuevoId.ToString(), txtTitulo.Text, txtCategoria.Text, txtAutor.Text, "Disponible");
 
                 MessageBox.Show($"Libro ingresado con el ID: {nuevoId}", "Éxito",
@@ -193,6 +193,35 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.ConsultasReportesCatalogo
                 MessageBox.Show("El campo Título es obligatorio para ingresar un libro.", "Aviso",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Warning);
+            }
+        }
+
+        private void txtTitulo_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (!char.IsLetter(e.KeyChar) && !char.IsWhiteSpace(e.KeyChar) && !char.IsControl(e.KeyChar))
+            {
+                e.Handled = true;
+                MessageBox.Show("El título solo debe contener letras y espacios.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+        }
+
+
+
+        private void txtAutor_Validating(object sender, CancelEventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(txtAutor.Text))
+            {
+                MessageBox.Show("El campo Autor es obligatorio.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                e.Cancel = true;
+            }
+        }
+
+        private void txtAutor_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (!char.IsLetter(e.KeyChar) && !char.IsWhiteSpace(e.KeyChar) && !char.IsControl(e.KeyChar))
+            {
+                e.Handled = true;
+                MessageBox.Show("El Autor solo debe contener letras y espacios.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
     }
