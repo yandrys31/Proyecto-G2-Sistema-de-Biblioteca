@@ -30,32 +30,32 @@
         {
             textBox6 = new TextBox();
             label10 = new Label();
-            textBox5 = new TextBox();
-            textBox4 = new TextBox();
+            txtEditorial = new TextBox();
+            txtAutor = new TextBox();
             label9 = new Label();
             label8 = new Label();
-            textBox3 = new TextBox();
-            textBox2 = new TextBox();
+            txtCategoria = new TextBox();
+            txtTitulo = new TextBox();
             label7 = new Label();
             label6 = new Label();
             label5 = new Label();
-            dataGridView1 = new DataGridView();
+            dgvLibros = new DataGridView();
             Column6 = new DataGridViewTextBoxColumn();
             Column7 = new DataGridViewTextBoxColumn();
             Column8 = new DataGridViewTextBoxColumn();
             Column9 = new DataGridViewTextBoxColumn();
             Column10 = new DataGridViewTextBoxColumn();
             label4 = new Label();
-            button1 = new Button();
-            textBox1 = new TextBox();
+            btnBuscar = new Button();
+            txtBuscarId = new TextBox();
             label3 = new Label();
-            comboBox1 = new ComboBox();
+            cmbBuscarCategoria = new ComboBox();
             label2 = new Label();
             label1 = new Label();
-            button2 = new Button();
-            button3 = new Button();
-            button4 = new Button();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            btnModificar = new Button();
+            btnEliminar = new Button();
+            btnIngresar = new Button();
+            ((System.ComponentModel.ISupportInitialize)dgvLibros).BeginInit();
             SuspendLayout();
             // 
             // textBox6
@@ -74,19 +74,19 @@
             label10.TabIndex = 17;
             label10.Text = "Copias Disponibles:";
             // 
-            // textBox5
+            // txtEditorial
             // 
-            textBox5.Location = new Point(533, 472);
-            textBox5.Name = "textBox5";
-            textBox5.Size = new Size(125, 27);
-            textBox5.TabIndex = 16;
+            txtEditorial.Location = new Point(533, 472);
+            txtEditorial.Name = "txtEditorial";
+            txtEditorial.Size = new Size(125, 27);
+            txtEditorial.TabIndex = 16;
             // 
-            // textBox4
+            // txtAutor
             // 
-            textBox4.Location = new Point(533, 415);
-            textBox4.Name = "textBox4";
-            textBox4.Size = new Size(125, 27);
-            textBox4.TabIndex = 15;
+            txtAutor.Location = new Point(533, 415);
+            txtAutor.Name = "txtAutor";
+            txtAutor.Size = new Size(125, 27);
+            txtAutor.TabIndex = 15;
             // 
             // label9
             // 
@@ -106,19 +106,19 @@
             label8.TabIndex = 13;
             label8.Text = "Autor:";
             // 
-            // textBox3
+            // txtCategoria
             // 
-            textBox3.Location = new Point(188, 476);
-            textBox3.Name = "textBox3";
-            textBox3.Size = new Size(125, 27);
-            textBox3.TabIndex = 12;
+            txtCategoria.Location = new Point(188, 476);
+            txtCategoria.Name = "txtCategoria";
+            txtCategoria.Size = new Size(125, 27);
+            txtCategoria.TabIndex = 12;
             // 
-            // textBox2
+            // txtTitulo
             // 
-            textBox2.Location = new Point(188, 422);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(125, 27);
-            textBox2.TabIndex = 11;
+            txtTitulo.Location = new Point(188, 422);
+            txtTitulo.Name = "txtTitulo";
+            txtTitulo.Size = new Size(125, 27);
+            txtTitulo.TabIndex = 11;
             // 
             // label7
             // 
@@ -147,17 +147,18 @@
             label5.TabIndex = 8;
             label5.Text = "DETALLES DEL LIBRO SELECCIONADO:";
             // 
-            // dataGridView1
+            // dgvLibros
             // 
-            dataGridView1.BackgroundColor = SystemColors.Window;
-            dataGridView1.BorderStyle = BorderStyle.Fixed3D;
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Columns.AddRange(new DataGridViewColumn[] { Column6, Column7, Column8, Column9, Column10 });
-            dataGridView1.Location = new Point(157, 167);
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.RowHeadersWidth = 51;
-            dataGridView1.Size = new Size(678, 188);
-            dataGridView1.TabIndex = 7;
+            dgvLibros.BackgroundColor = SystemColors.Window;
+            dgvLibros.BorderStyle = BorderStyle.Fixed3D;
+            dgvLibros.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvLibros.Columns.AddRange(new DataGridViewColumn[] { Column6, Column7, Column8, Column9, Column10 });
+            dgvLibros.Location = new Point(157, 167);
+            dgvLibros.Name = "dgvLibros";
+            dgvLibros.RowHeadersWidth = 51;
+            dgvLibros.Size = new Size(678, 188);
+            dgvLibros.TabIndex = 7;
+            dgvLibros.CellClick += dgvLibros_CellClick;
             // 
             // Column6
             // 
@@ -203,21 +204,23 @@
             label4.TabIndex = 6;
             label4.Text = "LIBROS ENCONTRADOS:";
             // 
-            // button1
+            // btnBuscar
             // 
-            button1.Location = new Point(964, 66);
-            button1.Name = "button1";
-            button1.Size = new Size(94, 29);
-            button1.TabIndex = 5;
-            button1.Text = "Buscar";
-            button1.UseVisualStyleBackColor = true;
+            btnBuscar.Location = new Point(964, 66);
+            btnBuscar.Name = "btnBuscar";
+            btnBuscar.Size = new Size(94, 29);
+            btnBuscar.TabIndex = 5;
+            btnBuscar.Text = "Buscar";
+            btnBuscar.UseVisualStyleBackColor = true;
+            btnBuscar.Click += btnBuscar_Click;
             // 
-            // textBox1
+            // txtBuscarId
             // 
-            textBox1.Location = new Point(607, 66);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(125, 27);
-            textBox1.TabIndex = 4;
+            txtBuscarId.Location = new Point(607, 66);
+            txtBuscarId.Name = "txtBuscarId";
+            txtBuscarId.Size = new Size(125, 27);
+            txtBuscarId.TabIndex = 4;
+            txtBuscarId.KeyPress += txtBuscarId_KeyPress;
             // 
             // label3
             // 
@@ -228,14 +231,15 @@
             label3.TabIndex = 3;
             label3.Text = "Bucar por ID:";
             // 
-            // comboBox1
+            // cmbBuscarCategoria
             // 
-            comboBox1.FormattingEnabled = true;
-            comboBox1.Location = new Point(219, 63);
-            comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(151, 28);
-            comboBox1.TabIndex = 2;
-            comboBox1.Text = "Categorias";
+            cmbBuscarCategoria.FormattingEnabled = true;
+            cmbBuscarCategoria.Location = new Point(219, 63);
+            cmbBuscarCategoria.Name = "cmbBuscarCategoria";
+            cmbBuscarCategoria.Size = new Size(151, 28);
+            cmbBuscarCategoria.TabIndex = 2;
+            cmbBuscarCategoria.Text = "Categorias";
+            cmbBuscarCategoria.SelectedIndexChanged += cmbBuscarCategoria_SelectedIndexChanged;
             // 
             // label2
             // 
@@ -255,63 +259,67 @@
             label1.TabIndex = 0;
             label1.Text = "Consultar Libros";
             // 
-            // button2
+            // btnModificar
             // 
-            button2.Location = new Point(964, 127);
-            button2.Name = "button2";
-            button2.Size = new Size(94, 29);
-            button2.TabIndex = 19;
-            button2.Text = "Modificar";
-            button2.UseVisualStyleBackColor = true;
+            btnModificar.Location = new Point(964, 127);
+            btnModificar.Name = "btnModificar";
+            btnModificar.Size = new Size(94, 29);
+            btnModificar.TabIndex = 19;
+            btnModificar.Text = "Modificar";
+            btnModificar.UseVisualStyleBackColor = true;
+            btnModificar.Click += btnModificar_Click;
             // 
-            // button3
+            // btnEliminar
             // 
-            button3.Location = new Point(964, 186);
-            button3.Name = "button3";
-            button3.Size = new Size(94, 29);
-            button3.TabIndex = 20;
-            button3.Text = "Eliminar";
-            button3.UseVisualStyleBackColor = true;
+            btnEliminar.Location = new Point(964, 186);
+            btnEliminar.Name = "btnEliminar";
+            btnEliminar.Size = new Size(94, 29);
+            btnEliminar.TabIndex = 20;
+            btnEliminar.Text = "Eliminar";
+            btnEliminar.UseVisualStyleBackColor = true;
+            btnEliminar.Click += btnEliminar_Click;
             // 
-            // button4
+            // btnIngresar
             // 
-            button4.Location = new Point(964, 254);
-            button4.Name = "button4";
-            button4.Size = new Size(94, 29);
-            button4.TabIndex = 21;
-            button4.Text = "Ingresar";
-            button4.UseVisualStyleBackColor = true;
+            btnIngresar.Location = new Point(964, 254);
+            btnIngresar.Name = "btnIngresar";
+            btnIngresar.Size = new Size(94, 29);
+            btnIngresar.TabIndex = 21;
+            btnIngresar.Text = "Ingresar";
+            btnIngresar.UseVisualStyleBackColor = true;
+            btnIngresar.Click += btnIngresar_Click;
             // 
             // FrmConsultas
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1120, 612);
-            Controls.Add(button4);
-            Controls.Add(button3);
-            Controls.Add(button2);
+            Controls.Add(btnIngresar);
+            Controls.Add(btnEliminar);
+            Controls.Add(btnModificar);
             Controls.Add(textBox6);
             Controls.Add(label10);
-            Controls.Add(textBox5);
-            Controls.Add(textBox4);
+            Controls.Add(txtEditorial);
+            Controls.Add(txtAutor);
             Controls.Add(label9);
             Controls.Add(label8);
-            Controls.Add(textBox3);
-            Controls.Add(textBox2);
+            Controls.Add(txtCategoria);
+            Controls.Add(txtTitulo);
             Controls.Add(label7);
             Controls.Add(label6);
             Controls.Add(label5);
-            Controls.Add(dataGridView1);
+            Controls.Add(dgvLibros);
             Controls.Add(label4);
-            Controls.Add(button1);
-            Controls.Add(textBox1);
+            Controls.Add(btnBuscar);
+            Controls.Add(txtBuscarId);
             Controls.Add(label3);
-            Controls.Add(comboBox1);
+            Controls.Add(cmbBuscarCategoria);
             Controls.Add(label2);
             Controls.Add(label1);
             Name = "FrmConsultas";
             Text = "Consultas";
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            Load += FrmConsultas_Load;
+            ((System.ComponentModel.ISupportInitialize)dgvLibros).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -320,31 +328,30 @@
 
         private TextBox textBox6;
         private Label label10;
-        private TextBox textBox5;
-        private TextBox textBox4;
         private Label label9;
         private Label label8;
-        private TextBox textBox3;
-        private TextBox textBox2;
         private Label label7;
         private Label label6;
         private Label label5;
-        private DataGridView dataGridView1;
+        private DataGridView dgvLibros;
         private DataGridViewTextBoxColumn Column6;
         private DataGridViewTextBoxColumn Column7;
         private DataGridViewTextBoxColumn Column8;
         private DataGridViewTextBoxColumn Column9;
         private DataGridViewTextBoxColumn Column10;
         private Label label4;
-        private Button button1;
-        private TextBox textBox1;
         private Label label3;
-        private ComboBox comboBox1;
+        private ComboBox cmbBuscarCategoria;
         private Label label2;
         private Label label1;
-        private Button button2;
-        private Button button3;
-        private Button button4;
+        private Button btnBuscar;
+        private Button btnModificar;
+        private Button btnEliminar;
+        private Button btnIngresar;
+        private TextBox txtBuscarId;
+        private TextBox txtTitulo;
+        private TextBox txtCategoria;
+        private TextBox txtAutor;
+        private TextBox txtEditorial;
     }
-
-    }
+}
