@@ -29,6 +29,8 @@
         private void InitializeComponent()
         {
             grpDatosSancion = new GroupBox();
+            txtBuscar = new TextBox();
+            btnBuscar = new Button();
             lblIdSancion = new Label();
             txtIdSancion = new TextBox();
             lblUsuario = new Label();
@@ -83,6 +85,8 @@
             // grpDatosSancion
             // 
             grpDatosSancion.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+            grpDatosSancion.Controls.Add(txtBuscar);
+            grpDatosSancion.Controls.Add(btnBuscar);
             grpDatosSancion.Controls.Add(lblIdSancion);
             grpDatosSancion.Controls.Add(txtIdSancion);
             grpDatosSancion.Controls.Add(lblUsuario);
@@ -115,6 +119,24 @@
             grpDatosSancion.TabIndex = 0;
             grpDatosSancion.TabStop = false;
             grpDatosSancion.Text = "Gestión de Sanciones y Notificaciones";
+            // 
+            // txtBuscar
+            // 
+            txtBuscar.Location = new Point(882, 220);
+            txtBuscar.Name = "txtBuscar";
+            txtBuscar.Size = new Size(213, 25);
+            txtBuscar.TabIndex = 27;
+            txtBuscar.KeyPress += txtBuscar_KeyPress;
+            // 
+            // btnBuscar
+            // 
+            btnBuscar.Location = new Point(765, 212);
+            btnBuscar.Name = "btnBuscar";
+            btnBuscar.Size = new Size(105, 38);
+            btnBuscar.TabIndex = 26;
+            btnBuscar.Text = "Buscar";
+            btnBuscar.UseVisualStyleBackColor = true;
+            btnBuscar.Click += btnBuscar_Click;
             // 
             // lblIdSancion
             // 
@@ -611,5 +633,7 @@
         private GroupBox grpAlertas;
         private ListBox lstHistorialAlertas;
         private Label lblTotalRegistros;
+        private Button btnBuscar;
+        private TextBox txtBuscar;
     }
 }

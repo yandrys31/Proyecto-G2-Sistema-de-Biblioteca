@@ -198,6 +198,47 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             }
         }
 
+        // Filtra los registros en la tabla por ID, usuario, libro o tipo de gestión (o muestra todos si está vacío)
+        private void btnBuscar_Click(object sender, EventArgs e)
+        {
+            string criterio = txtBuscar.Text.Trim().ToLower();
+
+            if (string.IsNullOrWhiteSpace(criterio))
+            {
+                MostrarRegistros();
+                MessageBox.Show("Mostrando todos los registros.", "Búsqueda",
+                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
+
+            dgvSanciones.Rows.Clear();
+            int encontrados = 0;
+
+            foreach (string[] fila in registros)
+            {
+                bool coincide = fila[0].ToLower().Contains(criterio) ||
+                                fila[1].ToLower().Contains(criterio) ||
+                                fila[2].ToLower().Contains(criterio) ||
+                                fila[3].ToLower().Contains(criterio);
+
+                if (coincide)
+                {
+                    bool alerta = fila[8] == "Sí";
+                    bool pagada = fila[9] == "Sí";
+                    dgvSanciones.Rows.Add(fila[0], fila[1], fila[2], fila[3], fila[4], fila[5], fila[6], fila[7], alerta, pagada);
+                    encontrados++;
+                }
+            }
+
+            lblTotalRegistros.Text = $"Total registros: {encontrados}";
+
+            if (encontrados == 0)
+            {
+                MessageBox.Show("No se encontraron registros que coincidan con la búsqueda.", "Sin resultados",
+                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+        }
+
         // Restablece los campos del formulario a su estado inicial
         private void btnLimpiar_Click_1(object sender, EventArgs e)
         {
@@ -268,6 +309,15 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
         // ============================================================
         // 6. VALIDACIONES POR EVENTO EN CONTROLES
         // ============================================================
+
+        // Buscar: solo permite caracteres alfanuméricos, espacios y teclas de control
+        private void txtBuscar_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (!char.IsControl(e.KeyChar) && !char.IsLetterOrDigit(e.KeyChar) && !char.IsWhiteSpace(e.KeyChar))
+            {
+                e.Handled = true;
+            }
+        }
 
         // Usuario: solo permite letras, espacios y teclas de control
         private void txtUsuario_KeyPress_1(object sender, KeyPressEventArgs e)
@@ -614,8 +664,11 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             omitirSalida = false;
             txtUsuario.Focus();
         }
+
+        
     }
 }
+
 
 
 
