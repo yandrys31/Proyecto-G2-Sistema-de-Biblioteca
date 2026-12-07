@@ -16,71 +16,16 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             InitializeComponent();
         }
 
-     
+
 
         private void FormBusquedaLibros_Load_1(object sender, EventArgs e)
         {
-       
-            // 1. FONDO DEL FORMULARIO Y CONTENEDORES
-            // ==========================================
-            this.BackColor = ColorTranslator.FromHtml("#F6F1E7"); // Pergamino
-
-            // GroupBox de Filtros (Blanco)
-            grpFiltros.BackColor = ColorTranslator.FromHtml("#FFFFFF");
-            grpFiltros.ForeColor = ColorTranslator.FromHtml("#2B2B2B"); // Tinta para el título "Filtros de búsqueda"
-
-            // GroupBox de "Buscar por" (Blanco)
-            grpBuscarPor.BackColor = ColorTranslator.FromHtml("#FFFFFF");
-            grpBuscarPor.ForeColor = ColorTranslator.FromHtml("#2B2B2B");
-
-            // GroupBox de Resultados (Blanco)
-            grpResultados.BackColor = ColorTranslator.FromHtml("#FFFFFF");
-            grpResultados.ForeColor = ColorTranslator.FromHtml("#2B2B2B"); // Tinta para el título "Resultados"
-
-            // ==========================================
-            // 2. ETIQUETAS Y CAMPOS DE ENTRADA
-            // ==========================================
-            // Etiquetas (Labels)
-            lblCategoria.ForeColor = ColorTranslator.FromHtml("#2B2B2B");
-            lblCriterio.ForeColor = ColorTranslator.FromHtml("#2B2B2B");
-            lblTotalResultados.ForeColor = ColorTranslator.FromHtml("#2B2B2B");
-
-            // Campos de texto (TextBox y ComboBox)
-            txtCriterio.BackColor = ColorTranslator.FromHtml("#FFFFFF");
-            txtCriterio.ForeColor = ColorTranslator.FromHtml("#2B2B2B");
-
-            cboCategoria.BackColor = ColorTranslator.FromHtml("#FFFFFF");
-            cboCategoria.ForeColor = ColorTranslator.FromHtml("#2B2B2B");
-
-            // Checkbox y RadioButtons
-            chkSoloDisponibles.ForeColor = ColorTranslator.FromHtml("#2B2B2B");
-            rdoPorTitulo.ForeColor = ColorTranslator.FromHtml("#2B2B2B");
-            rdoPorAutor.ForeColor = ColorTranslator.FromHtml("#2B2B2B");
-            rdoPorIsbn.ForeColor = ColorTranslator.FromHtml("#2B2B2B");
-
-            // ==========================================
-            // 3. BOTONES
-            // ==========================================
-            // Botón Buscar (Azul biblioteca)
-            btnBuscar.BackColor = ColorTranslator.FromHtml("#1F3A5F");
-            btnBuscar.ForeColor = Color.White;
-            btnBuscar.FlatStyle = FlatStyle.Flat;
-            btnBuscar.FlatAppearance.BorderSize = 0;
-            btnBuscar.Cursor = Cursors.Hand;
-
-            // Botón Limpiar (Gris pizarra)
-            btnLimpiar.BackColor = ColorTranslator.FromHtml("#6B7280");
-            btnLimpiar.ForeColor = Color.White;
-            btnLimpiar.FlatStyle = FlatStyle.Flat;
-            btnLimpiar.FlatAppearance.BorderSize = 0;
-            btnLimpiar.Cursor = Cursors.Hand;
-
-            // Botón Cerrar (Rojo ladrillo)
-            btnCerrar.BackColor = ColorTranslator.FromHtml("#A63D40");
-            btnCerrar.ForeColor = Color.White;
-            btnCerrar.FlatStyle = FlatStyle.Flat;
-            btnCerrar.FlatAppearance.BorderSize = 0;
-            btnCerrar.Cursor = Cursors.Hand;
+            RedondeoHelper.Redondear(panel2, 15);
+            RedondeoHelper.Redondear(panel11, 15);
+            RedondeoHelper.Redondear(panel5, 15);
+            RedondeoHelper.Redondear(panel4, 15);
+            RedondeoHelper.Redondear(btnConsultar, 15);
+            RedondeoHelper.Redondear(btnLimpiar, 15);
 
             // ==========================================
             // 4. DATAGRIDVIEW (LA TABLA DE RESULTADOS)
@@ -108,6 +53,21 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             // Celdas seleccionadas (Azul medio con texto blanco)
             dgvResultados.DefaultCellStyle.SelectionBackColor = ColorTranslator.FromHtml("#2F5D8C");
             dgvResultados.DefaultCellStyle.SelectionForeColor = Color.White;
+        }
+
+        private void grpFiltros_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        private void panel2_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void panel11_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

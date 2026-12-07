@@ -248,6 +248,7 @@
             btnCrear.BackColor = Color.FromArgb(31, 58, 95);
             btnCrear.Cursor = Cursors.Hand;
             btnCrear.FlatAppearance.BorderSize = 0;
+            btnCrear.FlatStyle = FlatStyle.Popup;
             btnCrear.ForeColor = Color.White;
             btnCrear.Location = new Point(31, 410);
             btnCrear.Name = "btnCrear";
@@ -262,6 +263,7 @@
             btnConsultar.BackColor = Color.FromArgb(47, 93, 140);
             btnConsultar.Cursor = Cursors.Hand;
             btnConsultar.FlatAppearance.BorderColor = Color.FromArgb(31, 58, 95);
+            btnConsultar.FlatStyle = FlatStyle.Popup;
             btnConsultar.ForeColor = Color.White;
             btnConsultar.Location = new Point(199, 410);
             btnConsultar.Name = "btnConsultar";
@@ -275,6 +277,7 @@
             btnActualizar.BackColor = Color.FromArgb(47, 93, 140);
             btnActualizar.Cursor = Cursors.Hand;
             btnActualizar.FlatAppearance.BorderColor = Color.FromArgb(31, 58, 95);
+            btnActualizar.FlatStyle = FlatStyle.Popup;
             btnActualizar.ForeColor = Color.White;
             btnActualizar.Location = new Point(380, 410);
             btnActualizar.Name = "btnActualizar";
@@ -289,6 +292,7 @@
             btnEliminar.BackColor = Color.Brown;
             btnEliminar.Cursor = Cursors.Hand;
             btnEliminar.FlatAppearance.BorderSize = 0;
+            btnEliminar.FlatStyle = FlatStyle.Popup;
             btnEliminar.ForeColor = Color.White;
             btnEliminar.Location = new Point(764, 410);
             btnEliminar.Name = "btnEliminar";
@@ -303,6 +307,7 @@
             btnLimpiar.BackColor = Color.DimGray;
             btnLimpiar.Cursor = Cursors.Hand;
             btnLimpiar.FlatAppearance.BorderSize = 0;
+            btnLimpiar.FlatStyle = FlatStyle.Popup;
             btnLimpiar.ForeColor = Color.White;
             btnLimpiar.Location = new Point(939, 410);
             btnLimpiar.Name = "btnLimpiar";

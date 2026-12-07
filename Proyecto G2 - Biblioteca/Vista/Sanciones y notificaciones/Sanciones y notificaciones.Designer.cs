@@ -28,6 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
             grpDatosSancion = new GroupBox();
             lblIdSancion = new Label();
             txtIdSancion = new TextBox();
@@ -57,32 +59,32 @@
             btnEliminar = new Button();
             btnLimpiar = new Button();
             btnCerrar = new Button();
-            grpRegistros = new GroupBox();
-            dgvSanciones = new DataGridView();
-            colId = new DataGridViewTextBoxColumn();
-            colUsuario = new DataGridViewTextBoxColumn();
-            colLibro = new DataGridViewTextBoxColumn();
-            colTipoGestion = new DataGridViewTextBoxColumn();
-            colMotivo = new DataGridViewTextBoxColumn();
-            colDiasRetraso = new DataGridViewTextBoxColumn();
-            colMontoMulta = new DataGridViewTextBoxColumn();
-            colFechaVencimiento = new DataGridViewTextBoxColumn();
-            colAlertaEnviada = new DataGridViewCheckBoxColumn();
-            colPagada = new DataGridViewCheckBoxColumn();
             grpAlertas = new GroupBox();
             lstHistorialAlertas = new ListBox();
             lblTotalRegistros = new Label();
+            panel1 = new Panel();
+            panel2 = new Panel();
+            label1 = new Label();
+            
+            colIsbn = new DataGridViewTextBoxColumn();
+            colTitulo = new DataGridViewTextBoxColumn();
+            colAutor = new DataGridViewTextBoxColumn();
+            colCategoria = new DataGridViewTextBoxColumn();
+            colEditorial = new DataGridViewTextBoxColumn();
+            colEjemplares = new DataGridViewTextBoxColumn();
             grpDatosSancion.SuspendLayout();
             grpMotivoMulta.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)picReferencia).BeginInit();
-            grpRegistros.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvSanciones).BeginInit();
             grpAlertas.SuspendLayout();
+            panel1.SuspendLayout();
+            panel2.SuspendLayout();
+
             SuspendLayout();
             // 
             // grpDatosSancion
             // 
             grpDatosSancion.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+            grpDatosSancion.BackColor = Color.Transparent;
             grpDatosSancion.Controls.Add(lblIdSancion);
             grpDatosSancion.Controls.Add(txtIdSancion);
             grpDatosSancion.Controls.Add(lblUsuario);
@@ -121,7 +123,7 @@
             lblIdSancion.AutoSize = true;
             lblIdSancion.Location = new Point(20, 36);
             lblIdSancion.Name = "lblIdSancion";
-            lblIdSancion.Size = new Size(23, 19);
+            lblIdSancion.Size = new Size(27, 23);
             lblIdSancion.TabIndex = 0;
             lblIdSancion.Text = "ID";
             // 
@@ -130,7 +132,7 @@
             txtIdSancion.Location = new Point(165, 33);
             txtIdSancion.Name = "txtIdSancion";
             txtIdSancion.ReadOnly = true;
-            txtIdSancion.Size = new Size(90, 25);
+            txtIdSancion.Size = new Size(90, 30);
             txtIdSancion.TabIndex = 1;
             // 
             // lblUsuario
@@ -138,7 +140,7 @@
             lblUsuario.AutoSize = true;
             lblUsuario.Location = new Point(20, 76);
             lblUsuario.Name = "lblUsuario";
-            lblUsuario.Size = new Size(56, 19);
+            lblUsuario.Size = new Size(68, 23);
             lblUsuario.TabIndex = 2;
             lblUsuario.Text = "Usuario";
             // 
@@ -146,7 +148,7 @@
             // 
             txtUsuario.Location = new Point(165, 73);
             txtUsuario.Name = "txtUsuario";
-            txtUsuario.Size = new Size(230, 25);
+            txtUsuario.Size = new Size(230, 30);
             txtUsuario.TabIndex = 3;
             txtUsuario.TextChanged += txtUsuario_TextChanged_1;
             txtUsuario.KeyPress += txtUsuario_KeyPress_1;
@@ -157,7 +159,7 @@
             lblLibro.AutoSize = true;
             lblLibro.Location = new Point(20, 116);
             lblLibro.Name = "lblLibro";
-            lblLibro.Size = new Size(40, 19);
+            lblLibro.Size = new Size(48, 23);
             lblLibro.TabIndex = 4;
             lblLibro.Text = "Libro";
             // 
@@ -165,7 +167,7 @@
             // 
             txtLibro.Location = new Point(165, 113);
             txtLibro.Name = "txtLibro";
-            txtLibro.Size = new Size(230, 25);
+            txtLibro.Size = new Size(230, 30);
             txtLibro.TabIndex = 5;
             txtLibro.KeyPress += txtLibro_KeyPress_1;
             txtLibro.Leave += txtLibro_Leave_1;
@@ -175,7 +177,7 @@
             lblTipoGestion.AutoSize = true;
             lblTipoGestion.Location = new Point(20, 156);
             lblTipoGestion.Name = "lblTipoGestion";
-            lblTipoGestion.Size = new Size(103, 19);
+            lblTipoGestion.Size = new Size(128, 23);
             lblTipoGestion.TabIndex = 6;
             lblTipoGestion.Text = "Tipo de gestión";
             // 
@@ -185,7 +187,7 @@
             cboTipoGestion.FormattingEnabled = true;
             cboTipoGestion.Location = new Point(165, 153);
             cboTipoGestion.Name = "cboTipoGestion";
-            cboTipoGestion.Size = new Size(230, 25);
+            cboTipoGestion.Size = new Size(230, 31);
             cboTipoGestion.TabIndex = 7;
             cboTipoGestion.SelectedIndexChanged += cboTipoGestion_SelectedIndexChanged_1;
             // 
@@ -194,7 +196,7 @@
             lblDiasRetraso.AutoSize = true;
             lblDiasRetraso.Location = new Point(425, 36);
             lblDiasRetraso.Name = "lblDiasRetraso";
-            lblDiasRetraso.Size = new Size(101, 19);
+            lblDiasRetraso.Size = new Size(124, 23);
             lblDiasRetraso.TabIndex = 8;
             lblDiasRetraso.Text = "Días de retraso";
             // 
@@ -202,7 +204,7 @@
             // 
             txtDiasRetraso.Location = new Point(575, 33);
             txtDiasRetraso.Name = "txtDiasRetraso";
-            txtDiasRetraso.Size = new Size(110, 25);
+            txtDiasRetraso.Size = new Size(110, 30);
             txtDiasRetraso.TabIndex = 9;
             txtDiasRetraso.Text = "0";
             txtDiasRetraso.TextChanged += txtDiasRetraso_TextChanged_1;
@@ -213,7 +215,7 @@
             lblMontoMulta.AutoSize = true;
             lblMontoMulta.Location = new Point(425, 76);
             lblMontoMulta.Name = "lblMontoMulta";
-            lblMontoMulta.Size = new Size(90, 19);
+            lblMontoMulta.Size = new Size(110, 23);
             lblMontoMulta.TabIndex = 10;
             lblMontoMulta.Text = "Monto multa";
             // 
@@ -222,7 +224,7 @@
             txtMontoMulta.Location = new Point(575, 73);
             txtMontoMulta.Name = "txtMontoMulta";
             txtMontoMulta.ReadOnly = true;
-            txtMontoMulta.Size = new Size(110, 25);
+            txtMontoMulta.Size = new Size(110, 30);
             txtMontoMulta.TabIndex = 11;
             txtMontoMulta.Text = "0.00";
             txtMontoMulta.KeyPress += txtMontoMulta_KeyPress_1;
@@ -233,7 +235,7 @@
             lblFechaVencimiento.AutoSize = true;
             lblFechaVencimiento.Location = new Point(425, 116);
             lblFechaVencimiento.Name = "lblFechaVencimiento";
-            lblFechaVencimiento.Size = new Size(84, 19);
+            lblFechaVencimiento.Size = new Size(105, 23);
             lblFechaVencimiento.TabIndex = 12;
             lblFechaVencimiento.Text = "Vencimiento";
             // 
@@ -242,7 +244,7 @@
             dtpFechaVencimiento.Format = DateTimePickerFormat.Short;
             dtpFechaVencimiento.Location = new Point(575, 113);
             dtpFechaVencimiento.Name = "dtpFechaVencimiento";
-            dtpFechaVencimiento.Size = new Size(155, 25);
+            dtpFechaVencimiento.Size = new Size(155, 30);
             dtpFechaVencimiento.TabIndex = 13;
             dtpFechaVencimiento.ValueChanged += dtpFechaVencimiento_ValueChanged_1;
             // 
@@ -251,7 +253,7 @@
             lblFechaRegistro.AutoSize = true;
             lblFechaRegistro.Location = new Point(425, 156);
             lblFechaRegistro.Name = "lblFechaRegistro";
-            lblFechaRegistro.Size = new Size(95, 19);
+            lblFechaRegistro.Size = new Size(117, 23);
             lblFechaRegistro.TabIndex = 14;
             lblFechaRegistro.Text = "Fecha registro";
             // 
@@ -260,7 +262,7 @@
             dtpFechaRegistro.Format = DateTimePickerFormat.Short;
             dtpFechaRegistro.Location = new Point(575, 153);
             dtpFechaRegistro.Name = "dtpFechaRegistro";
-            dtpFechaRegistro.Size = new Size(155, 25);
+            dtpFechaRegistro.Size = new Size(155, 30);
             dtpFechaRegistro.TabIndex = 15;
             dtpFechaRegistro.ValueChanged += dtpFechaRegistro_ValueChanged_1;
             // 
@@ -281,7 +283,7 @@
             rdoMorosidad.Checked = true;
             rdoMorosidad.Location = new Point(15, 32);
             rdoMorosidad.Name = "rdoMorosidad";
-            rdoMorosidad.Size = new Size(93, 23);
+            rdoMorosidad.Size = new Size(112, 27);
             rdoMorosidad.TabIndex = 0;
             rdoMorosidad.TabStop = true;
             rdoMorosidad.Text = "Morosidad";
@@ -293,7 +295,7 @@
             rdoDeterioro.AutoSize = true;
             rdoDeterioro.Location = new Point(132, 32);
             rdoDeterioro.Name = "rdoDeterioro";
-            rdoDeterioro.Size = new Size(85, 23);
+            rdoDeterioro.Size = new Size(103, 27);
             rdoDeterioro.TabIndex = 1;
             rdoDeterioro.Text = "Deterioro";
             rdoDeterioro.UseVisualStyleBackColor = true;
@@ -306,7 +308,7 @@
             chkEnviarAlerta.CheckState = CheckState.Checked;
             chkEnviarAlerta.Location = new Point(750, 114);
             chkEnviarAlerta.Name = "chkEnviarAlerta";
-            chkEnviarAlerta.Size = new Size(177, 23);
+            chkEnviarAlerta.Size = new Size(221, 27);
             chkEnviarAlerta.TabIndex = 17;
             chkEnviarAlerta.Text = "Enviar alerta/notificación";
             chkEnviarAlerta.UseVisualStyleBackColor = true;
@@ -317,7 +319,7 @@
             chkMultaPagada.AutoSize = true;
             chkMultaPagada.Location = new Point(750, 148);
             chkMultaPagada.Name = "chkMultaPagada";
-            chkMultaPagada.Size = new Size(113, 23);
+            chkMultaPagada.Size = new Size(138, 27);
             chkMultaPagada.TabIndex = 18;
             chkMultaPagada.Text = "Multa pagada";
             chkMultaPagada.UseVisualStyleBackColor = true;
@@ -393,116 +395,6 @@
             btnCerrar.UseVisualStyleBackColor = true;
             btnCerrar.Click += btnCerrar_Click_1;
             // 
-            // grpRegistros
-            // 
-            grpRegistros.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            grpRegistros.Controls.Add(dgvSanciones);
-            grpRegistros.Location = new Point(15, 302);
-            grpRegistros.Name = "grpRegistros";
-            grpRegistros.Padding = new Padding(10);
-            grpRegistros.Size = new Size(845, 495);
-            grpRegistros.TabIndex = 1;
-            grpRegistros.TabStop = false;
-            grpRegistros.Text = "Sanciones, notificaciones y recordatorios";
-            // 
-            // dgvSanciones
-            // 
-            dgvSanciones.AllowUserToAddRows = false;
-            dgvSanciones.AllowUserToDeleteRows = false;
-            dgvSanciones.BackgroundColor = SystemColors.Window;
-            dgvSanciones.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvSanciones.Columns.AddRange(new DataGridViewColumn[] { colId, colUsuario, colLibro, colTipoGestion, colMotivo, colDiasRetraso, colMontoMulta, colFechaVencimiento, colAlertaEnviada, colPagada });
-            dgvSanciones.Dock = DockStyle.Fill;
-            dgvSanciones.Location = new Point(10, 28);
-            dgvSanciones.MultiSelect = false;
-            dgvSanciones.Name = "dgvSanciones";
-            dgvSanciones.ReadOnly = true;
-            dgvSanciones.RowHeadersVisible = false;
-            dgvSanciones.RowHeadersWidth = 51;
-            dgvSanciones.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvSanciones.Size = new Size(825, 457);
-            dgvSanciones.TabIndex = 0;
-            dgvSanciones.CellClick += dgvSanciones_CellClick_1;
-            // 
-            // colId
-            // 
-            colId.HeaderText = "ID";
-            colId.MinimumWidth = 6;
-            colId.Name = "colId";
-            colId.ReadOnly = true;
-            colId.Width = 55;
-            // 
-            // colUsuario
-            // 
-            colUsuario.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colUsuario.HeaderText = "Usuario";
-            colUsuario.MinimumWidth = 6;
-            colUsuario.Name = "colUsuario";
-            colUsuario.ReadOnly = true;
-            // 
-            // colLibro
-            // 
-            colLibro.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colLibro.HeaderText = "Libro";
-            colLibro.MinimumWidth = 6;
-            colLibro.Name = "colLibro";
-            colLibro.ReadOnly = true;
-            // 
-            // colTipoGestion
-            // 
-            colTipoGestion.HeaderText = "Tipo";
-            colTipoGestion.MinimumWidth = 6;
-            colTipoGestion.Name = "colTipoGestion";
-            colTipoGestion.ReadOnly = true;
-            colTipoGestion.Width = 110;
-            // 
-            // colMotivo
-            // 
-            colMotivo.HeaderText = "Motivo";
-            colMotivo.MinimumWidth = 6;
-            colMotivo.Name = "colMotivo";
-            colMotivo.ReadOnly = true;
-            // 
-            // colDiasRetraso
-            // 
-            colDiasRetraso.HeaderText = "Días";
-            colDiasRetraso.MinimumWidth = 6;
-            colDiasRetraso.Name = "colDiasRetraso";
-            colDiasRetraso.ReadOnly = true;
-            colDiasRetraso.Width = 65;
-            // 
-            // colMontoMulta
-            // 
-            colMontoMulta.HeaderText = "Multa";
-            colMontoMulta.MinimumWidth = 6;
-            colMontoMulta.Name = "colMontoMulta";
-            colMontoMulta.ReadOnly = true;
-            colMontoMulta.Width = 80;
-            // 
-            // colFechaVencimiento
-            // 
-            colFechaVencimiento.HeaderText = "Vencimiento";
-            colFechaVencimiento.MinimumWidth = 6;
-            colFechaVencimiento.Name = "colFechaVencimiento";
-            colFechaVencimiento.ReadOnly = true;
-            colFechaVencimiento.Width = 105;
-            // 
-            // colAlertaEnviada
-            // 
-            colAlertaEnviada.HeaderText = "Alerta";
-            colAlertaEnviada.MinimumWidth = 6;
-            colAlertaEnviada.Name = "colAlertaEnviada";
-            colAlertaEnviada.ReadOnly = true;
-            colAlertaEnviada.Width = 65;
-            // 
-            // colPagada
-            // 
-            colPagada.HeaderText = "Pagada";
-            colPagada.MinimumWidth = 6;
-            colPagada.Name = "colPagada";
-            colPagada.ReadOnly = true;
-            colPagada.Width = 70;
-            // 
             // grpAlertas
             // 
             grpAlertas.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Right;
@@ -519,9 +411,9 @@
             // 
             lstHistorialAlertas.Dock = DockStyle.Fill;
             lstHistorialAlertas.FormattingEnabled = true;
-            lstHistorialAlertas.Location = new Point(10, 28);
+            lstHistorialAlertas.Location = new Point(10, 33);
             lstHistorialAlertas.Name = "lstHistorialAlertas";
-            lstHistorialAlertas.Size = new Size(294, 457);
+            lstHistorialAlertas.Size = new Size(294, 452);
             lstHistorialAlertas.TabIndex = 0;
             lstHistorialAlertas.SelectedIndexChanged += lstHistorialAlertas_SelectedIndexChanged_1;
             // 
@@ -531,19 +423,134 @@
             lblTotalRegistros.AutoSize = true;
             lblTotalRegistros.Location = new Point(15, 807);
             lblTotalRegistros.Name = "lblTotalRegistros";
-            lblTotalRegistros.Size = new Size(110, 19);
+            lblTotalRegistros.Size = new Size(134, 23);
             lblTotalRegistros.TabIndex = 3;
             lblTotalRegistros.Text = "Total registros: 0";
             // 
+            // panel1
+            // 
+            panel1.BackColor = Color.FromArgb(246, 241, 231);
+            panel1.Controls.Add(panel2);
+            panel1.Location = new Point(2, -4);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(1204, 844);
+            panel1.TabIndex = 4;
+            // 
+            // panel2
+            // 
+            panel2.BackColor = Color.White;
+            panel2.Controls.Add(label1);
+            panel2.Controls.Add(dgvSanciones);
+            panel2.Location = new Point(13, 455);
+            panel2.Name = "panel2";
+            panel2.Size = new Size(851, 336);
+            panel2.TabIndex = 12;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.ForeColor = Color.FromArgb(31, 58, 95);
+            label1.Location = new Point(20, 19);
+            label1.Name = "label1";
+            label1.Size = new Size(400, 28);
+            label1.TabIndex = 16;
+            label1.Text = "Sanciones, notificaciones y recordatorios";
+            // 
+            // dgvSanciones
+            // 
+            dgvSanciones.AllowUserToAddRows = false;
+            dgvSanciones.AllowUserToDeleteRows = false;
+            dgvSanciones.AllowUserToResizeRows = false;
+            dataGridViewCellStyle1.BackColor = Color.WhiteSmoke;
+            dgvSanciones.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dgvSanciones.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvSanciones.BackgroundColor = SystemColors.Window;
+            dgvSanciones.BorderStyle = BorderStyle.None;
+            dgvSanciones.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
+            dgvSanciones.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = Color.LightSteelBlue;
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 10F);
+            dataGridViewCellStyle2.ForeColor = Color.Black;
+            dataGridViewCellStyle2.SelectionBackColor = Color.LightSteelBlue;
+            dataGridViewCellStyle2.SelectionForeColor = Color.Black;
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.True;
+            dgvSanciones.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dgvSanciones.ColumnHeadersHeight = 32;
+            dgvSanciones.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            dgvSanciones.Columns.AddRange(new DataGridViewColumn[] { colIsbn, colTitulo, colAutor, colCategoria, colEditorial, colEjemplares });
+            dgvSanciones.EnableHeadersVisualStyles = false;
+            dgvSanciones.GridColor = SystemColors.ButtonHighlight;
+            dgvSanciones.Location = new Point(20, 50);
+            dgvSanciones.MultiSelect = false;
+            dgvSanciones.Name = "dgvSanciones";
+            dgvSanciones.ReadOnly = true;
+            dgvSanciones.RowHeadersVisible = false;
+            dgvSanciones.RowHeadersWidth = 51;
+            dgvSanciones.RowTemplate.Height = 28;
+            dgvSanciones.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvSanciones.Size = new Size(812, 279);
+            dgvSanciones.TabIndex = 11;
+            dgvSanciones.CellContentClick += this.dgvSanciones_CellContentClick_1;
+            // 
+            // colIsbn
+            // 
+            colIsbn.FillWeight = 20F;
+            colIsbn.HeaderText = "ID";
+            colIsbn.MinimumWidth = 6;
+            colIsbn.Name = "colIsbn";
+            colIsbn.ReadOnly = true;
+            // 
+            // colTitulo
+            // 
+            colTitulo.FillWeight = 30F;
+            colTitulo.HeaderText = "Usuario";
+            colTitulo.MinimumWidth = 6;
+            colTitulo.Name = "colTitulo";
+            colTitulo.ReadOnly = true;
+            // 
+            // colAutor
+            // 
+            colAutor.FillWeight = 25F;
+            colAutor.HeaderText = "Libro";
+            colAutor.MinimumWidth = 6;
+            colAutor.Name = "colAutor";
+            colAutor.ReadOnly = true;
+            // 
+            // colCategoria
+            // 
+            colCategoria.FillWeight = 15F;
+            colCategoria.HeaderText = "Tipo de Gestion";
+            colCategoria.MinimumWidth = 6;
+            colCategoria.Name = "colCategoria";
+            colCategoria.ReadOnly = true;
+            // 
+            // colEditorial
+            // 
+            colEditorial.FillWeight = 15F;
+            colEditorial.HeaderText = "Dias de retraso";
+            colEditorial.MinimumWidth = 6;
+            colEditorial.Name = "colEditorial";
+            colEditorial.ReadOnly = true;
+            // 
+            // colEjemplares
+            // 
+            colEjemplares.FillWeight = 12F;
+            colEjemplares.HeaderText = "Monto Multa";
+            colEjemplares.MinimumWidth = 6;
+            colEjemplares.Name = "colEjemplares";
+            colEjemplares.ReadOnly = true;
+            // 
             // Sanciones_y_notificaciones
             // 
-            AutoScaleDimensions = new SizeF(7F, 17F);
+            AutoScaleDimensions = new SizeF(9F, 23F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1201, 840);
             Controls.Add(lblTotalRegistros);
             Controls.Add(grpAlertas);
-            Controls.Add(grpRegistros);
             Controls.Add(grpDatosSancion);
+            Controls.Add(panel1);
             Font = new Font("Segoe UI", 10F);
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
@@ -558,9 +565,11 @@
             grpMotivoMulta.ResumeLayout(false);
             grpMotivoMulta.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)picReferencia).EndInit();
-            grpRegistros.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)dgvSanciones).EndInit();
             grpAlertas.ResumeLayout(false);
+            panel1.ResumeLayout(false);
+            panel2.ResumeLayout(false);
+            panel2.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvSanciones).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -598,6 +607,14 @@
         private Button btnCerrar;
         private GroupBox grpRegistros;
         private DataGridView dgvSanciones;
+        private Panel panel2;
+        private Label label1;
+        private DataGridViewTextBoxColumn colIsbn;
+        private DataGridViewTextBoxColumn colTitulo;
+        private DataGridViewTextBoxColumn colAutor;
+        private DataGridViewTextBoxColumn colCategoria;
+        private DataGridViewTextBoxColumn colEditorial;
+        private DataGridViewTextBoxColumn colEjemplares;
         private DataGridViewTextBoxColumn colId;
         private DataGridViewTextBoxColumn colUsuario;
         private DataGridViewTextBoxColumn colLibro;
@@ -611,5 +628,7 @@
         private GroupBox grpAlertas;
         private ListBox lstHistorialAlertas;
         private Label lblTotalRegistros;
+        private Panel panel1;
+        
     }
 }

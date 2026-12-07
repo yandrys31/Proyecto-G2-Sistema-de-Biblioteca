@@ -614,6 +614,21 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             omitirSalida = false;
             txtUsuario.Focus();
         }
+
+        private void grpRegistros_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        private void dgvSanciones_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void dgvSanciones_CellContentClick_1(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
     }
 }
 

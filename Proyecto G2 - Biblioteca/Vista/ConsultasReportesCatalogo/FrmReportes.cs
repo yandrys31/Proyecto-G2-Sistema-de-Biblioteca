@@ -14,5 +14,16 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista
         {
             InitializeComponent();
         }
+
+        private void FrmReportes_Load(object sender, EventArgs e)
+        {
+            RedondeoHelper.Redondear(panel11, 15);
+            RedondeoHelper.Redondear(panel2, 15);
+            RedondeoHelper.Redondear(panel5, 15);
+            RedondeoHelper.Redondear(panel4, 15);
+            RedondeoHelper.Redondear(panel14, 15);
+            RedondeoHelper.Redondear(btnConsultar, 15);
+            RedondeoHelper.Redondear(btnLimpiar, 15);
+        }
     }
 }
