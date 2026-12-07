@@ -18,7 +18,20 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
 
         private void FrmLibros_Load_1(object sender, EventArgs e)
         {
-
+            RedondeoHelper.Redondear(panel2, 15);
+            RedondeoHelper.Redondear(panel3, 15);
+            RedondeoHelper.Redondear(panel4, 15);
+            RedondeoHelper.Redondear(panel5, 15);
+            RedondeoHelper.Redondear(panel6, 15);
+            RedondeoHelper.Redondear(panel7, 15);
+            RedondeoHelper.Redondear(panel8, 15);
+            RedondeoHelper.Redondear(panel9, 15);
+            RedondeoHelper.Redondear(panel9, 11);
+            RedondeoHelper.Redondear(btnCrear, 15);
+            RedondeoHelper.Redondear(btnActualizar, 15);
+            RedondeoHelper.Redondear(btnConsultar, 15);
+            RedondeoHelper.Redondear(btnLimpiar, 15);
+            RedondeoHelper.Redondear(btnEliminar, 15);
             // ===================== DESABILITAR BOTONES =====================
 
             btnActualizar.Enabled = false;

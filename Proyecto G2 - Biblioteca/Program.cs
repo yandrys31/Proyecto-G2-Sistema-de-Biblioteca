@@ -1,4 +1,5 @@
 using Proyecto_G2___Yandry_Cepeda.Vista;
+using Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores;
 using Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones;
 using Proyecto_G2___Yandry_Cepeda.Vistas;
 namespace Proyecto_G2___Yandry_Cepeda
@@ -14,7 +15,7 @@ namespace Proyecto_G2___Yandry_Cepeda
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
-            Application.Run(new FormPrincipal());
+            Application.Run(new FrmLibros());
         }
     }
 }
