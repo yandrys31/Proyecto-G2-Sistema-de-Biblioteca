@@ -287,9 +287,9 @@
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1120, 612);
-            Controls.Add(button4);
-            Controls.Add(button3);
-            Controls.Add(button2);
+            Controls.Add(btnIngresar);
+            Controls.Add(btnEliminar);
+            Controls.Add(btnModificar);
             Controls.Add(textBox6);
             Controls.Add(label10);
             Controls.Add(textBox5);
@@ -336,15 +336,13 @@
         private DataGridViewTextBoxColumn Column9;
         private DataGridViewTextBoxColumn Column10;
         private Label label4;
-        private Button button1;
-        private TextBox textBox1;
         private Label label3;
-        private ComboBox comboBox1;
+        private ComboBox cmbBuscarCategoria;
         private Label label2;
         private Label label1;
-        private Button button2;
-        private Button button3;
-        private Button button4;
+        private Button btnBuscar;
+        private Button btnModificar;
+        private Button btnEliminar;
     }
 
     }
