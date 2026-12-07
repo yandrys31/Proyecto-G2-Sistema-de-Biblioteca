@@ -376,6 +376,8 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             btnEliminar.Enabled = haySeleccion;
         }
 
+        // ================ EVENTOS DE CAMBIO DE COLOR ============= //
+
         private void cboAutor_SelectedIndexChanged_1(object sender, EventArgs e)
         {
             if (cboAutor.SelectedIndex != -1)
