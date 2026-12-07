@@ -79,5 +79,12 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.GestionPrestamosDevoluciones
                 groupBox1.Text = "  texto temporal tipo historial \n 3333333333333333333333";
             }
         }
+
+        private void groupBox1_Enter(object sender, EventArgs e)
+        {
+
+
+
+        }
     }
 }

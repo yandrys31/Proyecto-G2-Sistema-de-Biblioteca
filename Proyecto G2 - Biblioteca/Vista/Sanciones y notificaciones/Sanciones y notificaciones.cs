@@ -43,6 +43,21 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
         // Configura valores iniciales, listas, fechas, estado de botones y reglas al cargar la vista
         private void Sanciones_y_notificaciones_Load(object sender, EventArgs e)
         {
+            RedondeoHelper.Redondear(panel5, 15);
+            RedondeoHelper.Redondear(panel1, 15);
+            RedondeoHelper.Redondear(panel3, 15);
+            RedondeoHelper.Redondear(panel2, 15);
+            RedondeoHelper.Redondear(panel3, 15);
+            RedondeoHelper.Redondear(grpMotivoMulta, 15);
+            RedondeoHelper.Redondear(btnCrear, 15);
+            RedondeoHelper.Redondear(btnActualizar, 15);
+            RedondeoHelper.Redondear(btnCalcular, 15);
+            RedondeoHelper.Redondear(btnEliminar, 15);
+            RedondeoHelper.Redondear(btnLimpiar, 15);
+            RedondeoHelper.Redondear(btnCerrar, 15);
+
+
+
             this.AutoValidate = AutoValidate.EnableAllowFocusChange;
             btnCerrar.CausesValidation = false;
             btnLimpiar.CausesValidation = false;
@@ -614,7 +629,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             omitirSalida = false;
             txtUsuario.Focus();
         }
-
         private void grpRegistros_Enter(object sender, EventArgs e)
         {
 
@@ -626,6 +640,11 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
         }
 
         private void dgvSanciones_CellContentClick_1(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void grpAlertas_Enter(object sender, EventArgs e)
         {
 
         }
