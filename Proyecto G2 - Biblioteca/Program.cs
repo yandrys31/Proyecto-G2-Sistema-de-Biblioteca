@@ -1,4 +1,5 @@
 using Proyecto_G2___Yandry_Cepeda.Vista;
+using Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones;
 using Proyecto_G2___Yandry_Cepeda.Vistas;
 namespace Proyecto_G2___Yandry_Cepeda
 {
