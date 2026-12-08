@@ -72,7 +72,7 @@
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
             menuStrip1.Padding = new Padding(7, 3, 0, 3);
-            menuStrip1.Size = new Size(1192, 30);
+            menuStrip1.Size = new Size(1043, 30);
             menuStrip1.TabIndex = 1;
             menuStrip1.Text = "menuStrip1";
             // 
@@ -86,14 +86,14 @@
             // registrarUsuariosToolStripMenuItem
             // 
             registrarUsuariosToolStripMenuItem.Name = "registrarUsuariosToolStripMenuItem";
-            registrarUsuariosToolStripMenuItem.Size = new Size(224, 26);
+            registrarUsuariosToolStripMenuItem.Size = new Size(211, 26);
             registrarUsuariosToolStripMenuItem.Text = "Registrar Usuarios";
             registrarUsuariosToolStripMenuItem.Click += registrarUsuariosToolStripMenuItem_Click;
             // 
             // gestionUsuariosToolStripMenuItem
             // 
             gestionUsuariosToolStripMenuItem.Name = "gestionUsuariosToolStripMenuItem";
-            gestionUsuariosToolStripMenuItem.Size = new Size(224, 26);
+            gestionUsuariosToolStripMenuItem.Size = new Size(211, 26);
             gestionUsuariosToolStripMenuItem.Text = "Gestion Usuarios";
             gestionUsuariosToolStripMenuItem.Click += gestionUsuariosToolStripMenuItem_Click;
             // 
@@ -143,7 +143,7 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1192, 903);
+            ClientSize = new Size(1043, 675);
             Controls.Add(menuStrip1);
             IsMdiContainer = true;
             MainMenuStrip = menuStrip1;
