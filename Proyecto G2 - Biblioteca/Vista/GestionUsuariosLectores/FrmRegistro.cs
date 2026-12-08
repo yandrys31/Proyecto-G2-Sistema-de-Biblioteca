@@ -268,5 +268,11 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores
                 MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
+        private void txtNombreCompleto_TextChanged(object sender, EventArgs e)
+        {
+
+
+
+        }
     }
 }
