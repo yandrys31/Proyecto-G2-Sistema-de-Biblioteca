@@ -40,37 +40,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores
         }
         private void ConfigurarValidaciones()
         {
-            // Solo letras y espacios en Nombre completo
-            txtNombreCompleto.KeyPress += TxtSoloLetrasEspacios_KeyPress;
-            txtNombreCompleto.Validating += TxtObligatorio_Validating;
-
-            // Solo números en Cédula / documento y Teléfono
-            txtDocumento.KeyPress += TxtSoloNumeros_KeyPress;
-            txtDocumento.Validating += TxtDocumento_Validating;
-
-            txtTelefono.KeyPress += TxtSoloNumeros_KeyPress;
-            txtTelefono.Validating += TxtTelefono_Validating;
-
-            // Formato de correo y obligatorio
-            txtCorreo.Validating += TxtCorreo_Validating;
-
-            // Nombre de usuario: alfanumérico, sin espacios y en minúsculas
-            txtUsuario.KeyPress += TxtAlfanumericoSinEspacios_KeyPress;
-            txtUsuario.TextChanged += TxtUsuario_TextChanged;
-            txtUsuario.Validating += TxtObligatorio_Validating;
-
-            // Selección obligatoria de listas y compatibilidad Tipo de registro <-> Rol
-            cmbTipoRegistro.SelectedIndexChanged += CmbTipoRegistro_SelectedIndexChanged;
-            cmbTipoRegistro.Validating += CmbObligatorio_Validating;
-
-            cmbRol.SelectedIndexChanged += CmbRol_SelectedIndexChanged;
-            cmbRol.Validating += CmbObligatorio_Validating;
-
-            // Estado inicial del lector obligatorio
-            txtEstadoLector.Validating += TxtObligatorio_Validating;
-
-            // Validación general al intentar registrar
-            btnRegistrar.Click += BtnRegistrar_Click;
+          
         }
 
         // 1. Solo letras y espacios

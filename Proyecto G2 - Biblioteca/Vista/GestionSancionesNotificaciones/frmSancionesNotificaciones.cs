@@ -285,8 +285,9 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
         // ============================================================
 
         // Usuario: solo permite letras, espacios y teclas de control
-        private void txtUsuario_KeyPress_1(object sender, KeyPressEventArgs e)
+        private void txtUsuario_KeyPress(object sender, KeyPressEventArgs e)
         {
+
             if (!char.IsControl(e.KeyChar) && !char.IsLetter(e.KeyChar) && !char.IsWhiteSpace(e.KeyChar))
             {
                 e.Handled = true;
@@ -294,7 +295,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
         }
 
         // Usuario: convierte automáticamente a mayúsculas manteniendo el cursor
-        private void txtUsuario_TextChanged_1(object sender, EventArgs e)
+        private void txtUsuario_TextChanged(object sender, EventArgs e)
         {
             if (actualizandoTexto) return;
 
@@ -648,6 +649,8 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
         {
 
         }
+
+      
     }
 }
 
