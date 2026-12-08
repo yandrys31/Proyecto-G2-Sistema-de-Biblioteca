@@ -82,7 +82,7 @@
             // 
             textBox6.BackColor = SystemColors.InactiveCaption;
             textBox6.BorderStyle = BorderStyle.None;
-            textBox6.Location = new Point(628, 555);
+            textBox6.Location = new Point(628, 609);
             textBox6.Margin = new Padding(3, 2, 3, 2);
             textBox6.Name = "textBox6";
             textBox6.Size = new Size(271, 16);
@@ -102,7 +102,7 @@
             // 
             txtEditorial.BackColor = SystemColors.InactiveCaption;
             txtEditorial.BorderStyle = BorderStyle.None;
-            txtEditorial.Location = new Point(336, 598);
+            txtEditorial.Location = new Point(336, 652);
             txtEditorial.Margin = new Padding(3, 2, 3, 2);
             txtEditorial.Name = "txtEditorial";
             txtEditorial.Size = new Size(271, 16);
@@ -112,7 +112,7 @@
             // 
             txtAutor.BackColor = SystemColors.InactiveCaption;
             txtAutor.BorderStyle = BorderStyle.None;
-            txtAutor.Location = new Point(336, 555);
+            txtAutor.Location = new Point(336, 609);
             txtAutor.Margin = new Padding(3, 2, 3, 2);
             txtAutor.Name = "txtAutor";
             txtAutor.Size = new Size(271, 16);
@@ -144,7 +144,7 @@
             // 
             txtCategoria.BackColor = SystemColors.InactiveCaption;
             txtCategoria.BorderStyle = BorderStyle.None;
-            txtCategoria.Location = new Point(39, 598);
+            txtCategoria.Location = new Point(39, 652);
             txtCategoria.Margin = new Padding(3, 2, 3, 2);
             txtCategoria.Name = "txtCategoria";
             txtCategoria.Size = new Size(271, 16);
@@ -154,7 +154,7 @@
             // 
             txtTitulo.BackColor = SystemColors.InactiveCaption;
             txtTitulo.BorderStyle = BorderStyle.None;
-            txtTitulo.Location = new Point(39, 555);
+            txtTitulo.Location = new Point(39, 609);
             txtTitulo.Margin = new Padding(3, 2, 3, 2);
             txtTitulo.Name = "txtTitulo";
             txtTitulo.Size = new Size(271, 16);
@@ -236,7 +236,7 @@
             btnModificar.FlatStyle = FlatStyle.Popup;
             btnModificar.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold);
             btnModificar.ForeColor = Color.FromArgb(31, 58, 95);
-            btnModificar.Location = new Point(939, 415);
+            btnModificar.Location = new Point(1066, 429);
             btnModificar.Margin = new Padding(3, 2, 3, 2);
             btnModificar.Name = "btnModificar";
             btnModificar.Size = new Size(105, 29);
@@ -251,7 +251,7 @@
             btnEliminar.FlatStyle = FlatStyle.Popup;
             btnEliminar.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold);
             btnEliminar.ForeColor = Color.White;
-            btnEliminar.Location = new Point(939, 356);
+            btnEliminar.Location = new Point(1066, 370);
             btnEliminar.Margin = new Padding(3, 2, 3, 2);
             btnEliminar.Name = "btnEliminar";
             btnEliminar.Size = new Size(105, 29);
@@ -266,7 +266,7 @@
             btnIngresar.FlatStyle = FlatStyle.Popup;
             btnIngresar.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold);
             btnIngresar.ForeColor = Color.White;
-            btnIngresar.Location = new Point(939, 289);
+            btnIngresar.Location = new Point(1066, 303);
             btnIngresar.Margin = new Padding(3, 2, 3, 2);
             btnIngresar.Name = "btnIngresar";
             btnIngresar.Size = new Size(105, 29);
@@ -293,7 +293,7 @@
             panel1.Location = new Point(-4, -2);
             panel1.Margin = new Padding(3, 2, 3, 2);
             panel1.Name = "panel1";
-            panel1.Size = new Size(1058, 634);
+            panel1.Size = new Size(1195, 797);
             panel1.TabIndex = 22;
             // 
             // dgvLibros
@@ -321,7 +321,7 @@
             dgvLibros.Columns.AddRange(new DataGridViewColumn[] { colIsbn, colTitulo, colAutor, colCategoria, colEditorial, colEjemplares });
             dgvLibros.EnableHeadersVisualStyles = false;
             dgvLibros.GridColor = SystemColors.ButtonHighlight;
-            dgvLibros.Location = new Point(31, 237);
+            dgvLibros.Location = new Point(31, 277);
             dgvLibros.Margin = new Padding(3, 2, 3, 2);
             dgvLibros.MultiSelect = false;
             dgvLibros.Name = "dgvLibros";
@@ -330,7 +330,7 @@
             dgvLibros.RowHeadersWidth = 51;
             dgvLibros.RowTemplate.Height = 28;
             dgvLibros.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvLibros.Size = new Size(893, 249);
+            dgvLibros.Size = new Size(1012, 241);
             dgvLibros.TabIndex = 73;
             // 
             // colIsbn
@@ -392,10 +392,10 @@
             panel2.Controls.Add(lblCategoria);
             panel2.Controls.Add(lblCriterio);
             panel2.Controls.Add(btnBuscar);
-            panel2.Location = new Point(31, 97);
+            panel2.Location = new Point(31, 114);
             panel2.Margin = new Padding(3, 2, 3, 2);
             panel2.Name = "panel2";
-            panel2.Size = new Size(989, 129);
+            panel2.Size = new Size(1140, 129);
             panel2.TabIndex = 72;
             // 
             // pictureBox2
@@ -474,10 +474,10 @@
             panel3.BackColor = Color.FromArgb(31, 58, 95);
             panel3.Controls.Add(label11);
             panel3.Controls.Add(label12);
-            panel3.Location = new Point(-59, 0);
+            panel3.Location = new Point(-55, 0);
             panel3.Margin = new Padding(3, 2, 3, 2);
             panel3.Name = "panel3";
-            panel3.Size = new Size(1110, 92);
+            panel3.Size = new Size(1247, 92);
             panel3.TabIndex = 71;
             // 
             // label11
@@ -511,17 +511,17 @@
             panel6.Controls.Add(label8);
             panel6.Controls.Add(label9);
             panel6.Controls.Add(label10);
-            panel6.Location = new Point(31, 497);
+            panel6.Location = new Point(31, 551);
             panel6.Margin = new Padding(3, 2, 3, 2);
             panel6.Name = "panel6";
-            panel6.Size = new Size(905, 126);
+            panel6.Size = new Size(1140, 129);
             panel6.TabIndex = 74;
             // 
             // FrmConsultas
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1051, 630);
+            ClientSize = new Size(1179, 758);
             Controls.Add(panel1);
             Margin = new Padding(3, 2, 3, 2);
             Name = "FrmConsultas";

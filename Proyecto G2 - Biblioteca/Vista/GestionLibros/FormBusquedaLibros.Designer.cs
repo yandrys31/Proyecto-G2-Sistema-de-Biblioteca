@@ -146,7 +146,7 @@
             panel2.Name = "panel2";
             panel2.Size = new Size(1130, 215);
             panel2.TabIndex = 19;
-            panel2.Paint += panel2_Paint;
+        
             // 
             // panel4
             // 
@@ -332,7 +332,7 @@
             panel11.Name = "panel11";
             panel11.Size = new Size(1130, 414);
             panel11.TabIndex = 18;
-            panel11.Paint += panel11_Paint;
+          
             // 
             // dgvResultados
             // 

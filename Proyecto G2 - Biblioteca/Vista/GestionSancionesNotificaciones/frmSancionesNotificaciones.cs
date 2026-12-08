@@ -6,7 +6,7 @@ using System.Windows.Forms;
 
 namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
 {
-    public partial class frmSancionesNotificaciones : Form
+    public partial class FrmSancionesNotificaciones : Form
     {
         // ============================================================
         // 1. CAMPOS Y ESTADO DEL FORMULARIO
@@ -37,7 +37,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
         // 2. CONSTRUCTOR
         // ============================================================
 
-        public frmSancionesNotificaciones()
+        public FrmSancionesNotificaciones()
         {
             InitializeComponent();
         }
@@ -410,8 +410,9 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
         }
 
         // Usuario: solo permite letras, espacios y teclas de control
-        private void txtUsuario_KeyPress_1(object sender, KeyPressEventArgs e)
+        private void txtUsuario_KeyPress(object sender, KeyPressEventArgs e)
         {
+
             if (!char.IsControl(e.KeyChar) && !char.IsLetter(e.KeyChar) && !char.IsWhiteSpace(e.KeyChar))
             {
                 e.Handled = true;

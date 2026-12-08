@@ -55,19 +55,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             dgvResultados.DefaultCellStyle.SelectionForeColor = Color.White;
         }
 
-        private void grpFiltros_Enter(object sender, EventArgs e)
-        {
-
-        }
-
-        private void panel2_Paint(object sender, PaintEventArgs e)
-        {
-
-        }
-
-        private void panel11_Paint(object sender, PaintEventArgs e)
-        {
-
-        }
+      
     }
 }

@@ -1,6 +1,6 @@
 ﻿namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
 {
-    partial class frmSancionesNotificaciones
+    partial class FrmSancionesNotificaciones
     {
         /// <summary>
         /// Required designer variable.
@@ -102,7 +102,7 @@
             // 
             lblTotalRegistros.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             lblTotalRegistros.AutoSize = true;
-            lblTotalRegistros.Location = new Point(15, 807);
+            lblTotalRegistros.Location = new Point(13, 729);
             lblTotalRegistros.Name = "lblTotalRegistros";
             lblTotalRegistros.Size = new Size(110, 19);
             lblTotalRegistros.TabIndex = 3;
@@ -111,14 +111,16 @@
             // panel1
             // 
             panel1.BackColor = Color.FromArgb(246, 241, 231);
+            panel1.Controls.Add(lblTotalRegistros);
             panel1.Controls.Add(panel4);
             panel1.Controls.Add(panel2);
             panel1.Controls.Add(panel3);
             panel1.Controls.Add(panel5);
             panel1.Location = new Point(2, -4);
             panel1.Name = "panel1";
-            panel1.Size = new Size(1204, 844);
+            panel1.Size = new Size(1187, 761);
             panel1.TabIndex = 4;
+            panel1.Paint += panel1_Paint;
             // 
             // panel4
             // 
@@ -127,7 +129,7 @@
             panel4.Controls.Add(label3);
             panel4.Location = new Point(-67, 0);
             panel4.Name = "panel4";
-            panel4.Size = new Size(1268, 123);
+            panel4.Size = new Size(1268, 90);
             panel4.TabIndex = 70;
             // 
             // label4
@@ -157,9 +159,9 @@
             panel2.BackColor = Color.White;
             panel2.Controls.Add(dgvSanciones);
             panel2.Controls.Add(label1);
-            panel2.Location = new Point(13, 472);
+            panel2.Location = new Point(13, 434);
             panel2.Name = "panel2";
-            panel2.Size = new Size(797, 336);
+            panel2.Size = new Size(758, 285);
             panel2.TabIndex = 12;
             // 
             // dgvSanciones
@@ -186,7 +188,7 @@
             dgvSanciones.Columns.AddRange(new DataGridViewColumn[] { dataGridViewTextBoxColumn1, dataGridViewTextBoxColumn2, dataGridViewTextBoxColumn3, dataGridViewTextBoxColumn4, dataGridViewTextBoxColumn5, dataGridViewTextBoxColumn6, Column1, Column2, Column3, Column4 });
             dgvSanciones.EnableHeadersVisualStyles = false;
             dgvSanciones.GridColor = SystemColors.ButtonHighlight;
-            dgvSanciones.Location = new Point(10, 50);
+            dgvSanciones.Location = new Point(3, 43);
             dgvSanciones.MultiSelect = false;
             dgvSanciones.Name = "dgvSanciones";
             dgvSanciones.ReadOnly = true;
@@ -195,7 +197,7 @@
             dgvSanciones.RowTemplate.Height = 28;
             dgvSanciones.ScrollBars = ScrollBars.Horizontal;
             dgvSanciones.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvSanciones.Size = new Size(779, 279);
+            dgvSanciones.Size = new Size(748, 235);
             dgvSanciones.TabIndex = 17;
             dgvSanciones.CellClick += dgvSanciones_CellClick_1;
             // 
@@ -301,9 +303,9 @@
             panel3.BackColor = Color.White;
             panel3.Controls.Add(label2);
             panel3.Controls.Add(lstHistorialAlertas);
-            panel3.Location = new Point(829, 475);
+            panel3.Location = new Point(812, 434);
             panel3.Name = "panel3";
-            panel3.Size = new Size(344, 336);
+            panel3.Size = new Size(344, 285);
             panel3.TabIndex = 17;
             // 
             // label2
@@ -322,7 +324,7 @@
             lstHistorialAlertas.FormattingEnabled = true;
             lstHistorialAlertas.Location = new Point(13, 53);
             lstHistorialAlertas.Name = "lstHistorialAlertas";
-            lstHistorialAlertas.Size = new Size(314, 276);
+            lstHistorialAlertas.Size = new Size(314, 208);
             lstHistorialAlertas.TabIndex = 0;
             lstHistorialAlertas.SelectedIndexChanged += lstHistorialAlertas_SelectedIndexChanged_1;
             // 
@@ -355,9 +357,9 @@
             panel5.Controls.Add(btnEliminar);
             panel5.Controls.Add(picReferencia);
             panel5.Controls.Add(grpMotivoMulta);
-            panel5.Location = new Point(13, 144);
+            panel5.Location = new Point(13, 111);
             panel5.Name = "panel5";
-            panel5.Size = new Size(1160, 306);
+            panel5.Size = new Size(1143, 306);
             panel5.TabIndex = 97;
             // 
             // txtBuscar
@@ -569,7 +571,7 @@
             btnActualizar.Name = "btnActualizar";
             btnActualizar.Size = new Size(115, 38);
             btnActualizar.TabIndex = 93;
-            btnActualizar.Text = "Actualizar";
+            btnActualizar.Text = "Modificar";
             btnActualizar.UseVisualStyleBackColor = true;
             btnActualizar.Click += btnActualizar_Click;
             // 
@@ -577,7 +579,7 @@
             // 
             btnCerrar.FlatStyle = FlatStyle.Popup;
             btnCerrar.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
-            btnCerrar.Location = new Point(1038, 256);
+            btnCerrar.Location = new Point(1021, 256);
             btnCerrar.Name = "btnCerrar";
             btnCerrar.Size = new Size(105, 38);
             btnCerrar.TabIndex = 96;
@@ -591,7 +593,7 @@
             btnLimpiar.FlatStyle = FlatStyle.Popup;
             btnLimpiar.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
             btnLimpiar.ForeColor = Color.White;
-            btnLimpiar.Location = new Point(915, 256);
+            btnLimpiar.Location = new Point(898, 256);
             btnLimpiar.Name = "btnLimpiar";
             btnLimpiar.Size = new Size(110, 38);
             btnLimpiar.TabIndex = 95;
@@ -605,7 +607,7 @@
             btnEliminar.FlatStyle = FlatStyle.Popup;
             btnEliminar.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
             btnEliminar.ForeColor = Color.White;
-            btnEliminar.Location = new Point(792, 256);
+            btnEliminar.Location = new Point(775, 256);
             btnEliminar.Name = "btnEliminar";
             btnEliminar.Size = new Size(110, 38);
             btnEliminar.TabIndex = 94;
@@ -616,7 +618,7 @@
             // picReferencia
             // 
             picReferencia.BorderStyle = BorderStyle.FixedSingle;
-            picReferencia.Location = new Point(1014, 10);
+            picReferencia.Location = new Point(990, 10);
             picReferencia.Name = "picReferencia";
             picReferencia.Size = new Size(135, 150);
             picReferencia.SizeMode = PictureBoxSizeMode.Zoom;
@@ -631,7 +633,7 @@
             grpMotivoMulta.Controls.Add(rdoMorosidad);
             grpMotivoMulta.Controls.Add(rdoDeterioro);
             grpMotivoMulta.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
-            grpMotivoMulta.Location = new Point(733, 10);
+            grpMotivoMulta.Location = new Point(716, 10);
             grpMotivoMulta.Name = "grpMotivoMulta";
             grpMotivoMulta.Size = new Size(253, 151);
             grpMotivoMulta.TabIndex = 87;
@@ -649,6 +651,7 @@
             chkEnviarAlerta.TabIndex = 88;
             chkEnviarAlerta.Text = "Enviar alerta/notificación";
             chkEnviarAlerta.UseVisualStyleBackColor = true;
+            chkEnviarAlerta.CheckedChanged += chkEnviarAlerta_CheckedChanged_1;
             // 
             // chkMultaPagada
             // 
@@ -659,6 +662,7 @@
             chkMultaPagada.TabIndex = 89;
             chkMultaPagada.Text = "Multa pagada";
             chkMultaPagada.UseVisualStyleBackColor = true;
+            chkMultaPagada.CheckedChanged += chkMultaPagada_CheckedChanged_1;
             // 
             // rdoMorosidad
             // 
@@ -671,6 +675,7 @@
             rdoMorosidad.TabStop = true;
             rdoMorosidad.Text = "Morosidad";
             rdoMorosidad.UseVisualStyleBackColor = true;
+            rdoMorosidad.CheckedChanged += rdoMorosidad_CheckedChanged_1;
             // 
             // rdoDeterioro
             // 
@@ -681,6 +686,7 @@
             rdoDeterioro.TabIndex = 1;
             rdoDeterioro.Text = "Deterioro";
             rdoDeterioro.UseVisualStyleBackColor = true;
+            rdoDeterioro.CheckedChanged += rdoDeterioro_CheckedChanged_1;
             // 
             // colIsbn
             // 
@@ -736,23 +742,22 @@
             colEjemplares.ReadOnly = true;
             colEjemplares.Width = 125;
             // 
-            // frmSancionesNotificaciones
+            // FrmSancionesNotificaciones
             // 
-            AutoScaleDimensions = new SizeF(7F, 17F);
-            AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1201, 840);
-            Controls.Add(lblTotalRegistros);
+            AutoScaleMode = AutoScaleMode.None;
+            ClientSize = new Size(1179, 758);
             Controls.Add(panel1);
             Font = new Font("Segoe UI", 10F);
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
             MinimizeBox = false;
-            Name = "frmSancionesNotificaciones";
+            Name = "FrmSancionesNotificaciones";
             StartPosition = FormStartPosition.CenterParent;
             Text = "Gestión de Sanciones y Notificaciones";
             FormClosing += Sanciones_y_notificaciones_FormClosing_1;
             Load += Sanciones_y_notificaciones_Load;
             panel1.ResumeLayout(false);
+            panel1.PerformLayout();
             panel4.ResumeLayout(false);
             panel4.PerformLayout();
             panel2.ResumeLayout(false);
@@ -766,7 +771,6 @@
             grpMotivoMulta.ResumeLayout(false);
             grpMotivoMulta.PerformLayout();
             ResumeLayout(false);
-            PerformLayout();
         }
 
         #endregion

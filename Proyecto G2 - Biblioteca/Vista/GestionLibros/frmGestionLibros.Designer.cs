@@ -1,6 +1,6 @@
 ﻿namespace Proyecto_G2___Yandry_Cepeda.Vistas
 {
-    partial class frmGestionLibros
+    partial class FrmGestionLibros
     {
         /// <summary>
         /// Required designer variable.
@@ -30,7 +30,7 @@
         {
             DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmGestionLibros));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmGestionLibros));
             lblIsbn = new Label();
             txtIsbn = new TextBox();
             lblTitulo = new Label();
@@ -45,7 +45,7 @@
             lblEjemplares = new Label();
             nudEjemplares = new NumericUpDown();
             chkDisponible = new CheckBox();
-            btnCrear = new Button();
+            btnRegistrar = new Button();
             btnConsultar = new Button();
             btnActualizar = new Button();
             btnEliminar = new Button();
@@ -107,7 +107,7 @@
             // 
             txtIsbn.BackColor = Color.FromArgb(203, 213, 225);
             txtIsbn.BorderStyle = BorderStyle.None;
-            txtIsbn.Location = new Point(14, 11);
+            txtIsbn.Location = new Point(14, 13);
             txtIsbn.MaxLength = 17;
             txtIsbn.Name = "txtIsbn";
             txtIsbn.Size = new Size(346, 18);
@@ -129,7 +129,7 @@
             // 
             txtTitulo.BackColor = Color.FromArgb(203, 213, 225);
             txtTitulo.BorderStyle = BorderStyle.None;
-            txtTitulo.Location = new Point(17, 11);
+            txtTitulo.Location = new Point(17, 15);
             txtTitulo.Name = "txtTitulo";
             txtTitulo.Size = new Size(346, 18);
             txtTitulo.TabIndex = 3;
@@ -243,20 +243,20 @@
             chkDisponible.UseVisualStyleBackColor = true;
             chkDisponible.CheckedChanged += chkDisponible_CheckedChanged_1;
             // 
-            // btnCrear
+            // btnRegistrar
             // 
-            btnCrear.BackColor = Color.FromArgb(31, 58, 95);
-            btnCrear.Cursor = Cursors.Hand;
-            btnCrear.FlatAppearance.BorderSize = 0;
-            btnCrear.FlatStyle = FlatStyle.Flat;
-            btnCrear.ForeColor = Color.White;
-            btnCrear.Location = new Point(31, 410);
-            btnCrear.Name = "btnCrear";
-            btnCrear.Size = new Size(145, 38);
-            btnCrear.TabIndex = 1;
-            btnCrear.Text = "     Registrar";
-            btnCrear.UseVisualStyleBackColor = false;
-            btnCrear.Click += btnCrear_Click;
+            btnRegistrar.BackColor = Color.FromArgb(31, 58, 95);
+            btnRegistrar.Cursor = Cursors.Hand;
+            btnRegistrar.FlatAppearance.BorderSize = 0;
+            btnRegistrar.FlatStyle = FlatStyle.Flat;
+            btnRegistrar.ForeColor = Color.White;
+            btnRegistrar.Location = new Point(31, 410);
+            btnRegistrar.Name = "btnRegistrar";
+            btnRegistrar.Size = new Size(145, 38);
+            btnRegistrar.TabIndex = 1;
+            btnRegistrar.Text = "     Registrar";
+            btnRegistrar.UseVisualStyleBackColor = false;
+            btnRegistrar.Click += btnCrear_Click;
             // 
             // btnConsultar
             // 
@@ -271,6 +271,7 @@
             btnConsultar.TabIndex = 2;
             btnConsultar.Text = "     Consultar";
             btnConsultar.UseVisualStyleBackColor = false;
+            btnConsultar.Click += btnConsultar_Click;
             // 
             // btnActualizar
             // 
@@ -429,7 +430,7 @@
             panel2.Controls.Add(lblIsbn);
             panel2.Controls.Add(btnEliminar);
             panel2.Controls.Add(cboEditorial);
-            panel2.Controls.Add(btnCrear);
+            panel2.Controls.Add(btnRegistrar);
             panel2.Controls.Add(lblFechaPublicacion);
             panel2.Controls.Add(btnActualizar);
             panel2.Controls.Add(dtpFechaPublicacion);
@@ -447,7 +448,7 @@
             panel2.Controls.Add(panel9);
             panel2.Location = new Point(34, 18);
             panel2.Name = "panel2";
-            panel2.Size = new Size(1130, 462);
+            panel2.Size = new Size(1130, 466);
             panel2.TabIndex = 9;
             // 
             // panel6
@@ -611,25 +612,25 @@
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.FromArgb(31, 58, 95);
-            label2.Location = new Point(28, 12);
+            label2.Location = new Point(11, 12);
             label2.Name = "label2";
             label2.Size = new Size(138, 21);
             label2.TabIndex = 16;
             label2.Text = "Listado de Libros";
             // 
-            // frmGestionLibros
+            // FrmGestionLibros
             // 
             AutoScaleDimensions = new SizeF(7F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1201, 840);
+            ClientSize = new Size(1179, 761);
             Controls.Add(panel1);
             Font = new Font("Segoe UI", 10F);
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
             MinimizeBox = false;
-            Name = "frmGestionLibros";
+            Name = "FrmGestionLibros";
             StartPosition = FormStartPosition.CenterParent;
-            Text = "Gestión de Libros (CRUD)";
+            Text = "Gestion Libros";
             WindowState = FormWindowState.Maximized;
             Load += FrmLibros_Load_1;
             ((System.ComponentModel.ISupportInitialize)nudEjemplares).EndInit();
@@ -671,7 +672,7 @@
         private System.Windows.Forms.Label lblEjemplares;
         private System.Windows.Forms.NumericUpDown nudEjemplares;
         private System.Windows.Forms.CheckBox chkDisponible;
-        private System.Windows.Forms.Button btnCrear;
+        private System.Windows.Forms.Button btnRegistrar;
         private System.Windows.Forms.Button btnConsultar;
         private System.Windows.Forms.Button btnActualizar;
         private System.Windows.Forms.Button btnEliminar;

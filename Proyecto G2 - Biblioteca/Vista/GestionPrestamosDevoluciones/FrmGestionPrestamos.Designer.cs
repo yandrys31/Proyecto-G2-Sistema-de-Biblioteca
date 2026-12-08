@@ -31,12 +31,12 @@
             panel1 = new Panel();
             panel3 = new Panel();
             panel2 = new Panel();
-            TxtCI = new TextBox();
+            txtCedula = new TextBox();
             label2 = new Label();
-            button4 = new Button();
-            button3 = new Button();
-            button2 = new Button();
-            button1 = new Button();
+            btnBuscar = new Button();
+            btnEliminar = new Button();
+            btnModificar = new Button();
+            btnRegistrar = new Button();
             label4 = new Label();
             label1 = new Label();
             panel6 = new Panel();
@@ -65,7 +65,7 @@
             panel1.Location = new Point(1, -4);
             panel1.Margin = new Padding(4, 3, 4, 3);
             panel1.Name = "panel1";
-            panel1.Size = new Size(1054, 634);
+            panel1.Size = new Size(1185, 797);
             panel1.TabIndex = 0;
             // 
             // panel3
@@ -73,14 +73,14 @@
             panel3.BackColor = Color.White;
             panel3.Controls.Add(panel2);
             panel3.Controls.Add(label2);
-            panel3.Controls.Add(button4);
-            panel3.Controls.Add(button3);
-            panel3.Controls.Add(button2);
-            panel3.Controls.Add(button1);
+            panel3.Controls.Add(btnBuscar);
+            panel3.Controls.Add(btnEliminar);
+            panel3.Controls.Add(btnModificar);
+            panel3.Controls.Add(btnRegistrar);
             panel3.Controls.Add(label4);
             panel3.Controls.Add(label1);
             panel3.Controls.Add(panel6);
-            panel3.Location = new Point(61, 104);
+            panel3.Location = new Point(36, 144);
             panel3.Margin = new Padding(4, 3, 4, 3);
             panel3.Name = "panel3";
             panel3.Size = new Size(427, 261);
@@ -89,24 +89,25 @@
             // panel2
             // 
             panel2.BackColor = Color.FromArgb(203, 213, 225);
-            panel2.Controls.Add(TxtCI);
+            panel2.Controls.Add(txtCedula);
             panel2.Location = new Point(39, 67);
             panel2.Margin = new Padding(3, 2, 3, 2);
             panel2.Name = "panel2";
             panel2.Size = new Size(328, 36);
             panel2.TabIndex = 17;
             // 
-            // TxtCI
+            // txtCedula
             // 
-            TxtCI.BackColor = Color.FromArgb(203, 213, 225);
-            TxtCI.BorderStyle = BorderStyle.None;
-            TxtCI.Location = new Point(9, 9);
-            TxtCI.Margin = new Padding(4, 3, 4, 3);
-            TxtCI.MaxLength = 10;
-            TxtCI.Name = "TxtCI";
-            TxtCI.Size = new Size(311, 16);
-            TxtCI.TabIndex = 2;
-            TxtCI.TextChanged += TxtCI_TextChanged;
+            txtCedula.BackColor = Color.FromArgb(203, 213, 225);
+            txtCedula.BorderStyle = BorderStyle.None;
+            txtCedula.Location = new Point(9, 9);
+            txtCedula.Margin = new Padding(4, 3, 4, 3);
+            txtCedula.MaxLength = 10;
+            txtCedula.Name = "txtCedula";
+            txtCedula.Size = new Size(311, 16);
+            txtCedula.TabIndex = 2;
+            txtCedula.KeyPress += txtCedula_KeyPress;
+            txtCedula.Leave += txtCedula_Leave;
             // 
             // label2
             // 
@@ -119,65 +120,65 @@
             label2.TabIndex = 16;
             label2.Text = "Datos del libro";
             // 
-            // button4
+            // btnBuscar
             // 
-            button4.BackColor = Color.DimGray;
-            button4.FlatStyle = FlatStyle.Popup;
-            button4.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
-            button4.ForeColor = SystemColors.ButtonHighlight;
-            button4.Location = new Point(310, 208);
-            button4.Margin = new Padding(4, 3, 4, 3);
-            button4.Name = "button4";
-            button4.Size = new Size(88, 27);
-            button4.TabIndex = 9;
-            button4.Text = "HISTORIAL";
-            button4.UseVisualStyleBackColor = false;
-            button4.Click += button4_Click;
+            btnBuscar.BackColor = Color.DimGray;
+            btnBuscar.FlatStyle = FlatStyle.Popup;
+            btnBuscar.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
+            btnBuscar.ForeColor = SystemColors.ButtonHighlight;
+            btnBuscar.Location = new Point(310, 208);
+            btnBuscar.Margin = new Padding(4, 3, 4, 3);
+            btnBuscar.Name = "btnBuscar";
+            btnBuscar.Size = new Size(88, 27);
+            btnBuscar.TabIndex = 9;
+            btnBuscar.Text = "BUSCAR";
+            btnBuscar.UseVisualStyleBackColor = false;
+            btnBuscar.Click += btnBuscar_Click;
             // 
-            // button3
+            // btnEliminar
             // 
-            button3.BackColor = Color.Brown;
-            button3.FlatStyle = FlatStyle.Popup;
-            button3.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
-            button3.ForeColor = SystemColors.ButtonHighlight;
-            button3.Location = new Point(216, 208);
-            button3.Margin = new Padding(4, 3, 4, 3);
-            button3.Name = "button3";
-            button3.Size = new Size(88, 27);
-            button3.TabIndex = 8;
-            button3.Text = "BORRAR";
-            button3.UseVisualStyleBackColor = false;
-            button3.Click += button3_Click;
+            btnEliminar.BackColor = Color.Brown;
+            btnEliminar.FlatStyle = FlatStyle.Popup;
+            btnEliminar.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
+            btnEliminar.ForeColor = SystemColors.ButtonHighlight;
+            btnEliminar.Location = new Point(216, 208);
+            btnEliminar.Margin = new Padding(4, 3, 4, 3);
+            btnEliminar.Name = "btnEliminar";
+            btnEliminar.Size = new Size(88, 27);
+            btnEliminar.TabIndex = 8;
+            btnEliminar.Text = "BORRAR";
+            btnEliminar.UseVisualStyleBackColor = false;
+            btnEliminar.Click += btnEliminar_Click;
             // 
-            // button2
+            // btnModificar
             // 
-            button2.BackColor = Color.FromArgb(184, 137, 59);
-            button2.FlatStyle = FlatStyle.Popup;
-            button2.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
-            button2.ForeColor = SystemColors.ActiveCaptionText;
-            button2.Location = new Point(121, 209);
-            button2.Margin = new Padding(4, 3, 4, 3);
-            button2.Name = "button2";
-            button2.Size = new Size(88, 26);
-            button2.TabIndex = 7;
-            button2.Text = "DEVOLVER";
-            button2.UseVisualStyleBackColor = false;
-            button2.Click += button2_Click;
+            btnModificar.BackColor = Color.FromArgb(184, 137, 59);
+            btnModificar.FlatStyle = FlatStyle.Popup;
+            btnModificar.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
+            btnModificar.ForeColor = SystemColors.ButtonHighlight;
+            btnModificar.Location = new Point(121, 209);
+            btnModificar.Margin = new Padding(4, 3, 4, 3);
+            btnModificar.Name = "btnModificar";
+            btnModificar.Size = new Size(88, 26);
+            btnModificar.TabIndex = 7;
+            btnModificar.Text = "MODIFICAR";
+            btnModificar.UseVisualStyleBackColor = false;
+            btnModificar.Click += btnModificar_Click;
             // 
-            // button1
+            // btnRegistrar
             // 
-            button1.BackColor = Color.FromArgb(31, 58, 95);
-            button1.FlatStyle = FlatStyle.Popup;
-            button1.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
-            button1.ForeColor = SystemColors.ButtonHighlight;
-            button1.Location = new Point(27, 208);
-            button1.Margin = new Padding(4, 3, 4, 3);
-            button1.Name = "button1";
-            button1.Size = new Size(88, 27);
-            button1.TabIndex = 6;
-            button1.Text = "PRESTAR";
-            button1.UseVisualStyleBackColor = false;
-            button1.Click += button1_Click;
+            btnRegistrar.BackColor = Color.FromArgb(31, 58, 95);
+            btnRegistrar.FlatStyle = FlatStyle.Popup;
+            btnRegistrar.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
+            btnRegistrar.ForeColor = SystemColors.ButtonHighlight;
+            btnRegistrar.Location = new Point(27, 208);
+            btnRegistrar.Margin = new Padding(4, 3, 4, 3);
+            btnRegistrar.Name = "btnRegistrar";
+            btnRegistrar.Size = new Size(88, 27);
+            btnRegistrar.TabIndex = 6;
+            btnRegistrar.Text = "REGISTRAR";
+            btnRegistrar.UseVisualStyleBackColor = false;
+            btnRegistrar.Click += btnRegistrar_Click;
             // 
             // label4
             // 
@@ -203,7 +204,6 @@
             label1.Size = new Size(90, 14);
             label1.TabIndex = 1;
             label1.Text = "CEDULA/CI/DNI";
-            label1.Click += label1_Click;
             // 
             // panel6
             // 
@@ -219,17 +219,19 @@
             // 
             txtLibroPrestado.BackColor = Color.FromArgb(203, 213, 225);
             txtLibroPrestado.BorderStyle = BorderStyle.None;
-            txtLibroPrestado.Location = new Point(5, 7);
+            txtLibroPrestado.Location = new Point(5, 11);
             txtLibroPrestado.Name = "txtLibroPrestado";
             txtLibroPrestado.Size = new Size(314, 16);
             txtLibroPrestado.TabIndex = 10;
+            txtLibroPrestado.KeyPress += txtLibroPrestado_KeyPress_1;
+            txtLibroPrestado.Leave += txtLibroPrestado_Leave;
             // 
             // panel4
             // 
             panel4.BackColor = Color.FromArgb(220, 228, 238);
             panel4.Controls.Add(label6);
             panel4.ForeColor = SystemColors.ButtonHighlight;
-            panel4.Location = new Point(497, 104);
+            panel4.Location = new Point(510, 137);
             panel4.Margin = new Padding(4, 3, 4, 3);
             panel4.Name = "panel4";
             panel4.Size = new Size(541, 39);
@@ -254,7 +256,7 @@
             panel5.Location = new Point(-59, 5);
             panel5.Margin = new Padding(3, 2, 3, 2);
             panel5.Name = "panel5";
-            panel5.Size = new Size(1110, 94);
+            panel5.Size = new Size(1237, 94);
             panel5.TabIndex = 70;
             // 
             // label3
@@ -283,20 +285,19 @@
             // 
             groupBox1.BackColor = Color.White;
             groupBox1.FlatStyle = FlatStyle.System;
-            groupBox1.Location = new Point(497, 115);
+            groupBox1.Location = new Point(510, 148);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
             groupBox1.Size = new Size(541, 463);
             groupBox1.TabIndex = 1;
             groupBox1.TabStop = false;
-            groupBox1.Enter += groupBox1_Enter;
             // 
             // FrmGestionPrestamos
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1051, 630);
+            ClientSize = new Size(1179, 758);
             Controls.Add(panel1);
             Margin = new Padding(4, 3, 4, 3);
             Name = "FrmGestionPrestamos";
@@ -341,13 +342,13 @@
         public TextBox TxtLibroPrestado { get; private set; }
 
 
-        private System.Windows.Forms.TextBox TxtCI;
+        private System.Windows.Forms.TextBox txtCedula;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.GroupBox groupBox1;
-        private System.Windows.Forms.Button button4;
-        private System.Windows.Forms.Button button3;
-        private System.Windows.Forms.Button button2;
-        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Button btnBuscar;
+        private System.Windows.Forms.Button btnEliminar;
+        private System.Windows.Forms.Button btnModificar;
+        private System.Windows.Forms.Button btnRegistrar;
         private TextBox txtLibroPrestado;
         private Panel panel5;
         private Label label3;
