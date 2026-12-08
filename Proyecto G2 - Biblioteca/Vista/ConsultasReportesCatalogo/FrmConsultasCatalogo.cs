@@ -8,9 +8,9 @@ using System.Windows.Forms;
 
 namespace Proyecto_G2___Yandry_Cepeda.Vista.ConsultasReportesCatalogo
 {
-    public partial class FrmConsultas : Form
+    public partial class FrmConsultasCatalogo : Form
     {
-        public FrmConsultas()
+        public FrmConsultasCatalogo()
         {
             InitializeComponent();
         }

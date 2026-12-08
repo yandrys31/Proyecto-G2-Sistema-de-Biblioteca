@@ -47,12 +47,15 @@
             label3 = new Label();
             label5 = new Label();
             groupBox1 = new GroupBox();
+            dgvPrestamos = new DataGridView();
             panel1.SuspendLayout();
             panel3.SuspendLayout();
             panel2.SuspendLayout();
             panel6.SuspendLayout();
             panel4.SuspendLayout();
             panel5.SuspendLayout();
+            groupBox1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvPrestamos).BeginInit();
             SuspendLayout();
             // 
             // panel1
@@ -234,7 +237,7 @@
             panel4.Location = new Point(510, 137);
             panel4.Margin = new Padding(4, 3, 4, 3);
             panel4.Name = "panel4";
-            panel4.Size = new Size(541, 39);
+            panel4.Size = new Size(637, 51);
             panel4.TabIndex = 0;
             // 
             // label6
@@ -284,14 +287,26 @@
             // groupBox1
             // 
             groupBox1.BackColor = Color.White;
+            groupBox1.Controls.Add(dgvPrestamos);
             groupBox1.FlatStyle = FlatStyle.System;
-            groupBox1.Location = new Point(510, 148);
+            groupBox1.Location = new Point(510, 177);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
-            groupBox1.Size = new Size(541, 463);
+            groupBox1.Size = new Size(637, 463);
             groupBox1.TabIndex = 1;
             groupBox1.TabStop = false;
+            // 
+            // dgvPrestamos
+            // 
+            dgvPrestamos.BackgroundColor = Color.White;
+            dgvPrestamos.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvPrestamos.Dock = DockStyle.Fill;
+            dgvPrestamos.Location = new Point(4, 19);
+            dgvPrestamos.Name = "dgvPrestamos";
+            dgvPrestamos.Size = new Size(629, 441);
+            dgvPrestamos.TabIndex = 0;
+            dgvPrestamos.CellClick += dgvPrestamos_CellClick;
             // 
             // FrmGestionPrestamos
             // 
@@ -302,7 +317,7 @@
             Margin = new Padding(4, 3, 4, 3);
             Name = "FrmGestionPrestamos";
             Text = "Prestamos y devoluciones";
-            Load += Form1_Load;
+            Load += FrmGestionPrestamos_Load;
             panel1.ResumeLayout(false);
             panel3.ResumeLayout(false);
             panel3.PerformLayout();
@@ -314,6 +329,8 @@
             panel4.PerformLayout();
             panel5.ResumeLayout(false);
             panel5.PerformLayout();
+            groupBox1.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)dgvPrestamos).EndInit();
             ResumeLayout(false);
 
         }
@@ -357,5 +374,6 @@
         private Panel panel2;
         private Panel panel6;
         private Label label6;
+        private DataGridView dgvPrestamos;
     }
 }

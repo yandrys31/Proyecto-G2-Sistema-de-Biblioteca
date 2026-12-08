@@ -55,7 +55,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista
             if (dtpDesde.Value > dtpHasta.Value)
             {
                 MessageBox.Show("El rango de fechas es incorrecto. Revise las fechas 'Desde' y 'Hasta'.",
-                    "Validación", 
+                    "Validación",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
                 return;
@@ -97,9 +97,14 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista
             cmbTipoReporte.Items.Add("Usuarios Sancionados");
             cmbTipoReporte.Items.Add("Historial de Préstamos");
 
-           
-           
+
+
             btnGenerarReporte.Enabled = true;
+
+        }
+
+        private void label15_Click(object sender, EventArgs e)
+        {
 
         }
     }

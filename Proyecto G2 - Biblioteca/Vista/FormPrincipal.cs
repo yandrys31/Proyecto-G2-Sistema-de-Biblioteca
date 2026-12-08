@@ -49,10 +49,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             AbrirFormularioHijo(new FrmGestionLibros());
         }
 
-        private void MnuLibrosBusqueda_Click(object sender, EventArgs e)
-        {
-            AbrirFormularioHijo(new FormBusquedaLibros());
-        }
+
 
         private void prestamosYDevolucionesToolStripMenuItem1_Click(object sender, EventArgs e)
         {
@@ -61,18 +58,9 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
 
         private void consultaToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            AbrirFormularioHijo(new FrmConsultas());
+            AbrirFormularioHijo(new FrmConsultasCatalogo());
         }
 
-        private void reportesToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            AbrirFormularioHijo(new FrmReportes());
-        }
-
-        private void catalogosToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            AbrirFormularioHijo(new FrmCatalogos());
-        }
 
         private void registrarUsuariosToolStripMenuItem_Click(object sender, EventArgs e)
         {
@@ -92,6 +80,11 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
         private void FormPrincipal_Load(object sender, EventArgs e)
         {
 
+        }
+
+        private void catalogosToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            AbrirFormularioHijo(new FrmReportes());
         }
     }
 }

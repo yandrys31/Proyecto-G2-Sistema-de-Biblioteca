@@ -120,7 +120,7 @@
             panel1.Name = "panel1";
             panel1.Size = new Size(1187, 761);
             panel1.TabIndex = 4;
-            panel1.Paint += panel1_Paint;
+        
             // 
             // panel4
             // 

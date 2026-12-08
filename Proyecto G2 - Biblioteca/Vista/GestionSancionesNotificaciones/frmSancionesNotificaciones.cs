@@ -11,31 +11,12 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
         // ============================================================
         // 1. CAMPOS Y ESTADO DEL FORMULARIO
         // ============================================================
-
-        // Lista en memoria para almacenar los registros de sanciones, notificaciones y recordatorios
-        // Cada fila tiene 10 posiciones:
-        // [0] ID, [1] Usuario, [2] Libro, [3] Tipo, [4] Motivo,
-        // [5] Días retraso, [6] Monto multa, [7] Fecha vencimiento, [8] Alerta ("Sí"/"No"), [9] Pagada ("Sí"/"No")
         private readonly List<string[]> registros = new List<string[]>();
-
-        // Identificador del registro seleccionado actualmente en la tabla (0 = ninguno)
         private int idSeleccionado = 0;
-
-        // Correlativo autoincremental para asignar el próximo ID
         private int siguienteId = 1;
-
-        // Indica si se eliminó un registro de la lista y falta actualizar la tabla
         private bool tablaPendienteActualizar = false;
-
-        // Evita bucles recursivos cuando se modifica un TextBox por código
         private bool actualizandoTexto = false;
-
-        // Evita disparar validaciones de salida al limpiar campos o cerrar el formulario
         private bool omitirSalida = false;
-
-        // ============================================================
-        // 2. CONSTRUCTOR
-        // ============================================================
 
         public FrmSancionesNotificaciones()
         {
@@ -43,17 +24,14 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
         }
 
         // ============================================================
-        // 3. INICIALIZACIÓN Y CIERRE DEL FORMULARIO
+        // 2. INICIALIZACIÓN Y CIERRE
         // ============================================================
-
-        // Configura valores iniciales, listas, fechas, estado de botones y reglas al cargar la vista
         private void Sanciones_y_notificaciones_Load(object sender, EventArgs e)
         {
             RedondeoHelper.Redondear(panel5, 15);
             RedondeoHelper.Redondear(panel1, 15);
             RedondeoHelper.Redondear(panel3, 15);
             RedondeoHelper.Redondear(panel2, 15);
-            RedondeoHelper.Redondear(panel3, 15);
             RedondeoHelper.Redondear(grpMotivoMulta, 15);
             RedondeoHelper.Redondear(btnCrear, 15);
             RedondeoHelper.Redondear(btnActualizar, 15);
@@ -66,7 +44,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             btnCerrar.CausesValidation = false;
             btnLimpiar.CausesValidation = false;
 
-            // Al iniciar, Actualizar y Eliminar están deshabilitados hasta que ocurra una acción
             btnActualizar.Enabled = false;
             btnEliminar.Enabled = false;
 
@@ -91,7 +68,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             ActualizarContador();
         }
 
-        // Solicita confirmación antes de cerrar si existen datos ingresados sin guardar
         private void Sanciones_y_notificaciones_FormClosing_1(object sender, FormClosingEventArgs e)
         {
             omitirSalida = true;
@@ -110,10 +86,10 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
         }
 
         // ============================================================
-        // 4. OPERACIONES CRUD Y BOTONES DE ACCIÓN
+        // 3. OPERACIONES CRUD
         // ============================================================
 
-        // Valida y agrega un nuevo registro a la lista, grilla e historial de alertas
+        // Botón CREAR (Registrar nuevo)
         private void btnCrear_Click(object sender, EventArgs e)
         {
             if (!ValidarFormulario()) return;
@@ -145,58 +121,53 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
                 MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
-        // Actualiza la tabla para quitar usuarios eliminados o guarda cambios de un registro seleccionado
+        // Botón MODIFICAR (Actualizar registro existente)
         private void btnActualizar_Click(object sender, EventArgs e)
         {
-            // Si hay un registro seleccionado para editar, primero validamos y guardamos sus datos
-            if (idSeleccionado != 0)
+            // Validar que se haya seleccionado un registro de la tabla
+            if (idSeleccionado == 0)
             {
-                if (!ValidarFormulario()) return;
-
-                foreach (string[] fila in registros)
-                {
-                    if (fila[0] == idSeleccionado.ToString())
-                    {
-                        fila[1] = txtUsuario.Text.Trim();
-                        fila[2] = txtLibro.Text.Trim();
-                        fila[3] = cboTipoGestion.SelectedItem?.ToString() ?? "Sanción";
-                        fila[4] = rdoMorosidad.Checked ? "Morosidad" : "Deterioro";
-                        fila[5] = txtDiasRetraso.Text.Trim();
-                        fila[6] = txtMontoMulta.Text.Trim();
-                        fila[7] = dtpFechaVencimiento.Value.ToShortDateString();
-                        fila[8] = chkEnviarAlerta.Checked ? "Sí" : "No";
-                        fila[9] = chkMultaPagada.Checked ? "Sí" : "No";
-                        break;
-                    }
-                }
-
-                if (chkEnviarAlerta.Checked)
-                {
-                    lstHistorialAlertas.Items.Add($"[{DateTime.Now:HH:mm}] Actualizado: {txtUsuario.Text.Trim()}");
-                }
-
-                tablaPendienteActualizar = false;
-                MostrarRegistros();
-                LimpiarFormulario();
-
-                MessageBox.Show("Tabla y registro actualizados correctamente.", "Éxito",
-                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show("Seleccione un registro de la tabla para poder modificarlo.", "Aviso",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
-            // Si no se está editando un registro, refresca la tabla para que ya no salga el usuario eliminado
-            tablaPendienteActualizar = false;
-            MostrarRegistros();
-            btnActualizar.Enabled = false;
+            if (!ValidarFormulario()) return;
 
-            MessageBox.Show("La tabla se ha actualizado.", "Actualizar",
+            // Buscar y modificar el registro en la lista
+            foreach (string[] fila in registros)
+            {
+                if (fila[0] == idSeleccionado.ToString())
+                {
+                    fila[1] = txtUsuario.Text.Trim();
+                    fila[2] = txtLibro.Text.Trim();
+                    fila[3] = cboTipoGestion.SelectedItem?.ToString() ?? "Sanción";
+                    fila[4] = rdoMorosidad.Checked ? "Morosidad" : "Deterioro";
+                    fila[5] = txtDiasRetraso.Text.Trim();
+                    fila[6] = txtMontoMulta.Text.Trim();
+                    fila[7] = dtpFechaVencimiento.Value.ToShortDateString();
+                    fila[8] = chkEnviarAlerta.Checked ? "Sí" : "No";
+                    fila[9] = chkMultaPagada.Checked ? "Sí" : "No";
+                    break;
+                }
+            }
+
+            if (chkEnviarAlerta.Checked)
+            {
+                lstHistorialAlertas.Items.Add($"[{DateTime.Now:HH:mm}] Actualizado: {txtUsuario.Text.Trim()}");
+            }
+
+            MostrarRegistros();
+            LimpiarFormulario();
+
+            MessageBox.Show("Registro modificado correctamente.", "Éxito",
                 MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
-        // Pregunta si está seguro de eliminar al usuario seleccionado; lo quita de memoria pero lo deja visible en la tabla hasta pulsar Actualizar
+        // Botón ELIMINAR (Elimina de la lista y deja pendiente actualizar la tabla)
         private void btnEliminar_Click(object sender, EventArgs e)
         {
-            DataGridViewRow filaSeleccionada = null;
+            DataGridViewRow? filaSeleccionada = null;
 
             if (dgvSanciones.CurrentRow != null && dgvSanciones.CurrentRow.Index >= 0)
             {
@@ -209,13 +180,13 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
 
             if (filaSeleccionada == null)
             {
-                MessageBox.Show("Seleccione un usuario de la tabla para poder eliminarlo.", "Aviso",
+                MessageBox.Show("Seleccione un registro de la tabla para poder eliminarlo.", "Aviso",
                     MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
             string idFila = filaSeleccionada.Cells[0].Value?.ToString() ?? "";
-            string nombreUsuario = filaSeleccionada.Cells[1].Value?.ToString() ?? "este usuario";
+            string nombreUsuario = filaSeleccionada.Cells[1].Value?.ToString() ?? "este registro";
 
             if (string.IsNullOrWhiteSpace(idFila))
             {
@@ -225,7 +196,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             }
 
             DialogResult respuesta = MessageBox.Show(
-                "¿Está seguro que quiere eliminar a este usuario (" + nombreUsuario + ")?",
+                "¿Está seguro que quiere eliminar el registro de " + nombreUsuario + "?",
                 "Confirmar eliminación",
                 MessageBoxButtons.YesNo,
                 MessageBoxIcon.Question);
@@ -247,24 +218,21 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
                 btnActualizar.Enabled = true;
 
                 MessageBox.Show(
-                    "Usuario eliminado. Aún aparecerá en la tabla hasta que presiones el botón 'Actualizar'.",
+                    "Registro eliminado de la memoria. Presione 'Actualizar' para reflejar el cambio en la tabla.",
                     "Aviso",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Information);
             }
-
-
         }
 
-
-        // Filtra los registros en la tabla por ID, usuario, libro o tipo de gestión (o muestra todos si está vacío)
+        // Botón BUSCAR (Filtra la tabla por nombre de usuario u otro criterio)
         private void btnBuscar_Click_1(object sender, EventArgs e)
         {
             string criterio = txtBuscar.Text.Trim();
 
             if (string.IsNullOrWhiteSpace(criterio))
             {
-                MessageBox.Show("Debe escribir un nombre para buscar al usuario.", "Búsqueda",
+                MessageBox.Show("Debe escribir un nombre para buscar.", "Búsqueda",
                     MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 txtBuscar.Focus();
                 return;
@@ -299,13 +267,13 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             }
         }
 
-        // Restablece los campos del formulario a su estado inicial
+        // Botón LIMPIAR (Restablece los campos)
         private void btnLimpiar_Click(object sender, EventArgs e)
         {
             LimpiarFormulario();
         }
 
-        // Calcula el monto actual y muestra un mensaje con cuántos usuarios faltan por pagar y cuáles ya pagaron
+        // Botón CALCULAR (Muestra el estado de pagos)
         private void btnCalcular_Click(object sender, EventArgs e)
         {
             CalcularMulta();
@@ -341,7 +309,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
                 MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
-        // Cierra la ventana omitiendo validaciones de salida en los campos
         private void btnCerrar_Click(object sender, EventArgs e)
         {
             omitirSalida = true;
@@ -349,10 +316,9 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
         }
 
         // ============================================================
-        // 5. EVENTOS DE SELECCIÓN EN GRILLA Y LISTAS
+        // 4. EVENTOS DE SELECCIÓN EN GRILLA Y LISTAS
         // ============================================================
 
-        // Carga los datos de la fila clickeada y habilita el botón Eliminar (y Actualizar)
         private void dgvSanciones_CellClick_1(object sender, DataGridViewCellEventArgs e)
         {
             if (e.RowIndex < 0 || e.RowIndex >= dgvSanciones.Rows.Count) return;
@@ -386,7 +352,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             actualizandoTexto = false;
         }
 
-        // Muestra el detalle del elemento seleccionado en el historial de alertas
         private void lstHistorialAlertas_SelectedIndexChanged_1(object sender, EventArgs e)
         {
             if (lstHistorialAlertas.SelectedItem != null)
@@ -397,10 +362,9 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
         }
 
         // ============================================================
-        // 6. VALIDACIONES POR EVENTO EN CONTROLES
+        // 5. VALIDACIONES POR EVENTO EN CONTROLES
         // ============================================================
 
-        // Buscar: solo permite caracteres alfanuméricos, espacios y teclas de control
         private void txtBuscar_KeyPress_1(object sender, KeyPressEventArgs e)
         {
             if (!char.IsControl(e.KeyChar) && !char.IsLetterOrDigit(e.KeyChar) && !char.IsWhiteSpace(e.KeyChar))
@@ -409,23 +373,26 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             }
         }
 
-        // Usuario: solo permite letras, espacios y teclas de control
         private void txtUsuario_KeyPress(object sender, KeyPressEventArgs e)
         {
-
             if (!char.IsControl(e.KeyChar) && !char.IsLetter(e.KeyChar) && !char.IsWhiteSpace(e.KeyChar))
             {
                 e.Handled = true;
             }
         }
 
-        // Usuario: convierte automáticamente a mayúsculas manteniendo el cursor
+        // Convertir automáticamente a mayúsculas
         private void txtUsuario_TextChanged(object sender, EventArgs e)
         {
+            if (actualizandoTexto) return;
 
+            actualizandoTexto = true;
+            int pos = txtUsuario.SelectionStart;
+            txtUsuario.Text = txtUsuario.Text.ToUpper();
+            txtUsuario.SelectionStart = Math.Min(pos, txtUsuario.Text.Length);
+            actualizandoTexto = false;
         }
 
-        // Usuario: avisa si queda vacío al perder el foco
         private void txtUsuario_Leave(object sender, EventArgs e)
         {
             if (omitirSalida || btnCerrar.Focused || btnLimpiar.Focused) return;
@@ -446,7 +413,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             }
         }
 
-        // Libro: solo permite caracteres alfanuméricos, espacios y teclas de control
         private void txtLibro_KeyPress(object sender, KeyPressEventArgs e)
         {
             if (char.IsDigit(e.KeyChar))
@@ -463,7 +429,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             }
         }
 
-        // Libro: valida obligatoriedad y longitud mínima de 3 caracteres al salir
         private void txtLibro_Leave(object sender, EventArgs e)
         {
             if (omitirSalida || btnCerrar.Focused || btnLimpiar.Focused) return;
@@ -480,7 +445,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             }
         }
 
-        // Días de retraso: solo permite dígitos y teclas de control
         private void txtDiasRetraso_KeyPress_1(object sender, KeyPressEventArgs e)
         {
             if (!char.IsControl(e.KeyChar) && !char.IsDigit(e.KeyChar))
@@ -489,7 +453,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             }
         }
 
-        // Días de retraso: aplica tope máximo de 365 y recalcula el monto
         private void txtDiasRetraso_TextChanged(object sender, EventArgs e)
         {
             if (actualizandoTexto) return;
@@ -512,7 +475,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             CalcularMulta();
         }
 
-        // Monto multa: permite números y un único separador decimal (. o ,)
         private void txtMontoMulta_KeyPress_1(object sender, KeyPressEventArgs e)
         {
             if (char.IsControl(e.KeyChar) || char.IsDigit(e.KeyChar)) return;
@@ -526,7 +488,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             e.Handled = true;
         }
 
-        // Monto multa: limita a 9999.99 y formatea a dos decimales al salir
         private void txtMontoMulta_Leave(object sender, EventArgs e)
         {
             if (omitirSalida || btnCerrar.Focused || btnLimpiar.Focused) return;
@@ -536,13 +497,11 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             txtMontoMulta.Text = monto.ToString("0.00", CultureInfo.InvariantCulture);
         }
 
-        // Tipo de gestión: ajusta controles habilitados/deshabilitados y cálculos
         private void cboTipoGestion_SelectedIndexChanged(object sender, EventArgs e)
         {
             AplicarReglasTipo();
         }
 
-        // Recalcula la multa al cambiar entre Morosidad y Deterioro
         private void rdoMorosidad_CheckedChanged_1(object sender, EventArgs e)
         {
             CalcularMulta();
@@ -553,13 +512,11 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             CalcularMulta();
         }
 
-        // Habilita o deshabilita el historial de alertas según chkEnviarAlerta
         private void chkEnviarAlerta_CheckedChanged_1(object sender, EventArgs e)
         {
             lstHistorialAlertas.Enabled = chkEnviarAlerta.Checked;
         }
 
-        // Impide marcar multa como pagada si es Recordatorio o el monto es 0.00
         private void chkMultaPagada_CheckedChanged_1(object sender, EventArgs e)
         {
             if (actualizandoTexto) return;
@@ -573,7 +530,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             }
         }
 
-        // Calcula automáticamente los días vencidos según la fecha de vencimiento
         private void dtpFechaVencimiento_ValueChanged(object sender, EventArgs e)
         {
             if (actualizandoTexto) return;
@@ -590,7 +546,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             CalcularMulta();
         }
 
-        // Advierte si la fecha de registro es posterior a la de vencimiento sin retraso
         private void dtpFechaRegistro_ValueChanged(object sender, EventArgs e)
         {
             if (actualizandoTexto) return;
@@ -604,10 +559,9 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
         }
 
         // ============================================================
-        // 7. MÉTODOS AUXILIARES (VALIDACIÓN, CÁLCULO Y VISTA)
+        // 6. MÉTODOS AUXILIARES
         // ============================================================
 
-        // Valida todos los campos obligatorios, rangos y estados antes de guardar o actualizar
         private bool ValidarFormulario()
         {
             if (string.IsNullOrWhiteSpace(txtUsuario.Text))
@@ -659,7 +613,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             return true;
         }
 
-        // Aplica reglas de habilitación y monto según Sanción, Notificación o Recordatorio
         private void AplicarReglasTipo()
         {
             string tipo = cboTipoGestion.SelectedItem?.ToString() ?? "";
@@ -691,7 +644,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             }
         }
 
-        // Calcula el monto de multa según tipo de gestión, días de retraso y motivo
         private void CalcularMulta()
         {
             string tipo = cboTipoGestion.SelectedItem?.ToString() ?? "";
@@ -707,7 +659,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             txtMontoMulta.Text = monto.ToString("0.00", CultureInfo.InvariantCulture);
         }
 
-        // Convierte el texto del monto a decimal de forma segura
         private decimal ObtenerMontoDecimal()
         {
             string limpio = txtMontoMulta.Text.Replace(',', '.');
@@ -718,7 +669,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             return 0m;
         }
 
-        // Refresca las filas del DataGridView y actualiza el contador
         private void MostrarRegistros()
         {
             dgvSanciones.Rows.Clear();
@@ -733,13 +683,11 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             ActualizarContador();
         }
 
-        // Actualiza la etiqueta con el total de registros cargados
         private void ActualizarContador()
         {
             lblTotalRegistros.Text = $"Total registros: {registros.Count}";
         }
 
-        // Limpia los controles y devuelve el formulario a su estado inicial
         public void LimpiarFormulario()
         {
             omitirSalida = true;
@@ -768,59 +716,9 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             txtUsuario.Focus();
         }
 
-        private void grpRegistros_Enter(object sender, EventArgs e)
-        {
-        }
-
-        private void dgvSanciones_CellContentClick(object sender, DataGridViewCellEventArgs e)
-        {
-        }
-
-        private void dgvSanciones_CellContentClick_1(object sender, DataGridViewCellEventArgs e)
-        {
-        }
-
-        private void grpAlertas_Enter(object sender, EventArgs e)
-        {
-        }
-
-       
+        private void grpRegistros_Enter(object sender, EventArgs e) { }
+        private void dgvSanciones_CellContentClick(object sender, EventArgs e) { }
+        private void dgvSanciones_CellContentClick_1(object sender, EventArgs e) { }
+        private void grpAlertas_Enter(object sender, EventArgs e) { }
     }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

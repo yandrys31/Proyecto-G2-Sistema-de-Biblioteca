@@ -1,6 +1,6 @@
 ﻿namespace Proyecto_G2___Yandry_Cepeda.Vista.ConsultasReportesCatalogo
 {
-    partial class FrmConsultas
+    partial class FrmConsultasCatalogo
     {
         /// <summary>
         /// Required designer variable.
@@ -30,7 +30,7 @@
         {
             DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmConsultas));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmConsultasCatalogo));
             textBox6 = new TextBox();
             label10 = new Label();
             txtEditorial = new TextBox();
@@ -483,13 +483,14 @@
             // label11
             // 
             label11.AutoSize = true;
+            label11.CausesValidation = false;
             label11.Font = new Font("Segoe UI Variable Display", 20F, FontStyle.Bold);
             label11.ForeColor = SystemColors.ButtonHighlight;
             label11.Location = new Point(89, 32);
             label11.Name = "label11";
-            label11.Size = new Size(140, 36);
+            label11.Size = new Size(277, 36);
             label11.TabIndex = 2;
-            label11.Text = "Consultas";
+            label11.Text = "Consultas - Catalogo";
             // 
             // label12
             // 
@@ -498,9 +499,9 @@
             label12.ForeColor = SystemColors.ButtonHighlight;
             label12.Location = new Point(94, 20);
             label12.Name = "label12";
-            label12.Size = new Size(141, 15);
+            label12.Size = new Size(213, 15);
             label12.TabIndex = 1;
-            label12.Text = "BIBLIOTECA / CATÁLOGO";
+            label12.Text = "BIBLIOTECA / CONSULTAS - CATALOGO";
             // 
             // panel6
             // 
@@ -517,14 +518,14 @@
             panel6.Size = new Size(1140, 129);
             panel6.TabIndex = 74;
             // 
-            // FrmConsultas
+            // FrmConsultasCatalogo
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1179, 758);
             Controls.Add(panel1);
             Margin = new Padding(3, 2, 3, 2);
-            Name = "FrmConsultas";
+            Name = "FrmConsultasCatalogo";
             Text = "Consultas";
             Load += FrmConsultas_Load;
             panel1.ResumeLayout(false);
