@@ -1,22 +1,15 @@
 ﻿using System;
-using System.Collections.Generic;
 using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Text;
 using System.Text.RegularExpressions;
 using System.Windows.Forms;
 
 namespace Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores
 {
     public partial class FrmRegistro : Form
-
     {
-        private readonly ErrorProvider errorProvider1 = new ErrorProvider();
         public FrmRegistro()
         {
             InitializeComponent();
-            ConfigurarValidaciones();
         }
 
         private void FrmRegistro_Load(object sender, EventArgs e)
@@ -38,36 +31,52 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores
             RedondeoHelper.Redondear(btnRegistrar, 15);
             RedondeoHelper.Redondear(btnLimpiar, 15);
         }
-        private void ConfigurarValidaciones()
-        {
-          
-        }
 
-        // 1. Solo letras y espacios
-        private void TxtSoloLetrasEspacios_KeyPress(object sender, KeyPressEventArgs e)
+        // ===================== VALIDACIONES DE TECLADO (KeyPress) =====================
+
+        // 1. Solo letras y espacios en Nombre Completo
+        private void txtNombreCompleto_KeyPress(object sender, KeyPressEventArgs e)
         {
             if (!char.IsControl(e.KeyChar) && !char.IsLetter(e.KeyChar) && !char.IsWhiteSpace(e.KeyChar))
             {
                 e.Handled = true;
+                MessageBox.Show("El nombre solo debe contener letras y espacios.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
 
-        // 2. Solo números
-        private void TxtSoloNumeros_KeyPress(object sender, KeyPressEventArgs e)
+        // 2. Solo números en Documento
+        private void txtDocumento_KeyPress(object sender, KeyPressEventArgs e)
         {
-
+            if (!char.IsControl(e.KeyChar) && !char.IsDigit(e.KeyChar))
+            {
+                e.Handled = true;
+                MessageBox.Show("El documento solo debe contener números.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
         }
 
-        // 3. Alfanumérico sin espacios para usuario
-        private void TxtAlfanumericoSinEspacios_KeyPress(object sender, KeyPressEventArgs e)
+        // 3. Solo números en Teléfono
+        private void txtTelefono_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (!char.IsControl(e.KeyChar) && !char.IsDigit(e.KeyChar))
+            {
+                e.Handled = true;
+                MessageBox.Show("El teléfono solo debe contener números.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+        }
+
+        // 4. Alfanumérico sin espacios en Usuario
+        private void txtUsuario_KeyPress(object sender, KeyPressEventArgs e)
         {
             if (!char.IsControl(e.KeyChar) && !char.IsLetterOrDigit(e.KeyChar))
             {
                 e.Handled = true;
+                MessageBox.Show("El usuario solo debe contener letras y números (sin espacios).", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
 
-        // Convertir usuario automáticamente a minúsculas
+        // ===================== VALIDACIONES DE TEXTO (TextChanged) =====================
+
+        // 5. Convertir Usuario a minúsculas
         private void TxtUsuario_TextChanged(object sender, EventArgs e)
         {
             int pos = txtUsuario.SelectionStart;
@@ -79,222 +88,51 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores
             }
         }
 
-        // 4. Campos obligatorios (TextBox)
-        private void TxtObligatorio_Validating(object sender, CancelEventArgs e)
-        {
-            TextBox txt = (TextBox)sender;
-            if (string.IsNullOrWhiteSpace(txt.Text))
-            {
-                errorProvider1.SetError(txt, "Este campo es obligatorio.");
-                e.Cancel = true;
-            }
-            else
-            {
-                errorProvider1.SetError(txt, "");
-            }
-        }
+        // ===================== VALIDACIONES DE SALIDA (Validating) =====================
 
-        // Validar cédula/documento (ejemplo: 10 dígitos; ajústalo si aceptas pasaporte)
-        private void TxtDocumento_Validating(object sender, CancelEventArgs e)
-        {
-            string doc = txtDocumento.Text.Trim();
-            if (string.IsNullOrWhiteSpace(doc))
-            {
-                errorProvider1.SetError(txtDocumento, "El documento es obligatorio.");
-                e.Cancel = true;
-            }
-            else if (doc.Length < 10)
-            {
-                errorProvider1.SetError(txtDocumento, "Ingrese un documento válido (mínimo 10 dígitos).");
-                e.Cancel = true;
-            }
-            else
-            {
-                errorProvider1.SetError(txtDocumento, "");
-            }
-        }
-
-        // Validar teléfono (ej. entre 7 y 10 dígitos)
-        private void TxtTelefono_Validating(object sender, CancelEventArgs e)
-        {
-            string tel = txtTelefono.Text.Trim();
-            if (string.IsNullOrWhiteSpace(tel))
-            {
-                errorProvider1.SetError(txtTelefono, "El teléfono es obligatorio.");
-                e.Cancel = true;
-            }
-            else if (tel.Length < 7 || tel.Length > 10)
-            {
-                errorProvider1.SetError(txtTelefono, "Ingrese un teléfono válido (7 a 10 dígitos).");
-                e.Cancel = true;
-            }
-            else
-            {
-                errorProvider1.SetError(txtTelefono, "");
-            }
-        }
-
-        // 5. Validar formato de correo electrónico
-        private void TxtCorreo_Validating(object sender, CancelEventArgs e)
-        {
-            string correo = txtCorreo.Text.Trim();
-            string patron = @"^[^@\s]+@[^@\s]+\.[^@\s]+$";
-
-            if (string.IsNullOrWhiteSpace(correo))
-            {
-                errorProvider1.SetError(txtCorreo, "El correo electrónico es obligatorio.");
-                e.Cancel = true;
-            }
-            else if (!Regex.IsMatch(correo, patron))
-            {
-                errorProvider1.SetError(txtCorreo, "Ingrese un correo electrónico válido.");
-                e.Cancel = true;
-            }
-            else
-            {
-                errorProvider1.SetError(txtCorreo, "");
-            }
-        }
-
-        // 6. Validar selección de ComboBox
-        private void CmbObligatorio_Validating(object sender, CancelEventArgs e)
-        {
-            ComboBox cmb = (ComboBox)sender;
-            if (cmb.SelectedIndex <= 0) // Asumiendo índice 0 = "Seleccionar una opcion"
-            {
-                errorProvider1.SetError(cmb, "Debe seleccionar una opción.");
-                e.Cancel = true;
-            }
-            else
-            {
-                errorProvider1.SetError(cmb, "");
-            }
-        }
-
-        // 7. Habilitar/deshabilitar credencial según tipo de registro ("No se emite para usuarios internos")
-        private void CmbTipoRegistro_SelectedIndexChanged(object sender, EventArgs e)
-        {
-            string tipo = cmbTipoRegistro.Text.Trim().ToLower();
-            bool esInterno = tipo.Contains("interno");
-
-            txtCodigoCredencial.Enabled = !esInterno;
-            dtpFechaEmision.Enabled = !esInterno;
-
-            if (esInterno)
-            {
-                txtCodigoCredencial.Clear();
-                errorProvider1.SetError(txtCodigoCredencial, "");
-                errorProvider1.SetError(dtpFechaEmision, "");
-            }
-
-            ValidarCompatibilidadRol();
-        }
-
-        private void CmbRol_SelectedIndexChanged(object sender, EventArgs e)
-        {
-            if (cmbTipoRegistro.SelectedIndex > 0 && cmbRol.SelectedIndex > 0)
-            {
-                bool incompatible = cmbTipoRegistro.Text.Trim().ToLower().Contains("interno") &&
-                                    cmbRol.Text.Trim().ToLower().Contains("lector");
-                errorProvider1.SetError(cmbRol, incompatible ? "Un registro interno no es compatible con el rol de lector." : "");
-            }
-        }
-
-        private void ValidarCompatibilidadRol()
-        {
-            if (cmbTipoRegistro.SelectedIndex <= 0 || cmbRol.SelectedIndex <= 0)
-            {
-                errorProvider1.SetError(cmbRol, "");
-                return;
-            }
-
-            string tipo = cmbTipoRegistro.Text.Trim().ToLower();
-            string rol = cmbRol.Text.Trim().ToLower();
-
-            bool tipoEsInterno = tipo.Contains("interno");
-            bool rolEsLector = rol.Contains("lector");
-
-            if (tipoEsInterno && rolEsLector)
-            {
-                errorProvider1.SetError(cmbRol, "Un registro interno no es compatible con el rol de lector.");
-            }
-            else
-            {
-                errorProvider1.SetError(cmbRol, "");
-            }
-        }
-
-        // 8. Disparar validaciones al hacer clic en + Registrar
-        private void BtnRegistrar_Click(object sender, EventArgs e)
-        {
-            ValidarCompatibilidadRol();
-
-            if (!this.ValidateChildren())
-            {
-                MessageBox.Show("Revise los campos marcados antes de continuar.", "Validación",
-                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                return;
-            }
-
-            MessageBox.Show("Todas las validaciones del formulario son correctas.", "Validación exitosa",
-                MessageBoxButtons.OK, MessageBoxIcon.Information);
-        }
-
-        private void txtNombreCompleto_TextChanged(object sender, EventArgs e)
-        {
-
-
-
-        }
-
-        private void txtNombreCompleto_KeyPress(object sender, KeyPressEventArgs e)
-        {
-            if (!char.IsControl(e.KeyChar) && !char.IsLetter(e.KeyChar) && !char.IsWhiteSpace(e.KeyChar))
-            {
-                e.Handled = true;
-            }
-        }
-
+        // 6. Validar Nombre Completo (Obligatorio)
         private void txtNombreCompleto_Validating(object sender, CancelEventArgs e)
         {
             if (string.IsNullOrWhiteSpace(txtNombreCompleto.Text))
             {
-                errorProvider1.SetError(txtNombreCompleto, "El nombre completo es obligatorio.");
+                MessageBox.Show("El nombre completo es obligatorio.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 e.Cancel = true;
             }
-            else
-            {
-                errorProvider1.SetError(txtNombreCompleto, "");
-            }
         }
 
-        private void txtDocumento_KeyPress(object sender, KeyPressEventArgs e)
-        {
-            if (!char.IsControl(e.KeyChar) && !char.IsDigit(e.KeyChar))
-            {
-                e.Handled = true;
-            }
-        }
-
+        // 7. Validar Documento (Obligatorio y mínimo 10 dígitos)
         private void txtDocumento_Validating_1(object sender, CancelEventArgs e)
         {
             string doc = txtDocumento.Text.Trim();
             if (string.IsNullOrWhiteSpace(doc))
             {
-                errorProvider1.SetError(txtDocumento, "El documento es obligatorio.");
+                MessageBox.Show("El documento es obligatorio.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 e.Cancel = true;
             }
             else if (doc.Length < 10)
             {
-                errorProvider1.SetError(txtDocumento, "Ingrese un documento válido (mínimo 10 dígitos).");
+                MessageBox.Show("Ingrese un documento válido (mínimo 10 dígitos).", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 e.Cancel = true;
-            }
-            else
-            {
-                errorProvider1.SetError(txtDocumento, "");
             }
         }
 
+        // 8. Validar Teléfono (Obligatorio y entre 7 y 10 dígitos)
+        private void TxtTelefono_Validating(object sender, CancelEventArgs e)
+        {
+            string tel = txtTelefono.Text.Trim();
+            if (string.IsNullOrWhiteSpace(tel))
+            {
+                MessageBox.Show("El teléfono es obligatorio.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                e.Cancel = true;
+            }
+            else if (tel.Length < 7 || tel.Length > 10)
+            {
+                MessageBox.Show("Ingrese un teléfono válido (7 a 10 dígitos).", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                e.Cancel = true;
+            }
+        }
+
+        // 9. Validar Correo (Obligatorio y formato Regex)
         private void txtCorreo_Validating_1(object sender, CancelEventArgs e)
         {
             string correo = txtCorreo.Text.Trim();
@@ -302,49 +140,59 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores
 
             if (string.IsNullOrWhiteSpace(correo))
             {
-                errorProvider1.SetError(txtCorreo, "El correo electrónico es obligatorio.");
+                MessageBox.Show("El correo electrónico es obligatorio.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 e.Cancel = true;
             }
             else if (!Regex.IsMatch(correo, patron))
             {
-                errorProvider1.SetError(txtCorreo, "Ingrese un correo electrónico válido.");
+                MessageBox.Show("Ingrese un correo electrónico válido.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 e.Cancel = true;
             }
-            else
-            {
-                errorProvider1.SetError(txtCorreo, "");
-            }
         }
 
-        private void txtTelefono_KeyPress(object sender, KeyPressEventArgs e)
-        {
-            if (!char.IsControl(e.KeyChar) && !char.IsDigit(e.KeyChar))
-            {
-                e.Handled = true;
-            }
-        }
-
-        private void txtUsuario_KeyPress(object sender, KeyPressEventArgs e)
-        {
-            if (!char.IsControl(e.KeyChar) && !char.IsLetterOrDigit(e.KeyChar))
-            {
-                e.Handled = true;
-            }
-        }
-
+        // 10. Validar Usuario (Obligatorio)
         private void txtUsuario_Validating(object sender, CancelEventArgs e)
         {
             if (string.IsNullOrWhiteSpace(txtUsuario.Text))
             {
-                errorProvider1.SetError(txtUsuario, "El nombre de usuario es obligatorio.");
+                MessageBox.Show("El nombre de usuario es obligatorio.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 e.Cancel = true;
-            }
-            else
-            {
-                errorProvider1.SetError(txtUsuario, "");
             }
         }
 
+        // 11. Validar Tipo de Registro (Obligatorio)
+        private void cmbTipoRegistro_Validating(object sender, CancelEventArgs e)
+        {
+            if (cmbTipoRegistro.SelectedIndex <= 0)
+            {
+                MessageBox.Show("Seleccione un tipo de registro.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                e.Cancel = true;
+            }
+        }
+
+        // 12. Validar Rol (Obligatorio)
+        private void cmbRol_Validating(object sender, CancelEventArgs e)
+        {
+            if (cmbRol.SelectedIndex <= 0)
+            {
+                MessageBox.Show("Seleccione un rol.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                e.Cancel = true;
+            }
+        }
+
+        // 13. Validar Estado del Lector (Obligatorio)
+        private void txtEstadoLector_Validating(object sender, CancelEventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(txtEstadoLector.Text))
+            {
+                MessageBox.Show("El estado inicial del lector es obligatorio.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                e.Cancel = true;
+            }
+        }
+
+        // ===================== VALIDACIONES DE SELECCIÓN (SelectedIndexChanged) =====================
+
+        // 14. Tipo de Registro: Habilitar/Deshabilitar credencial y validar compatibilidad
         private void cmbTipoRegistro_SelectedIndexChanged_1(object sender, EventArgs e)
         {
             bool esInterno = cmbTipoRegistro.Text.Trim().ToLower().Contains("interno");
@@ -354,66 +202,46 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores
             if (esInterno)
             {
                 txtCodigoCredencial.Clear();
-                errorProvider1.SetError(txtCodigoCredencial, "");
             }
 
-            if (cmbTipoRegistro.SelectedIndex > 0 && cmbRol.SelectedIndex > 0)
-            {
-                bool incompatible = esInterno && cmbRol.Text.Trim().ToLower().Contains("lector");
-                errorProvider1.SetError(cmbRol, incompatible ? "Un registro interno no es compatible con el rol de lector." : "");
-            }
+            ValidarCompatibilidadRol();
         }
 
-        private void cmbTipoRegistro_Validating(object sender, CancelEventArgs e)
+        // 15. Rol: Validar compatibilidad con el tipo de registro
+        private void CmbRol_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if (cmbTipoRegistro.SelectedIndex <= 0)
-            {
-                errorProvider1.SetError(cmbTipoRegistro, "Seleccione un tipo de registro.");
-                e.Cancel = true;
-            }
-            else
-            {
-                errorProvider1.SetError(cmbTipoRegistro, "");
-            }
+            ValidarCompatibilidadRol();
         }
 
-        private void cmbRol_Validating(object sender, CancelEventArgs e)
+        // Método auxiliar para validar que un "interno" no sea "lector"
+        private void ValidarCompatibilidadRol()
         {
-            if (cmbRol.SelectedIndex <= 0)
+            if (cmbTipoRegistro.SelectedIndex <= 0 || cmbRol.SelectedIndex <= 0) return;
+
+            bool tipoEsInterno = cmbTipoRegistro.Text.Trim().ToLower().Contains("interno");
+            bool rolEsLector = cmbRol.Text.Trim().ToLower().Contains("lector");
+
+            if (tipoEsInterno && rolEsLector)
             {
-                errorProvider1.SetError(cmbRol, "Seleccione un rol.");
-                e.Cancel = true;
-            }
-            else
-            {
-                errorProvider1.SetError(cmbRol, "");
+                MessageBox.Show("Un registro interno no es compatible con el rol de lector.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                cmbRol.SelectedIndex = 0;
             }
         }
 
-        private void txtEstadoLector_Validating(object sender, CancelEventArgs e)
-        {
-            if (string.IsNullOrWhiteSpace(txtEstadoLector.Text))
-            {
-                errorProvider1.SetError(txtEstadoLector, "El estado inicial del lector es obligatorio.");
-                e.Cancel = true;
-            }
-            else
-            {
-                errorProvider1.SetError(txtEstadoLector, "");
-            }
-        }
+        // ===================== BOTÓN REGISTRAR =====================
 
+        // 16. Validar todo el formulario antes de registrar
         private void btnRegistrar_Click_1(object sender, EventArgs e)
         {
+            ValidarCompatibilidadRol();
+
             if (!this.ValidateChildren())
             {
-                MessageBox.Show("Revise los campos marcados antes de continuar.", "Validación",
-                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Revise los campos marcados antes de continuar.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
-            MessageBox.Show("Validaciones correctas.", "Éxito",
-                MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show("Todas las validaciones del formulario son correctas.", "Validación exitosa", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
     }
 }

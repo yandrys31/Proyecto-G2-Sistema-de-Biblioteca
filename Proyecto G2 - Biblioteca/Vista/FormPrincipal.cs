@@ -43,7 +43,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
 
         private void mnuLibrosGestion_Click(object sender, EventArgs e)
         {
-            AbrirFormularioHijo(new frmGestionLibros());
+            AbrirFormularioHijo(new FrmGestionLibros());
         }
 
         private void MnuLibrosBusqueda_Click(object sender, EventArgs e)

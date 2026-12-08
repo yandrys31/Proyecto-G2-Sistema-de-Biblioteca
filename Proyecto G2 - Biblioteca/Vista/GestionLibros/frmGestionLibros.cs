@@ -5,13 +5,13 @@ using System.Windows.Forms;
 
 namespace Proyecto_G2___Yandry_Cepeda.Vistas
 {
-    public partial class frmGestionLibros : Form
+    public partial class FrmGestionLibros : Form
     {
         // ===================== VARIABLES GLOBALES =====================
         private readonly List<string[]> libros = new List<string[]>();
         private int idSeleccionado = 0;
 
-        public frmGestionLibros()
+        public FrmGestionLibros()
         {
             InitializeComponent();
         }

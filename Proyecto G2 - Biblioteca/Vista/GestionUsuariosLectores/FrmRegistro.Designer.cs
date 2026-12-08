@@ -30,6 +30,9 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmRegistro));
             panel1 = new Panel();
+            button3 = new Button();
+            button2 = new Button();
+            button1 = new Button();
             panel3 = new Panel();
             label4 = new Label();
             label3 = new Label();
@@ -77,9 +80,6 @@
             label27 = new Label();
             label30 = new Label();
             label29 = new Label();
-            button1 = new Button();
-            button2 = new Button();
-            button3 = new Button();
             panel1.SuspendLayout();
             panel3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
@@ -118,6 +118,51 @@
             panel1.Name = "panel1";
             panel1.Size = new Size(1062, 640);
             panel1.TabIndex = 10;
+            // 
+            // button3
+            // 
+            button3.BackColor = Color.Red;
+            button3.Cursor = Cursors.Hand;
+            button3.FlatAppearance.BorderSize = 0;
+            button3.FlatStyle = FlatStyle.Flat;
+            button3.ForeColor = Color.White;
+            button3.Location = new Point(734, 585);
+            button3.Margin = new Padding(3, 2, 3, 2);
+            button3.Name = "button3";
+            button3.Size = new Size(127, 28);
+            button3.TabIndex = 78;
+            button3.Text = "Modificar";
+            button3.UseVisualStyleBackColor = false;
+            // 
+            // button2
+            // 
+            button2.BackColor = Color.FromArgb(31, 58, 95);
+            button2.Cursor = Cursors.Hand;
+            button2.FlatAppearance.BorderSize = 0;
+            button2.FlatStyle = FlatStyle.Flat;
+            button2.ForeColor = Color.White;
+            button2.Location = new Point(437, 585);
+            button2.Margin = new Padding(3, 2, 3, 2);
+            button2.Name = "button2";
+            button2.Size = new Size(127, 28);
+            button2.TabIndex = 77;
+            button2.Text = "Consultar";
+            button2.UseVisualStyleBackColor = false;
+            // 
+            // button1
+            // 
+            button1.BackColor = Color.FromArgb(31, 58, 95);
+            button1.Cursor = Cursors.Hand;
+            button1.FlatAppearance.BorderSize = 0;
+            button1.FlatStyle = FlatStyle.Flat;
+            button1.ForeColor = Color.White;
+            button1.Location = new Point(586, 585);
+            button1.Margin = new Padding(3, 2, 3, 2);
+            button1.Name = "button1";
+            button1.Size = new Size(127, 28);
+            button1.TabIndex = 75;
+            button1.Text = "Modificar";
+            button1.UseVisualStyleBackColor = false;
             // 
             // panel3
             // 
@@ -437,7 +482,7 @@
             txtNombreCompleto.Name = "txtNombreCompleto";
             txtNombreCompleto.Size = new Size(385, 16);
             txtNombreCompleto.TabIndex = 1;
-            txtNombreCompleto.TextChanged += CmbTipoRegistro_SelectedIndexChanged;
+
             txtNombreCompleto.KeyPress += txtNombreCompleto_KeyPress;
             txtNombreCompleto.Validating += txtNombreCompleto_Validating;
             // 
@@ -666,51 +711,6 @@
             label29.Size = new Size(99, 15);
             label29.TabIndex = 67;
             label29.Text = "Fecha de emision";
-            // 
-            // button1
-            // 
-            button1.BackColor = Color.FromArgb(31, 58, 95);
-            button1.Cursor = Cursors.Hand;
-            button1.FlatAppearance.BorderSize = 0;
-            button1.FlatStyle = FlatStyle.Flat;
-            button1.ForeColor = Color.White;
-            button1.Location = new Point(586, 585);
-            button1.Margin = new Padding(3, 2, 3, 2);
-            button1.Name = "button1";
-            button1.Size = new Size(127, 28);
-            button1.TabIndex = 75;
-            button1.Text = "Modificar";
-            button1.UseVisualStyleBackColor = false;
-            // 
-            // button2
-            // 
-            button2.BackColor = Color.FromArgb(31, 58, 95);
-            button2.Cursor = Cursors.Hand;
-            button2.FlatAppearance.BorderSize = 0;
-            button2.FlatStyle = FlatStyle.Flat;
-            button2.ForeColor = Color.White;
-            button2.Location = new Point(437, 585);
-            button2.Margin = new Padding(3, 2, 3, 2);
-            button2.Name = "button2";
-            button2.Size = new Size(127, 28);
-            button2.TabIndex = 77;
-            button2.Text = "Consultar";
-            button2.UseVisualStyleBackColor = false;
-            // 
-            // button3
-            // 
-            button3.BackColor = Color.Red;
-            button3.Cursor = Cursors.Hand;
-            button3.FlatAppearance.BorderSize = 0;
-            button3.FlatStyle = FlatStyle.Flat;
-            button3.ForeColor = Color.White;
-            button3.Location = new Point(734, 585);
-            button3.Margin = new Padding(3, 2, 3, 2);
-            button3.Name = "button3";
-            button3.Size = new Size(127, 28);
-            button3.TabIndex = 78;
-            button3.Text = "Modificar";
-            button3.UseVisualStyleBackColor = false;
             // 
             // FrmRegistro
             // 
