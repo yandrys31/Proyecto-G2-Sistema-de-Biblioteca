@@ -220,7 +220,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores
                 _limpiando = false;
             }
         }
-        private void MostrarAdvertencia(string mensaje, Control controlEnfocar = null)
+        private void MostrarAdvertencia(string mensaje, Control? controlEnfocar = null)
         {
             MessageBox.Show(
                 mensaje,
