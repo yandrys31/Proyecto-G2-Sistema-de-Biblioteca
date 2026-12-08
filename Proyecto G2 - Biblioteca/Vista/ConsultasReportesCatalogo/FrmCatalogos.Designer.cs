@@ -2,15 +2,8 @@
 {
     partial class FrmCatalogos
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -22,91 +15,91 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
-            dataGridView3 = new DataGridView();
-            Column11 = new DataGridViewTextBoxColumn();
-            Column12 = new DataGridViewTextBoxColumn();
-            Column13 = new DataGridViewTextBoxColumn();
-            Column14 = new DataGridViewTextBoxColumn();
-            Column15 = new DataGridViewTextBoxColumn();
-            Column16 = new DataGridViewTextBoxColumn();
-            Column17 = new DataGridViewTextBoxColumn();
+            dgvCatalogo = new DataGridView();
+            colId = new DataGridViewTextBoxColumn();
+            colTitulo = new DataGridViewTextBoxColumn();
+            colAutor = new DataGridViewTextBoxColumn();
+            colCategoria = new DataGridViewTextBoxColumn();
+            colEditorial = new DataGridViewTextBoxColumn();
+            colDisponibilidad = new DataGridViewTextBoxColumn();
+            colEstado = new DataGridViewTextBoxColumn();
             label20 = new Label();
-            button4 = new Button();
-            textBox7 = new TextBox();
+            btnBuscarLibro = new Button();
+            txtBuscarLibroId = new TextBox();
             label19 = new Label();
-            comboBox4 = new ComboBox();
-            label18 = new Label();
-            comboBox3 = new ComboBox();
+            cmbFiltroCategoria = new ComboBox();
             label17 = new Label();
             label16 = new Label();
-            ((System.ComponentModel.ISupportInitialize)dataGridView3).BeginInit();
+            btnIngresarLibro = new Button();
+            btnModificarLibro = new Button();
+            btnEliminarLibro = new Button();
+            ((System.ComponentModel.ISupportInitialize)dgvCatalogo).BeginInit();
             SuspendLayout();
             // 
-            // dataGridView3
+            // dgvCatalogo
             // 
-            dataGridView3.BackgroundColor = SystemColors.Window;
-            dataGridView3.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView3.Columns.AddRange(new DataGridViewColumn[] { Column11, Column12, Column13, Column14, Column15, Column16, Column17 });
-            dataGridView3.Location = new Point(47, 244);
-            dataGridView3.Name = "dataGridView3";
-            dataGridView3.RowHeadersWidth = 51;
-            dataGridView3.Size = new Size(925, 188);
-            dataGridView3.TabIndex = 12;
+            dgvCatalogo.AllowUserToAddRows = false;
+            dgvCatalogo.BackgroundColor = SystemColors.Window;
+            dgvCatalogo.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvCatalogo.Columns.AddRange(new DataGridViewColumn[] { colId, colTitulo, colAutor, colCategoria, colEditorial, colDisponibilidad, colEstado });
+            dgvCatalogo.EditMode = DataGridViewEditMode.EditOnEnter;
+            dgvCatalogo.Location = new Point(47, 244);
+            dgvCatalogo.Name = "dgvCatalogo";
+            dgvCatalogo.RowHeadersWidth = 51;
+            dgvCatalogo.Size = new Size(925, 188);
+            dgvCatalogo.TabIndex = 12;
+            dgvCatalogo.CellValidating += dgvCatalogo_CellValidating;
             // 
-            // Column11
+            // colId
             // 
-            Column11.HeaderText = "ID";
-            Column11.MinimumWidth = 6;
-            Column11.Name = "Column11";
-            Column11.Width = 125;
+            colId.HeaderText = "ID";
+            colId.MinimumWidth = 6;
+            colId.Name = "colId";
+            colId.Width = 125;
             // 
-            // Column12
+            // colTitulo
             // 
-            Column12.HeaderText = "Titulo";
-            Column12.MinimumWidth = 6;
-            Column12.Name = "Column12";
-            Column12.Width = 125;
+            colTitulo.HeaderText = "Titulo";
+            colTitulo.MinimumWidth = 6;
+            colTitulo.Name = "colTitulo";
+            colTitulo.Width = 125;
             // 
-            // Column13
+            // colAutor
             // 
-            Column13.HeaderText = "Autor";
-            Column13.MinimumWidth = 6;
-            Column13.Name = "Column13";
-            Column13.Width = 125;
+            colAutor.HeaderText = "Autor";
+            colAutor.MinimumWidth = 6;
+            colAutor.Name = "colAutor";
+            colAutor.Width = 125;
             // 
-            // Column14
+            // colCategoria
             // 
-            Column14.HeaderText = "Categoria";
-            Column14.MinimumWidth = 6;
-            Column14.Name = "Column14";
-            Column14.Width = 125;
+            colCategoria.HeaderText = "Categoria";
+            colCategoria.MinimumWidth = 6;
+            colCategoria.Name = "colCategoria";
+            colCategoria.Width = 125;
             // 
-            // Column15
+            // colEditorial
             // 
-            Column15.HeaderText = "Editorial";
-            Column15.MinimumWidth = 6;
-            Column15.Name = "Column15";
-            Column15.Width = 125;
+            colEditorial.HeaderText = "Editorial";
+            colEditorial.MinimumWidth = 6;
+            colEditorial.Name = "colEditorial";
+            colEditorial.Width = 125;
             // 
-            // Column16
+            // colDisponibilidad
             // 
-            Column16.HeaderText = "Disponibilidad";
-            Column16.MinimumWidth = 6;
-            Column16.Name = "Column16";
-            Column16.Width = 125;
+            colDisponibilidad.HeaderText = "Disponibilidad";
+            colDisponibilidad.MinimumWidth = 6;
+            colDisponibilidad.Name = "colDisponibilidad";
+            colDisponibilidad.Width = 125;
             // 
-            // Column17
+            // colEstado
             // 
-            Column17.HeaderText = "Estado";
-            Column17.MinimumWidth = 6;
-            Column17.Name = "Column17";
-            Column17.Width = 125;
+            colEstado.HeaderText = "Estado";
+            colEstado.MinimumWidth = 6;
+            colEstado.Name = "colEstado";
+            colEstado.Width = 125;
             // 
             // label20
             // 
@@ -114,25 +107,27 @@
             label20.Location = new Point(23, 199);
             label20.Name = "label20";
             label20.RightToLeft = RightToLeft.No;
-            label20.Size = new Size(143, 20);
+            label20.Size = new Size(135, 20);
             label20.TabIndex = 11;
             label20.Text = "Libros Encontrados";
             // 
-            // button4
+            // btnBuscarLibro
             // 
-            button4.Location = new Point(864, 74);
-            button4.Name = "button4";
-            button4.Size = new Size(94, 29);
-            button4.TabIndex = 9;
-            button4.Text = "Buscar";
-            button4.UseVisualStyleBackColor = true;
+            btnBuscarLibro.Location = new Point(995, 37);
+            btnBuscarLibro.Name = "btnBuscarLibro";
+            btnBuscarLibro.Size = new Size(94, 29);
+            btnBuscarLibro.TabIndex = 9;
+            btnBuscarLibro.Text = "Buscar";
+            btnBuscarLibro.UseVisualStyleBackColor = true;
+            btnBuscarLibro.Click += btnBuscarLibro_Click;
             // 
-            // textBox7
+            // txtBuscarLibroId
             // 
-            textBox7.Location = new Point(197, 133);
-            textBox7.Name = "textBox7";
-            textBox7.Size = new Size(260, 27);
-            textBox7.TabIndex = 8;
+            txtBuscarLibroId.Location = new Point(197, 133);
+            txtBuscarLibroId.Name = "txtBuscarLibroId";
+            txtBuscarLibroId.Size = new Size(260, 27);
+            txtBuscarLibroId.TabIndex = 8;
+            txtBuscarLibroId.KeyPress += txtBuscarLibroId_KeyPress;
             // 
             // label19
             // 
@@ -140,37 +135,18 @@
             label19.Location = new Point(23, 136);
             label19.Name = "label19";
             label19.RightToLeft = RightToLeft.No;
-            label19.Size = new Size(148, 20);
+            label19.Size = new Size(139, 20);
             label19.TabIndex = 7;
             label19.Text = "Buscar Libro por ID:";
             // 
-            // comboBox4
+            // cmbFiltroCategoria
             // 
-            comboBox4.FormattingEnabled = true;
-            comboBox4.Location = new Point(611, 75);
-            comboBox4.Name = "comboBox4";
-            comboBox4.Size = new Size(151, 28);
-            comboBox4.TabIndex = 6;
-            comboBox4.Text = "No Sancionado";
-            // 
-            // label18
-            // 
-            label18.AutoSize = true;
-            label18.Location = new Point(435, 78);
-            label18.Name = "label18";
-            label18.RightToLeft = RightToLeft.No;
-            label18.Size = new Size(144, 20);
-            label18.TabIndex = 5;
-            label18.Text = "Filtro de Sanciones:";
-            // 
-            // comboBox3
-            // 
-            comboBox3.FormattingEnabled = true;
-            comboBox3.Location = new Point(208, 70);
-            comboBox3.Name = "comboBox3";
-            comboBox3.Size = new Size(151, 28);
-            comboBox3.TabIndex = 4;
-            comboBox3.Text = "Todas";
+            cmbFiltroCategoria.FormattingEnabled = true;
+            cmbFiltroCategoria.Location = new Point(208, 70);
+            cmbFiltroCategoria.Name = "cmbFiltroCategoria";
+            cmbFiltroCategoria.Size = new Size(151, 28);
+            cmbFiltroCategoria.TabIndex = 4;
+            cmbFiltroCategoria.SelectedIndexChanged += cmbFiltroCategoria_SelectedIndexChanged;
             // 
             // label17
             // 
@@ -178,7 +154,7 @@
             label17.Location = new Point(23, 73);
             label17.Name = "label17";
             label17.RightToLeft = RightToLeft.No;
-            label17.Size = new Size(159, 20);
+            label17.Size = new Size(151, 20);
             label17.TabIndex = 3;
             label17.Text = "Buscar por Categoria:";
             // 
@@ -188,50 +164,85 @@
             label16.Location = new Point(410, 23);
             label16.Name = "label16";
             label16.RightToLeft = RightToLeft.No;
-            label16.Size = new Size(233, 20);
+            label16.Size = new Size(157, 20);
             label16.TabIndex = 2;
-            label16.Text = "Filtros de Catologos y Busqueda";
+            label16.Text = "Catologos y Busqueda";
             // 
-            // FormCatalogo
+            // btnIngresarLibro
+            // 
+            btnIngresarLibro.Location = new Point(995, 95);
+            btnIngresarLibro.Name = "btnIngresarLibro";
+            btnIngresarLibro.Size = new Size(94, 29);
+            btnIngresarLibro.TabIndex = 13;
+            btnIngresarLibro.Text = "Ingresar";
+            btnIngresarLibro.UseVisualStyleBackColor = true;
+            btnIngresarLibro.Click += btnIngresarLibro_Click;
+            // 
+            // btnModificarLibro
+            // 
+            btnModificarLibro.Location = new Point(995, 159);
+            btnModificarLibro.Name = "btnModificarLibro";
+            btnModificarLibro.Size = new Size(94, 29);
+            btnModificarLibro.TabIndex = 14;
+            btnModificarLibro.Text = "Modificar";
+            btnModificarLibro.UseVisualStyleBackColor = true;
+            btnModificarLibro.Click += btnModificarLibro_Click;
+            // 
+            // btnEliminarLibro
+            // 
+            btnEliminarLibro.Location = new Point(995, 219);
+            btnEliminarLibro.Name = "btnEliminarLibro";
+            btnEliminarLibro.Size = new Size(94, 29);
+            btnEliminarLibro.TabIndex = 15;
+            btnEliminarLibro.Text = "Eliminar";
+            btnEliminarLibro.UseVisualStyleBackColor = true;
+            btnEliminarLibro.Click += btnEliminarLibro_Click;
+            // 
+            // FrmCatalogos
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1080, 550);
-            Controls.Add(dataGridView3);
+            ClientSize = new Size(1131, 550);
+            Controls.Add(btnEliminarLibro);
+            Controls.Add(btnModificarLibro);
+            Controls.Add(btnIngresarLibro);
+            Controls.Add(dgvCatalogo);
             Controls.Add(label20);
-            Controls.Add(button4);
-            Controls.Add(textBox7);
+            Controls.Add(btnBuscarLibro);
+            Controls.Add(txtBuscarLibroId);
             Controls.Add(label19);
-            Controls.Add(comboBox4);
-            Controls.Add(label18);
-            Controls.Add(comboBox3);
+            Controls.Add(cmbFiltroCategoria);
             Controls.Add(label17);
             Controls.Add(label16);
-            Name = "FormCatalogo";
+            Name = "FrmCatalogos";
             Text = "Catálogo";
-            ((System.ComponentModel.ISupportInitialize)dataGridView3).EndInit();
+            Load += FrmCatalogos_Load;
+            ((System.ComponentModel.ISupportInitialize)dgvCatalogo).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
 
-        private DataGridView dataGridView3;
-        private DataGridViewTextBoxColumn Column11;
-        private DataGridViewTextBoxColumn Column12;
-        private DataGridViewTextBoxColumn Column13;
-        private DataGridViewTextBoxColumn Column14;
-        private DataGridViewTextBoxColumn Column15;
-        private DataGridViewTextBoxColumn Column16;
-        private DataGridViewTextBoxColumn Column17;
+        private DataGridView dgvCatalogo;
+        private DataGridViewTextBoxColumn colId;
+        private DataGridViewTextBoxColumn colTitulo;
+        private DataGridViewTextBoxColumn colAutor;
+        private DataGridViewTextBoxColumn colCategoria;
+        private DataGridViewTextBoxColumn colEditorial;
+        private DataGridViewTextBoxColumn colDisponibilidad;
+        private DataGridViewTextBoxColumn colEstado;
         private Label label20;
-        private Button button4;
-        private TextBox textBox7;
+        private Button btnBuscarLibro;
+        private TextBox txtBuscarLibroId;
         private Label label19;
-        private ComboBox comboBox4;
-        private Label label18;
-        private ComboBox comboBox3;
+        private ComboBox cmbFiltroCategoria;
         private Label label17;
         private Label label16;
+
+        // Controles del CRUD
+        private Button btnIngresarLibro;
+        private Button btnModificarLibro;
+        private Button btnEliminarLibro;
     }
 }
