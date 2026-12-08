@@ -48,6 +48,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores
             RedondeoHelper.Redondear(btnModificar, 15);
             RedondeoHelper.Redondear(btnEliminar, 15);
 
+
             MostrarPanel(true); 
         }
         private void MostrarPanel(bool mostrarUsuarios)
