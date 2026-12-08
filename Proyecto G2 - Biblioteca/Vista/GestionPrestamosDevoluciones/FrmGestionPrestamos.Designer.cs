@@ -65,7 +65,7 @@
             panel1.Location = new Point(1, -4);
             panel1.Margin = new Padding(4, 3, 4, 3);
             panel1.Name = "panel1";
-            panel1.Size = new Size(1054, 634);
+            panel1.Size = new Size(1185, 797);
             panel1.TabIndex = 0;
             // 
             // panel3
@@ -80,7 +80,7 @@
             panel3.Controls.Add(label4);
             panel3.Controls.Add(label1);
             panel3.Controls.Add(panel6);
-            panel3.Location = new Point(61, 104);
+            panel3.Location = new Point(36, 144);
             panel3.Margin = new Padding(4, 3, 4, 3);
             panel3.Name = "panel3";
             panel3.Size = new Size(427, 261);
@@ -231,7 +231,7 @@
             panel4.BackColor = Color.FromArgb(220, 228, 238);
             panel4.Controls.Add(label6);
             panel4.ForeColor = SystemColors.ButtonHighlight;
-            panel4.Location = new Point(497, 104);
+            panel4.Location = new Point(510, 137);
             panel4.Margin = new Padding(4, 3, 4, 3);
             panel4.Name = "panel4";
             panel4.Size = new Size(541, 39);
@@ -256,7 +256,7 @@
             panel5.Location = new Point(-59, 5);
             panel5.Margin = new Padding(3, 2, 3, 2);
             panel5.Name = "panel5";
-            panel5.Size = new Size(1110, 94);
+            panel5.Size = new Size(1237, 94);
             panel5.TabIndex = 70;
             // 
             // label3
@@ -285,7 +285,7 @@
             // 
             groupBox1.BackColor = Color.White;
             groupBox1.FlatStyle = FlatStyle.System;
-            groupBox1.Location = new Point(497, 115);
+            groupBox1.Location = new Point(510, 148);
             groupBox1.Margin = new Padding(4, 3, 4, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Padding = new Padding(4, 3, 4, 3);
@@ -297,7 +297,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1051, 630);
+            ClientSize = new Size(1179, 758);
             Controls.Add(panel1);
             Margin = new Padding(4, 3, 4, 3);
             Name = "FrmGestionPrestamos";

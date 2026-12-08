@@ -113,9 +113,10 @@
             panel1.Controls.Add(panel2);
             panel1.Controls.Add(panel10);
             panel1.Controls.Add(panel15);
-            panel1.Location = new Point(-5, -7);
+            panel1.Location = new Point(-4, -5);
+            panel1.Margin = new Padding(3, 2, 3, 2);
             panel1.Name = "panel1";
-            panel1.Size = new Size(1214, 853);
+            panel1.Size = new Size(1195, 797);
             panel1.TabIndex = 10;
             // 
             // btnEliminar
@@ -125,9 +126,10 @@
             btnEliminar.FlatAppearance.BorderSize = 0;
             btnEliminar.FlatStyle = FlatStyle.Flat;
             btnEliminar.ForeColor = Color.White;
-            btnEliminar.Location = new Point(839, 780);
+            btnEliminar.Location = new Point(764, 621);
+            btnEliminar.Margin = new Padding(3, 2, 3, 2);
             btnEliminar.Name = "btnEliminar";
-            btnEliminar.Size = new Size(145, 37);
+            btnEliminar.Size = new Size(127, 28);
             btnEliminar.TabIndex = 78;
             btnEliminar.Text = "Eliminar";
             btnEliminar.UseVisualStyleBackColor = false;
@@ -140,9 +142,10 @@
             BtnConsultar.FlatAppearance.BorderSize = 0;
             BtnConsultar.FlatStyle = FlatStyle.Flat;
             BtnConsultar.ForeColor = Color.White;
-            BtnConsultar.Location = new Point(499, 780);
+            BtnConsultar.Location = new Point(467, 621);
+            BtnConsultar.Margin = new Padding(3, 2, 3, 2);
             BtnConsultar.Name = "BtnConsultar";
-            BtnConsultar.Size = new Size(145, 37);
+            BtnConsultar.Size = new Size(127, 28);
             BtnConsultar.TabIndex = 77;
             BtnConsultar.Text = "Consultar";
             BtnConsultar.UseVisualStyleBackColor = false;
@@ -155,9 +158,10 @@
             btnModificar.FlatAppearance.BorderSize = 0;
             btnModificar.FlatStyle = FlatStyle.Flat;
             btnModificar.ForeColor = Color.White;
-            btnModificar.Location = new Point(670, 780);
+            btnModificar.Location = new Point(616, 621);
+            btnModificar.Margin = new Padding(3, 2, 3, 2);
             btnModificar.Name = "btnModificar";
-            btnModificar.Size = new Size(145, 37);
+            btnModificar.Size = new Size(127, 28);
             btnModificar.TabIndex = 75;
             btnModificar.Text = "Modificar";
             btnModificar.UseVisualStyleBackColor = false;
@@ -169,9 +173,10 @@
             panel3.Controls.Add(label4);
             panel3.Controls.Add(label3);
             panel3.Controls.Add(label2);
-            panel3.Location = new Point(-67, 0);
+            panel3.Location = new Point(-59, 0);
+            panel3.Margin = new Padding(3, 2, 3, 2);
             panel3.Name = "panel3";
-            panel3.Size = new Size(1269, 123);
+            panel3.Size = new Size(1251, 92);
             panel3.TabIndex = 69;
             // 
             // label4
@@ -179,9 +184,9 @@
             label4.AutoSize = true;
             label4.Font = new Font("Segoe UI Variable Display", 20F, FontStyle.Bold);
             label4.ForeColor = SystemColors.ButtonHighlight;
-            label4.Location = new Point(99, 32);
+            label4.Location = new Point(87, 24);
             label4.Name = "label4";
-            label4.Size = new Size(432, 46);
+            label4.Size = new Size(342, 36);
             label4.TabIndex = 2;
             label4.Text = "Registrar Usuario y Lector";
             // 
@@ -190,9 +195,9 @@
             label3.AutoSize = true;
             label3.Font = new Font("Palatino Linotype", 7F, FontStyle.Bold);
             label3.ForeColor = SystemColors.ButtonHighlight;
-            label3.Location = new Point(109, 17);
+            label3.Location = new Point(95, 13);
             label3.Name = "label3";
-            label3.Size = new Size(153, 17);
+            label3.Size = new Size(128, 15);
             label3.TabIndex = 1;
             label3.Text = "USUARIOS Y LECTORES";
             // 
@@ -201,9 +206,9 @@
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI", 8F);
             label2.ForeColor = Color.FromArgb(224, 224, 224);
-            label2.Location = new Point(109, 77);
+            label2.Location = new Point(95, 58);
             label2.Name = "label2";
-            label2.Size = new Size(434, 19);
+            label2.Size = new Size(368, 13);
             label2.TabIndex = 0;
             label2.Text = "Completa la informacion para incorporar a una persona a la biblioteca";
             // 
@@ -211,9 +216,10 @@
             // 
             pictureBox5.BackColor = Color.DimGray;
             pictureBox5.Image = (Image)resources.GetObject("pictureBox5.Image");
-            pictureBox5.Location = new Point(1040, 789);
+            pictureBox5.Location = new Point(940, 628);
+            pictureBox5.Margin = new Padding(3, 2, 3, 2);
             pictureBox5.Name = "pictureBox5";
-            pictureBox5.Size = new Size(21, 21);
+            pictureBox5.Size = new Size(18, 16);
             pictureBox5.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox5.TabIndex = 28;
             pictureBox5.TabStop = false;
@@ -223,9 +229,10 @@
             // 
             pictureBox1.BackColor = Color.FromArgb(31, 58, 95);
             pictureBox1.Image = Properties.Resources.mas;
-            pictureBox1.Location = new Point(367, 789);
+            pictureBox1.Location = new Point(351, 628);
+            pictureBox1.Margin = new Padding(3, 2, 3, 2);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(13, 20);
+            pictureBox1.Size = new Size(11, 15);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 24;
             pictureBox1.TabStop = false;
@@ -237,9 +244,10 @@
             btnRegistrar.FlatAppearance.BorderSize = 0;
             btnRegistrar.FlatStyle = FlatStyle.Flat;
             btnRegistrar.ForeColor = Color.White;
-            btnRegistrar.Location = new Point(331, 780);
+            btnRegistrar.Location = new Point(320, 621);
+            btnRegistrar.Margin = new Padding(3, 2, 3, 2);
             btnRegistrar.Name = "btnRegistrar";
-            btnRegistrar.Size = new Size(145, 37);
+            btnRegistrar.Size = new Size(127, 28);
             btnRegistrar.TabIndex = 1;
             btnRegistrar.Text = "     Registrar";
             btnRegistrar.UseVisualStyleBackColor = false;
@@ -252,9 +260,10 @@
             btnLimpiar.FlatAppearance.BorderSize = 0;
             btnLimpiar.FlatStyle = FlatStyle.Flat;
             btnLimpiar.ForeColor = Color.White;
-            btnLimpiar.Location = new Point(1008, 780);
+            btnLimpiar.Location = new Point(912, 621);
+            btnLimpiar.Margin = new Padding(3, 2, 3, 2);
             btnLimpiar.Name = "btnLimpiar";
-            btnLimpiar.Size = new Size(159, 37);
+            btnLimpiar.Size = new Size(139, 28);
             btnLimpiar.TabIndex = 8;
             btnLimpiar.Text = "   Limpiar";
             btnLimpiar.UseVisualStyleBackColor = false;
@@ -277,28 +286,31 @@
             panel2.Controls.Add(label18);
             panel2.Controls.Add(panel4);
             panel2.Controls.Add(panel6);
-            panel2.Location = new Point(65, 139);
+            panel2.Location = new Point(87, 140);
+            panel2.Margin = new Padding(3, 2, 3, 2);
             panel2.Name = "panel2";
-            panel2.Size = new Size(1102, 301);
+            panel2.Size = new Size(964, 226);
             panel2.TabIndex = 70;
             // 
             // panel9
             // 
             panel9.BackColor = Color.FromArgb(203, 213, 225);
             panel9.Controls.Add(txtUsuario);
-            panel9.Location = new Point(504, 243);
+            panel9.Location = new Point(441, 182);
+            panel9.Margin = new Padding(3, 2, 3, 2);
             panel9.Name = "panel9";
-            panel9.Size = new Size(446, 48);
+            panel9.Size = new Size(390, 36);
             panel9.TabIndex = 62;
             // 
             // txtUsuario
             // 
             txtUsuario.BackColor = Color.FromArgb(203, 213, 225);
             txtUsuario.BorderStyle = BorderStyle.None;
-            txtUsuario.Location = new Point(3, 12);
+            txtUsuario.Location = new Point(3, 9);
+            txtUsuario.Margin = new Padding(3, 2, 3, 2);
             txtUsuario.MaxLength = 17;
             txtUsuario.Name = "txtUsuario";
-            txtUsuario.Size = new Size(440, 20);
+            txtUsuario.Size = new Size(385, 16);
             txtUsuario.TabIndex = 1;
             txtUsuario.TextChanged += TxtUsuario_TextChanged;
             txtUsuario.KeyPress += txtUsuario_KeyPress;
@@ -308,19 +320,21 @@
             // 
             panel8.BackColor = Color.FromArgb(203, 213, 225);
             panel8.Controls.Add(txtTelefono);
-            panel8.Location = new Point(504, 157);
+            panel8.Location = new Point(441, 118);
+            panel8.Margin = new Padding(3, 2, 3, 2);
             panel8.Name = "panel8";
-            panel8.Size = new Size(446, 48);
+            panel8.Size = new Size(390, 36);
             panel8.TabIndex = 61;
             // 
             // txtTelefono
             // 
             txtTelefono.BackColor = Color.FromArgb(203, 213, 225);
             txtTelefono.BorderStyle = BorderStyle.None;
-            txtTelefono.Location = new Point(3, 12);
+            txtTelefono.Location = new Point(3, 9);
+            txtTelefono.Margin = new Padding(3, 2, 3, 2);
             txtTelefono.MaxLength = 17;
             txtTelefono.Name = "txtTelefono";
-            txtTelefono.Size = new Size(440, 20);
+            txtTelefono.Size = new Size(385, 16);
             txtTelefono.TabIndex = 1;
             txtTelefono.KeyPress += txtTelefono_KeyPress;
             txtTelefono.Validating += TxtTelefono_Validating;
@@ -329,19 +343,21 @@
             // 
             panel7.BackColor = Color.FromArgb(203, 213, 225);
             panel7.Controls.Add(txtDocumento);
-            panel7.Location = new Point(504, 83);
+            panel7.Location = new Point(441, 62);
+            panel7.Margin = new Padding(3, 2, 3, 2);
             panel7.Name = "panel7";
-            panel7.Size = new Size(446, 48);
+            panel7.Size = new Size(390, 36);
             panel7.TabIndex = 60;
             // 
             // txtDocumento
             // 
             txtDocumento.BackColor = Color.FromArgb(203, 213, 225);
             txtDocumento.BorderStyle = BorderStyle.None;
-            txtDocumento.Location = new Point(3, 12);
+            txtDocumento.Location = new Point(3, 9);
+            txtDocumento.Margin = new Padding(3, 2, 3, 2);
             txtDocumento.MaxLength = 17;
             txtDocumento.Name = "txtDocumento";
-            txtDocumento.Size = new Size(440, 20);
+            txtDocumento.Size = new Size(385, 16);
             txtDocumento.TabIndex = 1;
             txtDocumento.KeyPress += txtDocumento_KeyPress;
             txtDocumento.Validating += txtDocumento_Validating_1;
@@ -350,19 +366,21 @@
             // 
             panel5.BackColor = Color.FromArgb(203, 213, 225);
             panel5.Controls.Add(txtCorreo);
-            panel5.Location = new Point(14, 157);
+            panel5.Location = new Point(12, 118);
+            panel5.Margin = new Padding(3, 2, 3, 2);
             panel5.Name = "panel5";
-            panel5.Size = new Size(446, 48);
+            panel5.Size = new Size(390, 36);
             panel5.TabIndex = 58;
             // 
             // txtCorreo
             // 
             txtCorreo.BackColor = Color.FromArgb(203, 213, 225);
             txtCorreo.BorderStyle = BorderStyle.None;
-            txtCorreo.Location = new Point(3, 12);
+            txtCorreo.Location = new Point(3, 9);
+            txtCorreo.Margin = new Padding(3, 2, 3, 2);
             txtCorreo.MaxLength = 17;
             txtCorreo.Name = "txtCorreo";
-            txtCorreo.Size = new Size(440, 20);
+            txtCorreo.Size = new Size(385, 16);
             txtCorreo.TabIndex = 1;
             txtCorreo.Validating += txtCorreo_Validating_1;
             // 
@@ -372,9 +390,9 @@
             label23.BackColor = Color.White;
             label23.Font = new Font("Microsoft Sans Serif", 8F, FontStyle.Bold);
             label23.ForeColor = Color.FromArgb(31, 58, 95);
-            label23.Location = new Point(48, 13);
+            label23.Location = new Point(42, 10);
             label23.Name = "label23";
-            label23.Size = new Size(238, 17);
+            label23.Size = new Size(187, 13);
             label23.TabIndex = 43;
             label23.Text = "Datos personales y de contacto";
             // 
@@ -383,9 +401,9 @@
             label16.AutoSize = true;
             label16.BackColor = Color.White;
             label16.Font = new Font("Segoe UI", 7F);
-            label16.Location = new Point(48, 29);
+            label16.Location = new Point(42, 22);
             label16.Name = "label16";
-            label16.Size = new Size(412, 15);
+            label16.Size = new Size(346, 12);
             label16.TabIndex = 45;
             label16.Text = "los campos con * son obligaorios. El documento y el correo deben ser unicos";
             // 
@@ -393,9 +411,9 @@
             // 
             label20.AutoSize = true;
             label20.BackColor = Color.White;
-            label20.Location = new Point(504, 56);
+            label20.Location = new Point(441, 42);
             label20.Name = "label20";
-            label20.Size = new Size(155, 20);
+            label20.Size = new Size(125, 15);
             label20.TabIndex = 51;
             label20.Text = "Cédula / documento *";
             // 
@@ -403,9 +421,9 @@
             // 
             label19.AutoSize = true;
             label19.BackColor = Color.White;
-            label19.Location = new Point(507, 133);
+            label19.Location = new Point(444, 100);
             label19.Name = "label19";
-            label19.Size = new Size(77, 20);
+            label19.Size = new Size(61, 15);
             label19.TabIndex = 52;
             label19.Text = "Telefono *";
             // 
@@ -413,9 +431,9 @@
             // 
             label21.AutoSize = true;
             label21.BackColor = Color.White;
-            label21.Location = new Point(504, 219);
+            label21.Location = new Point(441, 164);
             label21.Name = "label21";
-            label21.Size = new Size(147, 20);
+            label21.Size = new Size(117, 15);
             label21.TabIndex = 55;
             label21.Text = "Nombre de usuario *";
             // 
@@ -423,9 +441,9 @@
             // 
             label15.AutoSize = true;
             label15.BackColor = Color.White;
-            label15.Location = new Point(17, 56);
+            label15.Location = new Point(15, 42);
             label15.Name = "label15";
-            label15.Size = new Size(142, 20);
+            label15.Size = new Size(113, 15);
             label15.TabIndex = 44;
             label15.Text = "Nombre completo *";
             // 
@@ -433,9 +451,9 @@
             // 
             label17.AutoSize = true;
             label17.BackColor = Color.White;
-            label17.Location = new Point(14, 133);
+            label17.Location = new Point(12, 100);
             label17.Name = "label17";
-            label17.Size = new Size(142, 20);
+            label17.Size = new Size(113, 15);
             label17.TabIndex = 46;
             label17.Text = "Correo electronico *";
             // 
@@ -443,9 +461,9 @@
             // 
             label18.AutoSize = true;
             label18.BackColor = Color.White;
-            label18.Location = new Point(17, 219);
+            label18.Location = new Point(15, 164);
             label18.Name = "label18";
-            label18.Size = new Size(125, 20);
+            label18.Size = new Size(98, 15);
             label18.TabIndex = 47;
             label18.Text = "Tipo de registro *";
             // 
@@ -453,19 +471,21 @@
             // 
             panel4.BackColor = Color.FromArgb(203, 213, 225);
             panel4.Controls.Add(txtNombreCompleto);
-            panel4.Location = new Point(14, 83);
+            panel4.Location = new Point(12, 62);
+            panel4.Margin = new Padding(3, 2, 3, 2);
             panel4.Name = "panel4";
-            panel4.Size = new Size(446, 48);
+            panel4.Size = new Size(390, 36);
             panel4.TabIndex = 57;
             // 
             // txtNombreCompleto
             // 
             txtNombreCompleto.BackColor = Color.FromArgb(203, 213, 225);
             txtNombreCompleto.BorderStyle = BorderStyle.None;
-            txtNombreCompleto.Location = new Point(3, 12);
+            txtNombreCompleto.Location = new Point(3, 9);
+            txtNombreCompleto.Margin = new Padding(3, 2, 3, 2);
             txtNombreCompleto.MaxLength = 17;
             txtNombreCompleto.Name = "txtNombreCompleto";
-            txtNombreCompleto.Size = new Size(440, 20);
+            txtNombreCompleto.Size = new Size(385, 16);
             txtNombreCompleto.TabIndex = 1;
             txtNombreCompleto.KeyPress += txtNombreCompleto_KeyPress;
             txtNombreCompleto.Validating += txtNombreCompleto_Validating;
@@ -474,9 +494,10 @@
             // 
             panel6.BackColor = Color.FromArgb(203, 213, 225);
             panel6.Controls.Add(cmbTipoRegistro);
-            panel6.Location = new Point(14, 243);
+            panel6.Location = new Point(12, 182);
+            panel6.Margin = new Padding(3, 2, 3, 2);
             panel6.Name = "panel6";
-            panel6.Size = new Size(446, 48);
+            panel6.Size = new Size(390, 36);
             panel6.TabIndex = 59;
             // 
             // cmbTipoRegistro
@@ -484,10 +505,9 @@
             cmbTipoRegistro.BackColor = Color.FromArgb(203, 213, 225);
             cmbTipoRegistro.FlatStyle = FlatStyle.Popup;
             cmbTipoRegistro.FormattingEnabled = true;
-            cmbTipoRegistro.Location = new Point(3, 13);
-            cmbTipoRegistro.Margin = new Padding(3, 4, 3, 4);
+            cmbTipoRegistro.Location = new Point(3, 10);
             cmbTipoRegistro.Name = "cmbTipoRegistro";
-            cmbTipoRegistro.Size = new Size(441, 28);
+            cmbTipoRegistro.Size = new Size(386, 23);
             cmbTipoRegistro.TabIndex = 48;
             cmbTipoRegistro.Text = "  Seleccionar una opcion";
             cmbTipoRegistro.SelectedIndexChanged += cmbTipoRegistro_SelectedIndexChanged_1;
@@ -502,28 +522,31 @@
             panel10.Controls.Add(label24);
             panel10.Controls.Add(label25);
             panel10.Controls.Add(label22);
-            panel10.Location = new Point(65, 447);
+            panel10.Location = new Point(87, 371);
+            panel10.Margin = new Padding(3, 2, 3, 2);
             panel10.Name = "panel10";
-            panel10.Size = new Size(1102, 153);
+            panel10.Size = new Size(964, 115);
             panel10.TabIndex = 71;
             // 
             // panel12
             // 
             panel12.BackColor = Color.FromArgb(203, 213, 225);
             panel12.Controls.Add(txtEstadoInicial);
-            panel12.Location = new Point(507, 89);
+            panel12.Location = new Point(444, 67);
+            panel12.Margin = new Padding(3, 2, 3, 2);
             panel12.Name = "panel12";
-            panel12.Size = new Size(446, 48);
+            panel12.Size = new Size(390, 36);
             panel12.TabIndex = 63;
             // 
             // txtEstadoInicial
             // 
             txtEstadoInicial.BackColor = Color.FromArgb(203, 213, 225);
             txtEstadoInicial.BorderStyle = BorderStyle.None;
-            txtEstadoInicial.Location = new Point(3, 13);
+            txtEstadoInicial.Location = new Point(3, 10);
+            txtEstadoInicial.Margin = new Padding(3, 2, 3, 2);
             txtEstadoInicial.MaxLength = 17;
             txtEstadoInicial.Name = "txtEstadoInicial";
-            txtEstadoInicial.Size = new Size(440, 20);
+            txtEstadoInicial.Size = new Size(385, 16);
             txtEstadoInicial.TabIndex = 1;
             txtEstadoInicial.Validating += txtEstadoLector_Validating;
             // 
@@ -531,9 +554,10 @@
             // 
             panel11.BackColor = Color.FromArgb(203, 213, 225);
             panel11.Controls.Add(cmbRol);
-            panel11.Location = new Point(17, 89);
+            panel11.Location = new Point(15, 67);
+            panel11.Margin = new Padding(3, 2, 3, 2);
             panel11.Name = "panel11";
-            panel11.Size = new Size(446, 48);
+            panel11.Size = new Size(390, 36);
             panel11.TabIndex = 61;
             // 
             // cmbRol
@@ -541,10 +565,9 @@
             cmbRol.BackColor = Color.FromArgb(203, 213, 225);
             cmbRol.FlatStyle = FlatStyle.Popup;
             cmbRol.FormattingEnabled = true;
-            cmbRol.Location = new Point(3, 13);
-            cmbRol.Margin = new Padding(3, 4, 3, 4);
+            cmbRol.Location = new Point(3, 10);
             cmbRol.Name = "cmbRol";
-            cmbRol.Size = new Size(441, 28);
+            cmbRol.Size = new Size(386, 23);
             cmbRol.TabIndex = 48;
             cmbRol.Text = "  Seleccionar una opcion";
             cmbRol.SelectedIndexChanged += CmbRol_SelectedIndexChanged;
@@ -556,9 +579,9 @@
             label26.BackColor = Color.White;
             label26.Font = new Font("Microsoft Sans Serif", 7.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label26.ForeColor = Color.FromArgb(31, 58, 95);
-            label26.Location = new Point(48, 16);
+            label26.Location = new Point(42, 12);
             label26.Name = "label26";
-            label26.Size = new Size(188, 16);
+            label26.Size = new Size(152, 13);
             label26.TabIndex = 57;
             label26.Text = "Rol y permisos de acceso";
             // 
@@ -567,9 +590,9 @@
             label24.AutoSize = true;
             label24.BackColor = Color.White;
             label24.Font = new Font("Segoe UI", 7F);
-            label24.Location = new Point(48, 32);
+            label24.Location = new Point(42, 24);
             label24.Name = "label24";
-            label24.Size = new Size(259, 15);
+            label24.Size = new Size(215, 12);
             label24.TabIndex = 59;
             label24.Text = "El tipo de registro y el rol deben ser compatibles";
             // 
@@ -577,9 +600,9 @@
             // 
             label25.AutoSize = true;
             label25.BackColor = Color.White;
-            label25.Location = new Point(23, 67);
+            label25.Location = new Point(20, 50);
             label25.Name = "label25";
-            label25.Size = new Size(41, 20);
+            label25.Size = new Size(32, 15);
             label25.TabIndex = 58;
             label25.Text = "Rol *";
             // 
@@ -587,9 +610,9 @@
             // 
             label22.AutoSize = true;
             label22.BackColor = Color.White;
-            label22.Location = new Point(504, 67);
+            label22.Location = new Point(441, 50);
             label22.Name = "label22";
-            label22.Size = new Size(174, 20);
+            label22.Size = new Size(136, 15);
             label22.TabIndex = 60;
             label22.Text = "Estado inicial del lector *";
             // 
@@ -602,18 +625,20 @@
             panel15.Controls.Add(label27);
             panel15.Controls.Add(label30);
             panel15.Controls.Add(label29);
-            panel15.Location = new Point(65, 609);
+            panel15.Location = new Point(87, 493);
+            panel15.Margin = new Padding(3, 2, 3, 2);
             panel15.Name = "panel15";
-            panel15.Size = new Size(1102, 141);
+            panel15.Size = new Size(964, 106);
             panel15.TabIndex = 74;
             // 
             // panel14
             // 
             panel14.BackColor = Color.FromArgb(203, 213, 225);
             panel14.Controls.Add(dtpFechaEmision);
-            panel14.Location = new Point(510, 81);
+            panel14.Location = new Point(446, 61);
+            panel14.Margin = new Padding(3, 2, 3, 2);
             panel14.Name = "panel14";
-            panel14.Size = new Size(375, 48);
+            panel14.Size = new Size(328, 36);
             panel14.TabIndex = 73;
             // 
             // dtpFechaEmision
@@ -621,9 +646,10 @@
             dtpFechaEmision.CalendarTitleForeColor = SystemColors.ActiveCaption;
             dtpFechaEmision.CalendarTrailingForeColor = Color.FromArgb(203, 213, 225);
             dtpFechaEmision.Format = DateTimePickerFormat.Short;
-            dtpFechaEmision.Location = new Point(14, 11);
+            dtpFechaEmision.Location = new Point(12, 8);
+            dtpFechaEmision.Margin = new Padding(3, 2, 3, 2);
             dtpFechaEmision.Name = "dtpFechaEmision";
-            dtpFechaEmision.Size = new Size(346, 27);
+            dtpFechaEmision.Size = new Size(303, 23);
             dtpFechaEmision.TabIndex = 12;
             // 
             // label28
@@ -632,9 +658,9 @@
             label28.BackColor = Color.White;
             label28.Font = new Font("Microsoft Sans Serif", 7.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label28.ForeColor = Color.FromArgb(31, 58, 95);
-            label28.Location = new Point(48, 12);
+            label28.Location = new Point(42, 9);
             label28.Name = "label28";
-            label28.Size = new Size(177, 16);
+            label28.Size = new Size(144, 13);
             label28.TabIndex = 63;
             label28.Text = "Credencial de biblioteca";
             // 
@@ -642,19 +668,21 @@
             // 
             panel13.BackColor = Color.FromArgb(203, 213, 225);
             panel13.Controls.Add(txtCodigoCredencial);
-            panel13.Location = new Point(14, 81);
+            panel13.Location = new Point(12, 61);
+            panel13.Margin = new Padding(3, 2, 3, 2);
             panel13.Name = "panel13";
-            panel13.Size = new Size(446, 48);
+            panel13.Size = new Size(390, 36);
             panel13.TabIndex = 72;
             // 
             // txtCodigoCredencial
             // 
             txtCodigoCredencial.BackColor = Color.FromArgb(203, 213, 225);
             txtCodigoCredencial.BorderStyle = BorderStyle.None;
-            txtCodigoCredencial.Location = new Point(3, 12);
+            txtCodigoCredencial.Location = new Point(3, 9);
+            txtCodigoCredencial.Margin = new Padding(3, 2, 3, 2);
             txtCodigoCredencial.MaxLength = 17;
             txtCodigoCredencial.Name = "txtCodigoCredencial";
-            txtCodigoCredencial.Size = new Size(440, 20);
+            txtCodigoCredencial.Size = new Size(385, 16);
             txtCodigoCredencial.TabIndex = 1;
             // 
             // label27
@@ -662,9 +690,9 @@
             label27.AutoSize = true;
             label27.BackColor = Color.White;
             label27.Font = new Font("Segoe UI", 7F);
-            label27.Location = new Point(51, 28);
+            label27.Location = new Point(45, 21);
             label27.Name = "label27";
-            label27.Size = new Size(360, 15);
+            label27.Size = new Size(296, 12);
             label27.TabIndex = 64;
             label27.Text = "La credencial identifica al lector. No se emite para usuarios inernos.";
             // 
@@ -672,9 +700,9 @@
             // 
             label30.AutoSize = true;
             label30.BackColor = Color.White;
-            label30.Location = new Point(23, 59);
+            label30.Location = new Point(20, 44);
             label30.Name = "label30";
-            label30.Size = new Size(151, 20);
+            label30.Size = new Size(119, 15);
             label30.TabIndex = 65;
             label30.Text = "Codigo de credencial";
             // 
@@ -682,18 +710,19 @@
             // 
             label29.AutoSize = true;
             label29.BackColor = Color.White;
-            label29.Location = new Point(510, 59);
+            label29.Location = new Point(446, 44);
             label29.Name = "label29";
-            label29.Size = new Size(124, 20);
+            label29.Size = new Size(99, 15);
             label29.TabIndex = 67;
             label29.Text = "Fecha de emision";
             // 
             // FrmRegistro
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1201, 840);
+            ClientSize = new Size(1179, 758);
             Controls.Add(panel1);
+            Margin = new Padding(3, 2, 3, 2);
             Name = "FrmRegistro";
             Text = "FrmRegistro";
             Load += FrmRegistro_Load;

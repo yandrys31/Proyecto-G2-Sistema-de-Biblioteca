@@ -650,7 +650,10 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
 
         }
 
-      
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }
 
