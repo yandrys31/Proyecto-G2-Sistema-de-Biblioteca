@@ -28,8 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmGestionLibros));
             lblIsbn = new Label();
             txtIsbn = new TextBox();
@@ -45,7 +45,7 @@
             lblEjemplares = new Label();
             nudEjemplares = new NumericUpDown();
             chkDisponible = new CheckBox();
-            btnCrear = new Button();
+            btnRegistrar = new Button();
             btnConsultar = new Button();
             btnActualizar = new Button();
             btnEliminar = new Button();
@@ -243,20 +243,20 @@
             chkDisponible.UseVisualStyleBackColor = true;
             chkDisponible.CheckedChanged += chkDisponible_CheckedChanged_1;
             // 
-            // btnCrear
+            // btnRegistrar
             // 
-            btnCrear.BackColor = Color.FromArgb(31, 58, 95);
-            btnCrear.Cursor = Cursors.Hand;
-            btnCrear.FlatAppearance.BorderSize = 0;
-            btnCrear.FlatStyle = FlatStyle.Flat;
-            btnCrear.ForeColor = Color.White;
-            btnCrear.Location = new Point(31, 410);
-            btnCrear.Name = "btnCrear";
-            btnCrear.Size = new Size(145, 38);
-            btnCrear.TabIndex = 1;
-            btnCrear.Text = "     Registrar";
-            btnCrear.UseVisualStyleBackColor = false;
-            btnCrear.Click += btnCrear_Click;
+            btnRegistrar.BackColor = Color.FromArgb(31, 58, 95);
+            btnRegistrar.Cursor = Cursors.Hand;
+            btnRegistrar.FlatAppearance.BorderSize = 0;
+            btnRegistrar.FlatStyle = FlatStyle.Flat;
+            btnRegistrar.ForeColor = Color.White;
+            btnRegistrar.Location = new Point(31, 410);
+            btnRegistrar.Name = "btnRegistrar";
+            btnRegistrar.Size = new Size(145, 38);
+            btnRegistrar.TabIndex = 1;
+            btnRegistrar.Text = "     Registrar";
+            btnRegistrar.UseVisualStyleBackColor = false;
+            btnRegistrar.Click += btnCrear_Click;
             // 
             // btnConsultar
             // 
@@ -333,21 +333,21 @@
             dgvLibros.AllowUserToAddRows = false;
             dgvLibros.AllowUserToDeleteRows = false;
             dgvLibros.AllowUserToResizeRows = false;
-            dataGridViewCellStyle1.BackColor = Color.WhiteSmoke;
-            dgvLibros.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle3.BackColor = Color.WhiteSmoke;
+            dgvLibros.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle3;
             dgvLibros.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvLibros.BackgroundColor = SystemColors.Window;
             dgvLibros.BorderStyle = BorderStyle.None;
             dgvLibros.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
             dgvLibros.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = Color.LightSteelBlue;
-            dataGridViewCellStyle2.Font = new Font("Mongolian Baiti", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle2.ForeColor = Color.Black;
-            dataGridViewCellStyle2.SelectionBackColor = Color.LightSteelBlue;
-            dataGridViewCellStyle2.SelectionForeColor = Color.Black;
-            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.True;
-            dgvLibros.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle4.BackColor = Color.LightSteelBlue;
+            dataGridViewCellStyle4.Font = new Font("Mongolian Baiti", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle4.ForeColor = Color.Black;
+            dataGridViewCellStyle4.SelectionBackColor = Color.LightSteelBlue;
+            dataGridViewCellStyle4.SelectionForeColor = Color.Black;
+            dataGridViewCellStyle4.WrapMode = DataGridViewTriState.True;
+            dgvLibros.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle4;
             dgvLibros.ColumnHeadersHeight = 32;
             dgvLibros.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             dgvLibros.Columns.AddRange(new DataGridViewColumn[] { colIsbn, colTitulo, colAutor, colCategoria, colEditorial, colEjemplares });
@@ -429,7 +429,7 @@
             panel2.Controls.Add(lblIsbn);
             panel2.Controls.Add(btnEliminar);
             panel2.Controls.Add(cboEditorial);
-            panel2.Controls.Add(btnCrear);
+            panel2.Controls.Add(btnRegistrar);
             panel2.Controls.Add(lblFechaPublicacion);
             panel2.Controls.Add(btnActualizar);
             panel2.Controls.Add(dtpFechaPublicacion);
@@ -629,7 +629,7 @@
             MinimizeBox = false;
             Name = "frmGestionLibros";
             StartPosition = FormStartPosition.CenterParent;
-            Text = "Gestión de Libros (CRUD)";
+            Text = "GestionLibros";
             WindowState = FormWindowState.Maximized;
             Load += FrmLibros_Load_1;
             ((System.ComponentModel.ISupportInitialize)nudEjemplares).EndInit();
@@ -671,7 +671,7 @@
         private System.Windows.Forms.Label lblEjemplares;
         private System.Windows.Forms.NumericUpDown nudEjemplares;
         private System.Windows.Forms.CheckBox chkDisponible;
-        private System.Windows.Forms.Button btnCrear;
+        private System.Windows.Forms.Button btnRegistrar;
         private System.Windows.Forms.Button btnConsultar;
         private System.Windows.Forms.Button btnActualizar;
         private System.Windows.Forms.Button btnEliminar;

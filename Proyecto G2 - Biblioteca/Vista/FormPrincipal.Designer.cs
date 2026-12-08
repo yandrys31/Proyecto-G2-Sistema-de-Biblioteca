@@ -113,21 +113,21 @@
             // consultaToolStripMenuItem
             // 
             consultaToolStripMenuItem.Name = "consultaToolStripMenuItem";
-            consultaToolStripMenuItem.Size = new Size(180, 22);
+            consultaToolStripMenuItem.Size = new Size(127, 22);
             consultaToolStripMenuItem.Text = "Consultas";
             consultaToolStripMenuItem.Click += consultaToolStripMenuItem_Click;
             // 
             // reportesToolStripMenuItem
             // 
             reportesToolStripMenuItem.Name = "reportesToolStripMenuItem";
-            reportesToolStripMenuItem.Size = new Size(180, 22);
+            reportesToolStripMenuItem.Size = new Size(127, 22);
             reportesToolStripMenuItem.Text = "Reportes";
             reportesToolStripMenuItem.Click += reportesToolStripMenuItem_Click;
             // 
             // catalogosToolStripMenuItem
             // 
             catalogosToolStripMenuItem.Name = "catalogosToolStripMenuItem";
-            catalogosToolStripMenuItem.Size = new Size(180, 22);
+            catalogosToolStripMenuItem.Size = new Size(127, 22);
             catalogosToolStripMenuItem.Text = "Catalogos";
             catalogosToolStripMenuItem.Click += catalogosToolStripMenuItem_Click;
             // 
@@ -143,9 +143,9 @@
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1329, 777);
-            Controls.Add(menuStrip1);
-            IsMdiContainer = true;
-            MainMenuStrip = menuStrip1;
+            IsMdiContainer = true;          
+            MainMenuStrip = menuStrip1;     
+            Controls.Add(menuStrip1);       
             Name = "FormPrincipal";
             Text = "SistemaBiblioteca";
             menuStrip1.ResumeLayout(false);

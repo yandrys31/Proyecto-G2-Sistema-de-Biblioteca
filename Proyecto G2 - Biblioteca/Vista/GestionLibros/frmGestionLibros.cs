@@ -29,7 +29,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             RedondeoHelper.Redondear(panel9, 15);
             RedondeoHelper.Redondear(panel11, 15);
             RedondeoHelper.Redondear(panel9, 11);
-            RedondeoHelper.Redondear(btnCrear, 15);
+            RedondeoHelper.Redondear(btnRegistrar, 15);
             RedondeoHelper.Redondear(btnActualizar, 15);
             RedondeoHelper.Redondear(btnConsultar, 15);
             RedondeoHelper.Redondear(btnLimpiar, 15);

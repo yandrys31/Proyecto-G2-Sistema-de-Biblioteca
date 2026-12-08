@@ -1,6 +1,6 @@
 ﻿namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
 {
-    partial class frmSancionesNotificaciones
+    partial class FrmSancionesNotificaciones
     {
         /// <summary>
         /// Required designer variable.
@@ -694,7 +694,7 @@
             colEjemplares.ReadOnly = true;
             colEjemplares.Width = 125;
             // 
-            // frmSancionesNotificaciones
+            // FrmSancionesNotificaciones
             // 
             AutoScaleDimensions = new SizeF(7F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -705,7 +705,7 @@
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
             MinimizeBox = false;
-            Name = "frmSancionesNotificaciones";
+            Name = "FrmSancionesNotificaciones";
             StartPosition = FormStartPosition.CenterParent;
             Text = "Gestión de Sanciones y Notificaciones";
             FormClosing += Sanciones_y_notificaciones_FormClosing_1;

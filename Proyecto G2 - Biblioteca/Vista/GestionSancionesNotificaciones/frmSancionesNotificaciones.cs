@@ -6,7 +6,7 @@ using System.Windows.Forms;
 
 namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
 {
-    public partial class frmSancionesNotificaciones : Form
+    public partial class FrmSancionesNotificaciones : Form
     {
         // ============================================================
         // 1. CAMPOS Y ESTADO DEL FORMULARIO
@@ -31,7 +31,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
         // 2. CONSTRUCTOR
         // ============================================================
 
-        public frmSancionesNotificaciones()
+        public FrmSancionesNotificaciones()
         {
             InitializeComponent();
         }
