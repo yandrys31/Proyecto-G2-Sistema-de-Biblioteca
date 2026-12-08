@@ -1,12 +1,10 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Text;
 using System.Windows.Forms;
 using Proyecto_G2___Yandry_Cepeda.Vista;
 using Proyecto_G2___Yandry_Cepeda.Vista.ConsultasReportesCatalogo;
+using Proyecto_G2___Yandry_Cepeda.Vista.GestionPrestamosDevoluciones;
+using Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores;
+using Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones;
 
 namespace Proyecto_G2___Yandry_Cepeda.Vistas
 {
@@ -17,82 +15,83 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             InitializeComponent();
         }
 
+        // =====================================================================
+        // MÉTODO DE APOYO PARA ABRIR VENTANAS MDI SIN DUPLICADOS
+        // =====================================================================
+        private void AbrirFormularioHijo(Form formularioHijo)
+        {
+            // Revisar si ya está abierto
+            foreach (Form hijo in this.MdiChildren)
+            {
+                if (hijo.GetType() == formularioHijo.GetType())
+                {
+                    hijo.Activate();
+                    return;
+                }
+            }
+
+            // Configurar y mostrar
+            formularioHijo.MdiParent = this;
+
+            // ESTO ES LO QUE HACE QUE SE AJUSTE AL 100% DEL ESPACIO
+            formularioHijo.Dock = DockStyle.Fill;
+
+            formularioHijo.Show();
+        }
+
+
+        // =====================================================================
+        // EVENTOS DEL MENÚ
+        // =====================================================================
+
         private void mnuLibrosGestion_Click(object sender, EventArgs e)
         {
-
-            FrmLibros libros = new FrmLibros();
-            libros.MdiParent = this;
-            libros.Show();
+            AbrirFormularioHijo(new FrmGestionLibros());
         }
 
         private void MnuLibrosBusqueda_Click(object sender, EventArgs e)
         {
-
-            FormBusquedaLibros busqueda = new FormBusquedaLibros();
-            busqueda.MdiParent = this;
-            busqueda.Show();
-     
-        }
-
-        private void prestamosYDevolucionesToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-
+            AbrirFormularioHijo(new FormBusquedaLibros());
         }
 
         private void prestamosYDevolucionesToolStripMenuItem1_Click(object sender, EventArgs e)
         {
+            AbrirFormularioHijo(new FrmGestionPrestamos());
         }
 
         private void consultaToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            foreach (Form hijo in this.MdiChildren)
-            {
-                hijo.Close();
-            }
-
-            FrmConsultas ventana = new FrmConsultas();
-
-
-            ventana.MdiParent = this;
-
-            ventana.WindowState = FormWindowState.Maximized;
-
-            ventana.Show();
+            AbrirFormularioHijo(new FrmConsultas());
         }
 
         private void reportesToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            foreach (Form hijo in this.MdiChildren)
-            {
-                hijo.Close();
-            }
-
-            FrmReportes ventana = new FrmReportes();
-
-
-            ventana.MdiParent = this;
-
-            ventana.WindowState = FormWindowState.Maximized;
-
-            ventana.Show();
+            AbrirFormularioHijo(new FrmReportes());
         }
 
         private void catalogosToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            foreach (Form hijo in this.MdiChildren)
-            {
-                hijo.Close();
-            }
+            AbrirFormularioHijo(new FrmCatalogos());
+        }
 
-            FrmCatalogos ventana = new FrmCatalogos();
+        private void registrarUsuariosToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            AbrirFormularioHijo(new FrmRegistro());
+        }
 
-            
-            ventana.MdiParent = this;
+        private void gestionUsuariosToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            AbrirFormularioHijo(new FrmUsuarios());
+        }
 
+        private void sancionesYNotificaionesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            AbrirFormularioHijo(new FrmSancionesNotificaciones());
+        }
 
-            ventana.WindowState = FormWindowState.Maximized;
+        private void FormPrincipal_Load(object sender, EventArgs e)
+        {
 
-            ventana.Show();
         }
     }
 }

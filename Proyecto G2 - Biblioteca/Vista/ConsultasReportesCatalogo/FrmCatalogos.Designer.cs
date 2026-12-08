@@ -101,7 +101,7 @@
             colEstado.Name = "colEstado";
             colEstado.Width = 125;
             // 
-            // label20
+            // panel11
             // 
             label20.AutoSize = true;
             label20.Location = new Point(23, 199);
@@ -129,7 +129,7 @@
             txtBuscarLibroId.TabIndex = 8;
             txtBuscarLibroId.KeyPress += txtBuscarLibroId_KeyPress;
             // 
-            // label19
+            // colTitulo
             // 
             label19.AutoSize = true;
             label19.Location = new Point(23, 136);
@@ -148,7 +148,7 @@
             cmbFiltroCategoria.TabIndex = 4;
             cmbFiltroCategoria.SelectedIndexChanged += cmbFiltroCategoria_SelectedIndexChanged;
             // 
-            // label17
+            // colEjemplares
             // 
             label17.AutoSize = true;
             label17.Location = new Point(23, 73);
@@ -158,7 +158,7 @@
             label17.TabIndex = 3;
             label17.Text = "Buscar por Categoria:";
             // 
-            // label16
+            // label2
             // 
             label16.AutoSize = true;
             label16.Location = new Point(410, 23);
@@ -200,7 +200,7 @@
             // 
             // FrmCatalogos
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1131, 550);
             Controls.Add(btnEliminarLibro);
@@ -219,7 +219,6 @@
             Load += FrmCatalogos_Load;
             ((System.ComponentModel.ISupportInitialize)dgvCatalogo).EndInit();
             ResumeLayout(false);
-            PerformLayout();
         }
 
         #endregion

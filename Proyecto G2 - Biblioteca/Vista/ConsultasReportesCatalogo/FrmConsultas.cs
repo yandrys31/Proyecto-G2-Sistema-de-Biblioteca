@@ -45,6 +45,22 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.ConsultasReportesCatalogo
 
         private void FrmConsultas_Load(object sender, EventArgs e)
         {
+
+            RedondeoHelper.Redondear(panel2, 15);
+            RedondeoHelper.Redondear(dgvLibros, 15);
+            RedondeoHelper.Redondear(panel5, 15);
+            RedondeoHelper.Redondear(panel4, 15);
+            RedondeoHelper.Redondear(panel6, 15);
+            RedondeoHelper.Redondear(btnIngresar, 15);
+            RedondeoHelper.Redondear(btnConsultar, 15);
+            RedondeoHelper.Redondear(btnEliminar, 15);
+            RedondeoHelper.Redondear(btnModificar, 15);
+            RedondeoHelper.Redondear(txtTitulo, 15);
+            RedondeoHelper.Redondear(txtAutor, 15);
+            RedondeoHelper.Redondear(textBox6, 15);
+            RedondeoHelper.Redondear(txtCategoria, 15);
+            RedondeoHelper.Redondear(txtEditorial, 15);
+
             cmbBuscarCategoria.Items.Clear();
 
             cmbBuscarCategoria.Items.Add("Todas");
@@ -223,6 +239,16 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.ConsultasReportesCatalogo
                 e.Handled = true;
                 MessageBox.Show("El Autor solo debe contener letras y espacios.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
+        }
+
+        private void pictureBox2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void dgvLibros_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
         }
     }
 }

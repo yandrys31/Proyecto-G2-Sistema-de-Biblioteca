@@ -67,49 +67,237 @@
             dgvReportes.Size = new Size(806, 218);
             dgvReportes.TabIndex = 9;
             // 
-            // Column1
+            // label3
             // 
-            Column1.HeaderText = "ID";
-            Column1.MinimumWidth = 6;
-            Column1.Name = "Column1";
-            Column1.Width = 125;
+            label3.AutoSize = true;
+            label3.Font = new Font("Palatino Linotype", 7F, FontStyle.Bold);
+            label3.ForeColor = SystemColors.ButtonHighlight;
+            label3.Location = new Point(94, 20);
+            label3.Name = "label3";
+            label3.Size = new Size(146, 15);
+            label3.TabIndex = 1;
+            label3.Text = "BIBLIOTECA / PRESTAMOS";
             // 
-            // COLUM
+            // panel2
             // 
-            COLUM.HeaderText = "LECTOR";
-            COLUM.MinimumWidth = 6;
-            COLUM.Name = "COLUM";
-            COLUM.Width = 125;
+            panel2.BackColor = Color.White;
+            panel2.Controls.Add(panel4);
+            panel2.Controls.Add(label5);
+            panel2.Controls.Add(panel14);
+            panel2.Controls.Add(panel5);
+            panel2.Controls.Add(label1);
+            panel2.Controls.Add(pictureBox2);
+            panel2.Controls.Add(pictureBox5);
+            panel2.Controls.Add(btnConsultar);
+            panel2.Controls.Add(btnLimpiar);
+            panel2.Controls.Add(lblCategoria);
+            panel2.Controls.Add(lblCriterio);
+            panel2.Location = new Point(26, 121);
+            panel2.Margin = new Padding(3, 2, 3, 2);
+            panel2.Name = "panel2";
+            panel2.Size = new Size(1134, 130);
+            panel2.TabIndex = 19;
             // 
-            // Column2
+            // panel4
             // 
-            Column2.HeaderText = "LIBRO";
-            Column2.MinimumWidth = 6;
-            Column2.Name = "Column2";
-            Column2.Width = 125;
+            panel4.BackColor = Color.FromArgb(203, 213, 225);
+            panel4.Controls.Add(dateTimePicker1);
+            panel4.Location = new Point(553, 64);
+            panel4.Margin = new Padding(3, 2, 3, 2);
+            panel4.Name = "panel4";
+            panel4.Size = new Size(193, 36);
+            panel4.TabIndex = 76;
             // 
-            // Column3
+            // dateTimePicker1
             // 
-            Column3.HeaderText = "FechPrestamo";
-            Column3.MinimumWidth = 6;
-            Column3.Name = "Column3";
-            Column3.Width = 125;
+            dateTimePicker1.CalendarTitleForeColor = SystemColors.ActiveCaption;
+            dateTimePicker1.CalendarTrailingForeColor = Color.FromArgb(203, 213, 225);
+            dateTimePicker1.Format = DateTimePickerFormat.Short;
+            dateTimePicker1.Location = new Point(12, 8);
+            dateTimePicker1.Margin = new Padding(3, 2, 3, 2);
+            dateTimePicker1.Name = "dateTimePicker1";
+            dateTimePicker1.Size = new Size(171, 23);
+            dateTimePicker1.TabIndex = 12;
             // 
-            // Column4
+            // label5
             // 
-            Column4.HeaderText = "FecheEntrega";
-            Column4.MinimumWidth = 6;
-            Column4.Name = "Column4";
-            Column4.Width = 125;
+            label5.AutoSize = true;
+            label5.Font = new Font("Microsoft Tai Le", 10F, FontStyle.Bold);
+            label5.Location = new Point(553, 44);
+            label5.Name = "label5";
+            label5.Size = new Size(46, 18);
+            label5.TabIndex = 75;
+            label5.Text = "Hasta";
             // 
-            // Column5
+            // panel14
             // 
-            Column5.HeaderText = "Estado";
-            Column5.MinimumWidth = 6;
-            Column5.Name = "Column5";
-            Column5.Width = 125;
+            panel14.BackColor = Color.FromArgb(203, 213, 225);
+            panel14.Controls.Add(dtpFechaPublicacion);
+            panel14.Location = new Point(346, 64);
+            panel14.Margin = new Padding(3, 2, 3, 2);
+            panel14.Name = "panel14";
+            panel14.Size = new Size(193, 36);
+            panel14.TabIndex = 74;
             // 
-            // label15
+            // dtpFechaPublicacion
+            // 
+            dtpFechaPublicacion.CalendarTitleForeColor = SystemColors.ActiveCaption;
+            dtpFechaPublicacion.CalendarTrailingForeColor = Color.FromArgb(203, 213, 225);
+            dtpFechaPublicacion.Format = DateTimePickerFormat.Short;
+            dtpFechaPublicacion.Location = new Point(12, 8);
+            dtpFechaPublicacion.Margin = new Padding(3, 2, 3, 2);
+            dtpFechaPublicacion.Name = "dtpFechaPublicacion";
+            dtpFechaPublicacion.Size = new Size(171, 23);
+            dtpFechaPublicacion.TabIndex = 12;
+            // 
+            // panel5
+            // 
+            panel5.BackColor = Color.FromArgb(203, 213, 225);
+            panel5.Controls.Add(cboAutor);
+            panel5.Location = new Point(24, 64);
+            panel5.Margin = new Padding(3, 2, 3, 2);
+            panel5.Name = "panel5";
+            panel5.Size = new Size(308, 36);
+            panel5.TabIndex = 44;
+            // 
+            // cboAutor
+            // 
+            cboAutor.BackColor = Color.FromArgb(203, 213, 225);
+            cboAutor.DropDownStyle = ComboBoxStyle.DropDownList;
+            cboAutor.FlatStyle = FlatStyle.Popup;
+            cboAutor.FormattingEnabled = true;
+            cboAutor.Location = new Point(11, 8);
+            cboAutor.Margin = new Padding(3, 2, 3, 2);
+            cboAutor.Name = "cboAutor";
+            cboAutor.Size = new Size(284, 23);
+            cboAutor.TabIndex = 5;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.ForeColor = Color.FromArgb(31, 58, 95);
+            label1.Location = new Point(9, 7);
+            label1.Name = "label1";
+            label1.Size = new Size(141, 21);
+            label1.TabIndex = 43;
+            label1.Text = "Generar Reportes";
+            // 
+            // pictureBox2
+            // 
+            pictureBox2.BackColor = Color.FromArgb(31, 58, 95);
+            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
+            pictureBox2.Location = new Point(844, 50);
+            pictureBox2.Margin = new Padding(3, 2, 3, 2);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(18, 16);
+            pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox2.TabIndex = 40;
+            pictureBox2.TabStop = false;
+            // 
+            // pictureBox5
+            // 
+            pictureBox5.BackColor = Color.DimGray;
+            pictureBox5.Image = (Image)resources.GetObject("pictureBox5.Image");
+            pictureBox5.Location = new Point(844, 84);
+            pictureBox5.Margin = new Padding(3, 2, 3, 2);
+            pictureBox5.Name = "pictureBox5";
+            pictureBox5.Size = new Size(18, 16);
+            pictureBox5.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox5.TabIndex = 42;
+            pictureBox5.TabStop = false;
+            // 
+            // btnConsultar
+            // 
+            btnConsultar.BackColor = Color.FromArgb(31, 58, 95);
+            btnConsultar.Cursor = Cursors.Hand;
+            btnConsultar.FlatAppearance.BorderColor = Color.FromArgb(31, 58, 95);
+            btnConsultar.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnConsultar.ForeColor = Color.White;
+            btnConsultar.Location = new Point(819, 44);
+            btnConsultar.Margin = new Padding(3, 2, 3, 2);
+            btnConsultar.Name = "btnConsultar";
+            btnConsultar.Size = new Size(139, 28);
+            btnConsultar.TabIndex = 39;
+            btnConsultar.Text = "     Buscar";
+            btnConsultar.UseVisualStyleBackColor = false;
+            // 
+            // btnLimpiar
+            // 
+            btnLimpiar.BackColor = Color.DimGray;
+            btnLimpiar.Cursor = Cursors.Hand;
+            btnLimpiar.FlatAppearance.BorderSize = 0;
+            btnLimpiar.ForeColor = Color.White;
+            btnLimpiar.Location = new Point(819, 80);
+            btnLimpiar.Margin = new Padding(3, 2, 3, 2);
+            btnLimpiar.Name = "btnLimpiar";
+            btnLimpiar.Size = new Size(139, 28);
+            btnLimpiar.TabIndex = 41;
+            btnLimpiar.Text = "     Limpiar";
+            btnLimpiar.UseVisualStyleBackColor = false;
+            // 
+            // lblCategoria
+            // 
+            lblCategoria.AutoSize = true;
+            lblCategoria.Font = new Font("Microsoft Tai Le", 10F, FontStyle.Bold);
+            lblCategoria.Location = new Point(24, 44);
+            lblCategoria.Name = "lblCategoria";
+            lblCategoria.Size = new Size(129, 18);
+            lblCategoria.TabIndex = 33;
+            lblCategoria.Text = "Tipos de Reportes";
+            // 
+            // lblCriterio
+            // 
+            lblCriterio.AutoSize = true;
+            lblCriterio.Font = new Font("Microsoft Tai Le", 10F, FontStyle.Bold);
+            lblCriterio.Location = new Point(346, 44);
+            lblCriterio.Name = "lblCriterio";
+            lblCriterio.Size = new Size(49, 18);
+            lblCriterio.TabIndex = 35;
+            lblCriterio.Text = "Desde";
+            // 
+            // panel11
+            // 
+            panel11.BackColor = Color.White;
+            panel11.Controls.Add(pictureBox1);
+            panel11.Controls.Add(button1);
+            panel11.Controls.Add(dgvResultados);
+            panel11.Controls.Add(label2);
+            panel11.Location = new Point(26, 284);
+            panel11.Margin = new Padding(3, 2, 3, 2);
+            panel11.Name = "panel11";
+            panel11.Size = new Size(1134, 310);
+            panel11.TabIndex = 18;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.BackColor = Color.White;
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(985, 18);
+            pictureBox1.Margin = new Padding(3, 2, 3, 2);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(18, 16);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 43;
+            pictureBox1.TabStop = false;
+            // 
+            // button1
+            // 
+            button1.BackColor = Color.White;
+            button1.Cursor = Cursors.Hand;
+            button1.FlatAppearance.BorderColor = Color.FromArgb(31, 58, 95);
+            button1.FlatStyle = FlatStyle.Popup;
+            button1.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            button1.ForeColor = Color.FromArgb(47, 93, 140);
+            button1.Location = new Point(974, 12);
+            button1.Margin = new Padding(3, 2, 3, 2);
+            button1.Name = "button1";
+            button1.Size = new Size(139, 28);
+            button1.TabIndex = 40;
+            button1.Text = "     Exportar PDF";
+            button1.UseVisualStyleBackColor = false;
+            // 
+            // dgvResultados
             // 
             label15.AutoSize = true;
             label15.Location = new Point(43, 173);
@@ -127,7 +315,7 @@
             dtpHasta.Size = new Size(137, 27);
             dtpHasta.TabIndex = 7;
             // 
-            // label14
+            // colTitulo
             // 
             label14.AutoSize = true;
             label14.Location = new Point(627, 80);
@@ -145,7 +333,7 @@
             dtpDesde.TabIndex = 5;
             dtpDesde.ValueChanged += dtpDesde_ValueChanged;
             // 
-            // label13
+            // colCategoria
             // 
             label13.AutoSize = true;
             label13.Location = new Point(387, 80);
@@ -163,7 +351,7 @@
             cmbTipoReporte.TabIndex = 3;
             cmbTipoReporte.SelectedIndexChanged += cmbTipoReporte_SelectedIndexChanged;
             // 
-            // label12
+            // colEjemplares
             // 
             label12.AutoSize = true;
             label12.Location = new Point(43, 80);
@@ -172,7 +360,7 @@
             label12.TabIndex = 2;
             label12.Text = "Tipo de Reportes: ";
             // 
-            // label11
+            // label2
             // 
             label11.AutoSize = true;
             label11.Location = new Point(453, 22);
@@ -184,7 +372,7 @@
             // 
             // FrmReportes
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1080, 550);
             Controls.Add(btnExportarPdf);
@@ -203,7 +391,6 @@
             Load += FrmReportes_Load;
             ((System.ComponentModel.ISupportInitialize)dgvReportes).EndInit();
             ResumeLayout(false);
-            PerformLayout();
         }
 
         #endregion
