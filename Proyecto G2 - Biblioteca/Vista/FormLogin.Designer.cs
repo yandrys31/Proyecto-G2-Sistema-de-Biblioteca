@@ -82,7 +82,7 @@
             pnlContenedor.Name = "pnlContenedor";
             pnlContenedor.Size = new Size(1051, 630);
             pnlContenedor.TabIndex = 1;
-            pnlContenedor.Paint += pnlContenedor_Paint;
+         
             // 
             // label8
             // 
@@ -94,7 +94,7 @@
             label8.Size = new Size(28, 40);
             label8.TabIndex = 11;
             label8.Text = "-";
-            label8.Click += label8_Click;
+           
             // 
             // label7
             // 
@@ -185,7 +185,7 @@
             pnlHeader.Name = "pnlHeader";
             pnlHeader.Size = new Size(525, 634);
             pnlHeader.TabIndex = 0;
-            pnlHeader.Paint += pnlHeader_Paint;
+           
             // 
             // pictureBox2
             // 
@@ -208,7 +208,7 @@
             label4.Size = new Size(196, 34);
             label4.TabIndex = 9;
             label4.Text = "Lumina Libros";
-            label4.Click += label4_Click;
+        
             // 
             // label3
             // 

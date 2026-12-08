@@ -1,6 +1,6 @@
 ﻿namespace Proyecto_G2___Yandry_Cepeda.Vistas
 {
-    partial class FrmLibros
+    partial class frmGestionLibros
     {
         /// <summary>
         /// Required designer variable.
@@ -30,7 +30,7 @@
         {
             DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmLibros));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmGestionLibros));
             lblIsbn = new Label();
             txtIsbn = new TextBox();
             lblTitulo = new Label();
@@ -617,7 +617,7 @@
             label2.TabIndex = 16;
             label2.Text = "Listado de Libros";
             // 
-            // FrmLibros
+            // frmGestionLibros
             // 
             AutoScaleDimensions = new SizeF(7F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -627,9 +627,10 @@
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
             MinimizeBox = false;
-            Name = "FrmLibros";
+            Name = "frmGestionLibros";
             StartPosition = FormStartPosition.CenterParent;
             Text = "Gestión de Libros (CRUD)";
+            WindowState = FormWindowState.Maximized;
             Load += FrmLibros_Load_1;
             ((System.ComponentModel.ISupportInitialize)nudEjemplares).EndInit();
             panel1.ResumeLayout(false);

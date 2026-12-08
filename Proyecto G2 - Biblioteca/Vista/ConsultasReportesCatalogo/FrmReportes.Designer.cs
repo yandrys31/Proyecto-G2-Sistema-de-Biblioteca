@@ -28,210 +28,464 @@
         /// </summary>
         private void InitializeComponent()
         {
-            button3 = new Button();
-            button2 = new Button();
-            dataGridView2 = new DataGridView();
-            Column1 = new DataGridViewTextBoxColumn();
-            COLUM = new DataGridViewTextBoxColumn();
-            Column2 = new DataGridViewTextBoxColumn();
-            Column3 = new DataGridViewTextBoxColumn();
-            Column4 = new DataGridViewTextBoxColumn();
-            Column5 = new DataGridViewTextBoxColumn();
-            label15 = new Label();
-            dateTimePicker2 = new DateTimePicker();
-            label14 = new Label();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmReportes));
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            panel1 = new Panel();
+            panel3 = new Panel();
+            label4 = new Label();
+            label3 = new Label();
+            panel2 = new Panel();
+            panel5 = new Panel();
+            cboAutor = new ComboBox();
+            label1 = new Label();
+            pictureBox2 = new PictureBox();
+            pictureBox5 = new PictureBox();
+            btnConsultar = new Button();
+            btnLimpiar = new Button();
+            lblCategoria = new Label();
+            lblCriterio = new Label();
+            panel11 = new Panel();
+            dgvResultados = new DataGridView();
+            label2 = new Label();
+            panel14 = new Panel();
+            dtpFechaPublicacion = new DateTimePicker();
+            panel4 = new Panel();
             dateTimePicker1 = new DateTimePicker();
-            label13 = new Label();
-            comboBox2 = new ComboBox();
-            label12 = new Label();
-            label11 = new Label();
-            ((System.ComponentModel.ISupportInitialize)dataGridView2).BeginInit();
+            label5 = new Label();
+            colIsbn = new DataGridViewTextBoxColumn();
+            colTitulo = new DataGridViewTextBoxColumn();
+            colAutor = new DataGridViewTextBoxColumn();
+            colCategoria = new DataGridViewTextBoxColumn();
+            colEditorial = new DataGridViewTextBoxColumn();
+            colEjemplares = new DataGridViewTextBoxColumn();
+            button1 = new Button();
+            pictureBox1 = new PictureBox();
+            panel1.SuspendLayout();
+            panel3.SuspendLayout();
+            panel2.SuspendLayout();
+            panel5.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
+            panel11.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvResultados).BeginInit();
+            panel14.SuspendLayout();
+            panel4.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
-            // button3
+            // panel1
             // 
-            button3.Location = new Point(894, 156);
-            button3.Name = "button3";
-            button3.Size = new Size(147, 55);
-            button3.TabIndex = 11;
-            button3.Text = "Exportar PDF";
-            button3.UseVisualStyleBackColor = true;
+            panel1.BackColor = Color.FromArgb(246, 241, 231);
+            panel1.Controls.Add(panel3);
+            panel1.Controls.Add(panel2);
+            panel1.Controls.Add(panel11);
+            panel1.Location = new Point(-9, -1);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(1211, 821);
+            panel1.TabIndex = 4;
             // 
-            // button2
+            // panel3
             // 
-            button2.Location = new Point(894, 63);
-            button2.Name = "button2";
-            button2.Size = new Size(147, 55);
-            button2.TabIndex = 10;
-            button2.Text = "Generar Reporte";
-            button2.UseVisualStyleBackColor = true;
+            panel3.BackColor = Color.FromArgb(31, 58, 95);
+            panel3.Controls.Add(label4);
+            panel3.Controls.Add(label3);
+            panel3.Location = new Point(-67, 0);
+            panel3.Name = "panel3";
+            panel3.Size = new Size(1268, 123);
+            panel3.TabIndex = 70;
             // 
-            // dataGridView2
+            // label4
             // 
-            dataGridView2.BackgroundColor = SystemColors.Window;
-            dataGridView2.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView2.Columns.AddRange(new DataGridViewColumn[] { Column1, COLUM, Column2, Column3, Column4, Column5 });
-            dataGridView2.Location = new Point(132, 233);
-            dataGridView2.Name = "dataGridView2";
-            dataGridView2.RowHeadersWidth = 51;
-            dataGridView2.Size = new Size(806, 218);
-            dataGridView2.TabIndex = 9;
+            label4.AutoSize = true;
+            label4.Font = new Font("Segoe UI Variable Display", 20F, FontStyle.Bold);
+            label4.ForeColor = SystemColors.ButtonHighlight;
+            label4.Location = new Point(102, 43);
+            label4.Name = "label4";
+            label4.Size = new Size(163, 46);
+            label4.TabIndex = 2;
+            label4.Text = "Reportes";
             // 
-            // Column1
+            // label3
             // 
-            Column1.HeaderText = "ID";
-            Column1.MinimumWidth = 6;
-            Column1.Name = "Column1";
-            Column1.Width = 125;
+            label3.AutoSize = true;
+            label3.Font = new Font("Palatino Linotype", 7F, FontStyle.Bold);
+            label3.ForeColor = SystemColors.ButtonHighlight;
+            label3.Location = new Point(107, 26);
+            label3.Name = "label3";
+            label3.Size = new Size(173, 17);
+            label3.TabIndex = 1;
+            label3.Text = "BIBLIOTECA / PRESTAMOS";
             // 
-            // COLUM
+            // panel2
             // 
-            COLUM.HeaderText = "LECTOR";
-            COLUM.MinimumWidth = 6;
-            COLUM.Name = "COLUM";
-            COLUM.Width = 125;
+            panel2.BackColor = Color.White;
+            panel2.Controls.Add(panel4);
+            panel2.Controls.Add(label5);
+            panel2.Controls.Add(panel14);
+            panel2.Controls.Add(panel5);
+            panel2.Controls.Add(label1);
+            panel2.Controls.Add(pictureBox2);
+            panel2.Controls.Add(pictureBox5);
+            panel2.Controls.Add(btnConsultar);
+            panel2.Controls.Add(btnLimpiar);
+            panel2.Controls.Add(lblCategoria);
+            panel2.Controls.Add(lblCriterio);
+            panel2.Location = new Point(30, 142);
+            panel2.Name = "panel2";
+            panel2.Size = new Size(1130, 174);
+            panel2.TabIndex = 19;
             // 
-            // Column2
+            // panel5
             // 
-            Column2.HeaderText = "LIBRO";
-            Column2.MinimumWidth = 6;
-            Column2.Name = "Column2";
-            Column2.Width = 125;
+            panel5.BackColor = Color.FromArgb(203, 213, 225);
+            panel5.Controls.Add(cboAutor);
+            panel5.Location = new Point(28, 85);
+            panel5.Name = "panel5";
+            panel5.Size = new Size(352, 48);
+            panel5.TabIndex = 44;
             // 
-            // Column3
+            // cboAutor
             // 
-            Column3.HeaderText = "FechPrestamo";
-            Column3.MinimumWidth = 6;
-            Column3.Name = "Column3";
-            Column3.Width = 125;
+            cboAutor.BackColor = Color.FromArgb(203, 213, 225);
+            cboAutor.DropDownStyle = ComboBoxStyle.DropDownList;
+            cboAutor.FlatStyle = FlatStyle.Popup;
+            cboAutor.FormattingEnabled = true;
+            cboAutor.Location = new Point(13, 10);
+            cboAutor.Name = "cboAutor";
+            cboAutor.Size = new Size(324, 28);
+            cboAutor.TabIndex = 5;
             // 
-            // Column4
+            // label1
             // 
-            Column4.HeaderText = "FecheEntrega";
-            Column4.MinimumWidth = 6;
-            Column4.Name = "Column4";
-            Column4.Width = 125;
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.ForeColor = Color.FromArgb(31, 58, 95);
+            label1.Location = new Point(10, 9);
+            label1.Name = "label1";
+            label1.Size = new Size(178, 28);
+            label1.TabIndex = 43;
+            label1.Text = "Generar Reportes";
             // 
-            // Column5
+            // pictureBox2
             // 
-            Column5.HeaderText = "Estado";
-            Column5.MinimumWidth = 6;
-            Column5.Name = "Column5";
-            Column5.Width = 125;
+            pictureBox2.BackColor = Color.FromArgb(31, 58, 95);
+            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
+            pictureBox2.Location = new Point(965, 67);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(20, 21);
+            pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox2.TabIndex = 40;
+            pictureBox2.TabStop = false;
             // 
-            // label15
+            // pictureBox5
             // 
-            label15.AutoSize = true;
-            label15.Location = new Point(43, 173);
-            label15.Name = "label15";
-            label15.RightToLeft = RightToLeft.No;
-            label15.Size = new Size(208, 20);
-            label15.TabIndex = 8;
-            label15.Text = "VISTA PREVIA DEL REPORTE";
+            pictureBox5.BackColor = Color.DimGray;
+            pictureBox5.Image = (Image)resources.GetObject("pictureBox5.Image");
+            pictureBox5.Location = new Point(965, 112);
+            pictureBox5.Name = "pictureBox5";
+            pictureBox5.Size = new Size(20, 21);
+            pictureBox5.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox5.TabIndex = 42;
+            pictureBox5.TabStop = false;
             // 
-            // dateTimePicker2
+            // btnConsultar
             // 
-            dateTimePicker2.Format = DateTimePickerFormat.Custom;
-            dateTimePicker2.Location = new Point(699, 80);
-            dateTimePicker2.Name = "dateTimePicker2";
-            dateTimePicker2.Size = new Size(137, 27);
-            dateTimePicker2.TabIndex = 7;
+            btnConsultar.BackColor = Color.FromArgb(31, 58, 95);
+            btnConsultar.Cursor = Cursors.Hand;
+            btnConsultar.FlatAppearance.BorderColor = Color.FromArgb(31, 58, 95);
+            btnConsultar.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnConsultar.ForeColor = Color.White;
+            btnConsultar.Location = new Point(936, 59);
+            btnConsultar.Name = "btnConsultar";
+            btnConsultar.Size = new Size(159, 38);
+            btnConsultar.TabIndex = 39;
+            btnConsultar.Text = "     Buscar";
+            btnConsultar.UseVisualStyleBackColor = false;
             // 
-            // label14
+            // btnLimpiar
             // 
-            label14.AutoSize = true;
-            label14.Location = new Point(627, 80);
-            label14.Name = "label14";
-            label14.Size = new Size(53, 20);
-            label14.TabIndex = 6;
-            label14.Text = "Hasta:";
+            btnLimpiar.BackColor = Color.DimGray;
+            btnLimpiar.Cursor = Cursors.Hand;
+            btnLimpiar.FlatAppearance.BorderSize = 0;
+            btnLimpiar.ForeColor = Color.White;
+            btnLimpiar.Location = new Point(936, 106);
+            btnLimpiar.Name = "btnLimpiar";
+            btnLimpiar.Size = new Size(159, 38);
+            btnLimpiar.TabIndex = 41;
+            btnLimpiar.Text = "     Limpiar";
+            btnLimpiar.UseVisualStyleBackColor = false;
+            // 
+            // lblCategoria
+            // 
+            lblCategoria.AutoSize = true;
+            lblCategoria.Font = new Font("Microsoft Tai Le", 10F, FontStyle.Bold);
+            lblCategoria.Location = new Point(28, 59);
+            lblCategoria.Name = "lblCategoria";
+            lblCategoria.Size = new Size(154, 22);
+            lblCategoria.TabIndex = 33;
+            lblCategoria.Text = "Tipos de Reportes";
+            // 
+            // lblCriterio
+            // 
+            lblCriterio.AutoSize = true;
+            lblCriterio.Font = new Font("Microsoft Tai Le", 10F, FontStyle.Bold);
+            lblCriterio.Location = new Point(395, 59);
+            lblCriterio.Name = "lblCriterio";
+            lblCriterio.Size = new Size(59, 22);
+            lblCriterio.TabIndex = 35;
+            lblCriterio.Text = "Desde";
+            // 
+            // panel11
+            // 
+            panel11.BackColor = Color.White;
+            panel11.Controls.Add(pictureBox1);
+            panel11.Controls.Add(button1);
+            panel11.Controls.Add(dgvResultados);
+            panel11.Controls.Add(label2);
+            panel11.Location = new Point(30, 350);
+            panel11.Name = "panel11";
+            panel11.Size = new Size(1130, 414);
+            panel11.TabIndex = 18;
+            // 
+            // dgvResultados
+            // 
+            dgvResultados.AllowUserToAddRows = false;
+            dgvResultados.AllowUserToDeleteRows = false;
+            dgvResultados.AllowUserToResizeRows = false;
+            dataGridViewCellStyle1.BackColor = Color.WhiteSmoke;
+            dgvResultados.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dgvResultados.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvResultados.BackgroundColor = SystemColors.Window;
+            dgvResultados.BorderStyle = BorderStyle.None;
+            dgvResultados.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
+            dgvResultados.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = Color.LightSteelBlue;
+            dataGridViewCellStyle2.Font = new Font("Mongolian Baiti", 10.8F, FontStyle.Bold);
+            dataGridViewCellStyle2.ForeColor = Color.Black;
+            dataGridViewCellStyle2.SelectionBackColor = Color.LightSteelBlue;
+            dataGridViewCellStyle2.SelectionForeColor = Color.Black;
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.True;
+            dgvResultados.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dgvResultados.ColumnHeadersHeight = 32;
+            dgvResultados.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            dgvResultados.Columns.AddRange(new DataGridViewColumn[] { colIsbn, colTitulo, colAutor, colCategoria, colEditorial, colEjemplares });
+            dgvResultados.EnableHeadersVisualStyles = false;
+            dgvResultados.GridColor = SystemColors.ButtonHighlight;
+            dgvResultados.Location = new Point(14, 74);
+            dgvResultados.MultiSelect = false;
+            dgvResultados.Name = "dgvResultados";
+            dgvResultados.ReadOnly = true;
+            dgvResultados.RowHeadersVisible = false;
+            dgvResultados.RowHeadersWidth = 51;
+            dgvResultados.RowTemplate.Height = 28;
+            dgvResultados.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvResultados.Size = new Size(1103, 324);
+            dgvResultados.TabIndex = 17;
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.ForeColor = Color.FromArgb(31, 58, 95);
+            label2.Location = new Point(10, 12);
+            label2.Name = "label2";
+            label2.Size = new Size(236, 28);
+            label2.TabIndex = 16;
+            label2.Text = "Vista previa del reporte";
+            // 
+            // panel14
+            // 
+            panel14.BackColor = Color.FromArgb(203, 213, 225);
+            panel14.Controls.Add(dtpFechaPublicacion);
+            panel14.Location = new Point(395, 85);
+            panel14.Name = "panel14";
+            panel14.Size = new Size(221, 48);
+            panel14.TabIndex = 74;
+            // 
+            // dtpFechaPublicacion
+            // 
+            dtpFechaPublicacion.CalendarTitleForeColor = SystemColors.ActiveCaption;
+            dtpFechaPublicacion.CalendarTrailingForeColor = Color.FromArgb(203, 213, 225);
+            dtpFechaPublicacion.Format = DateTimePickerFormat.Short;
+            dtpFechaPublicacion.Location = new Point(14, 11);
+            dtpFechaPublicacion.Name = "dtpFechaPublicacion";
+            dtpFechaPublicacion.Size = new Size(195, 27);
+            dtpFechaPublicacion.TabIndex = 12;
+            // 
+            // panel4
+            // 
+            panel4.BackColor = Color.FromArgb(203, 213, 225);
+            panel4.Controls.Add(dateTimePicker1);
+            panel4.Location = new Point(632, 85);
+            panel4.Name = "panel4";
+            panel4.Size = new Size(221, 48);
+            panel4.TabIndex = 76;
             // 
             // dateTimePicker1
             // 
-            dateTimePicker1.Format = DateTimePickerFormat.Custom;
-            dateTimePicker1.Location = new Point(448, 75);
+            dateTimePicker1.CalendarTitleForeColor = SystemColors.ActiveCaption;
+            dateTimePicker1.CalendarTrailingForeColor = Color.FromArgb(203, 213, 225);
+            dateTimePicker1.Format = DateTimePickerFormat.Short;
+            dateTimePicker1.Location = new Point(14, 11);
             dateTimePicker1.Name = "dateTimePicker1";
-            dateTimePicker1.Size = new Size(137, 27);
-            dateTimePicker1.TabIndex = 5;
+            dateTimePicker1.Size = new Size(195, 27);
+            dateTimePicker1.TabIndex = 12;
             // 
-            // label13
+            // label5
             // 
-            label13.AutoSize = true;
-            label13.Location = new Point(387, 80);
-            label13.Name = "label13";
-            label13.Size = new Size(56, 20);
-            label13.TabIndex = 4;
-            label13.Text = "Desde:";
+            label5.AutoSize = true;
+            label5.Font = new Font("Microsoft Tai Le", 10F, FontStyle.Bold);
+            label5.Location = new Point(632, 59);
+            label5.Name = "label5";
+            label5.Size = new Size(55, 22);
+            label5.TabIndex = 75;
+            label5.Text = "Hasta";
             // 
-            // comboBox2
+            // colIsbn
             // 
-            comboBox2.FormattingEnabled = true;
-            comboBox2.Location = new Point(202, 77);
-            comboBox2.Name = "comboBox2";
-            comboBox2.Size = new Size(151, 28);
-            comboBox2.TabIndex = 3;
-            comboBox2.Text = "Prestamos Activos";
+            colIsbn.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
+            colIsbn.FillWeight = 3.680402F;
+            colIsbn.HeaderText = "ID";
+            colIsbn.MinimumWidth = 6;
+            colIsbn.Name = "colIsbn";
+            colIsbn.ReadOnly = true;
+            colIsbn.Width = 170;
             // 
-            // label12
+            // colTitulo
             // 
-            label12.AutoSize = true;
-            label12.Location = new Point(43, 80);
-            label12.Name = "label12";
-            label12.Size = new Size(136, 20);
-            label12.TabIndex = 2;
-            label12.Text = "Tipo de Reportes: ";
+            colTitulo.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
+            colTitulo.FillWeight = 5.520603F;
+            colTitulo.HeaderText = "Lector";
+            colTitulo.MinimumWidth = 6;
+            colTitulo.Name = "colTitulo";
+            colTitulo.ReadOnly = true;
+            colTitulo.Width = 230;
             // 
-            // label11
+            // colAutor
             // 
-            label11.AutoSize = true;
-            label11.Location = new Point(453, 22);
-            label11.Name = "label11";
-            label11.RightToLeft = RightToLeft.No;
-            label11.Size = new Size(132, 20);
-            label11.TabIndex = 1;
-            label11.Text = "Generar Reportes";
+            colAutor.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
+            colAutor.FillWeight = 4.60050249F;
+            colAutor.HeaderText = "Libro";
+            colAutor.MinimumWidth = 6;
+            colAutor.Name = "colAutor";
+            colAutor.ReadOnly = true;
+            colAutor.Width = 230;
             // 
-            // FormReportes
+            // colCategoria
+            // 
+            colCategoria.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
+            colCategoria.FillWeight = 98.22995F;
+            colCategoria.HeaderText = "Fecha de prestamo";
+            colCategoria.MinimumWidth = 6;
+            colCategoria.Name = "colCategoria";
+            colCategoria.ReadOnly = true;
+            colCategoria.Width = 170;
+            // 
+            // colEditorial
+            // 
+            colEditorial.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
+            colEditorial.FillWeight = 2.76030159F;
+            colEditorial.HeaderText = "Fecha de entrega";
+            colEditorial.MinimumWidth = 6;
+            colEditorial.Name = "colEditorial";
+            colEditorial.ReadOnly = true;
+            colEditorial.Width = 170;
+            // 
+            // colEjemplares
+            // 
+            colEjemplares.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
+            colEjemplares.FillWeight = 2.20824122F;
+            colEjemplares.HeaderText = "Estado";
+            colEjemplares.MinimumWidth = 6;
+            colEjemplares.Name = "colEjemplares";
+            colEjemplares.ReadOnly = true;
+            colEjemplares.Width = 170;
+            // 
+            // button1
+            // 
+            button1.BackColor = Color.White;
+            button1.Cursor = Cursors.Hand;
+            button1.FlatAppearance.BorderColor = Color.FromArgb(31, 58, 95);
+            button1.FlatStyle = FlatStyle.Popup;
+            button1.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            button1.ForeColor = Color.FromArgb(47, 93, 140);
+            button1.Location = new Point(943, 16);
+            button1.Name = "button1";
+            button1.Size = new Size(159, 38);
+            button1.TabIndex = 40;
+            button1.Text = "     Exportar PDF";
+            button1.UseVisualStyleBackColor = false;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.BackColor = Color.White;
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(955, 24);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(20, 21);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 43;
+            pictureBox1.TabStop = false;
+            // 
+            // FrmReportes
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1080, 550);
-            Controls.Add(button3);
-            Controls.Add(button2);
-            Controls.Add(dataGridView2);
-            Controls.Add(label15);
-            Controls.Add(dateTimePicker2);
-            Controls.Add(label14);
-            Controls.Add(dateTimePicker1);
-            Controls.Add(label13);
-            Controls.Add(comboBox2);
-            Controls.Add(label12);
-            Controls.Add(label11);
-            Name = "FormReportes";
+            ClientSize = new Size(1193, 797);
+            Controls.Add(panel1);
+            Name = "FrmReportes";
             Text = "Reportes";
-            ((System.ComponentModel.ISupportInitialize)dataGridView2).EndInit();
+            Load += FrmReportes_Load;
+            panel1.ResumeLayout(false);
+            panel3.ResumeLayout(false);
+            panel3.PerformLayout();
+            panel2.ResumeLayout(false);
+            panel2.PerformLayout();
+            panel5.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
+            panel11.ResumeLayout(false);
+            panel11.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvResultados).EndInit();
+            panel14.ResumeLayout(false);
+            panel4.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
-            PerformLayout();
         }
 
         #endregion
 
-        private Button button3;
-        private Button button2;
-        private DataGridView dataGridView2;
-        private DataGridViewTextBoxColumn Column1;
-        private DataGridViewTextBoxColumn COLUM;
-        private DataGridViewTextBoxColumn Column2;
-        private DataGridViewTextBoxColumn Column3;
-        private DataGridViewTextBoxColumn Column4;
-        private DataGridViewTextBoxColumn Column5;
-        private Label label15;
-        private DateTimePicker dateTimePicker2;
-        private Label label14;
+        private Panel panel1;
+        private Panel panel3;
+        private Label label4;
+        private Label label3;
+        private Panel panel2;
+        private Panel panel5;
+        private ComboBox cboAutor;
+        private Label label1;
+        private PictureBox pictureBox2;
+        private PictureBox pictureBox5;
+        private Button btnConsultar;
+        private Button btnLimpiar;
+        private Label lblCategoria;
+        private Label lblCriterio;
+        private Panel panel11;
+        private DataGridView dgvResultados;
+        private Label label2;
+        private Panel panel14;
+        private DateTimePicker dtpFechaPublicacion;
+        private Panel panel4;
         private DateTimePicker dateTimePicker1;
-        private Label label13;
-        private ComboBox comboBox2;
-        private Label label12;
-        private Label label11;
+        private Label label5;
+        private DataGridViewTextBoxColumn colIsbn;
+        private DataGridViewTextBoxColumn colTitulo;
+        private DataGridViewTextBoxColumn colAutor;
+        private DataGridViewTextBoxColumn colCategoria;
+        private DataGridViewTextBoxColumn colEditorial;
+        private DataGridViewTextBoxColumn colEjemplares;
+        private PictureBox pictureBox1;
+        private Button button1;
     }
     }

@@ -5,39 +5,49 @@ using System.Windows.Forms;
 
 namespace Proyecto_G2___Yandry_Cepeda.Vistas
 {
-    public partial class FrmLibros : Form
+    public partial class frmGestionLibros : Form
     {
-        // Lista simple para guardar los libros (sin modelo ni controlador)
+        // ===================== VARIABLES GLOBALES =====================
         private readonly List<string[]> libros = new List<string[]>();
         private int idSeleccionado = 0;
 
-        public FrmLibros()
+        public frmGestionLibros()
         {
             InitializeComponent();
         }
 
+        // ===================== CARGA DEL FORMULARIO =====================
         private void FrmLibros_Load_1(object sender, EventArgs e)
         {
+            RedondeoHelper.Redondear(panel2, 15);
+            RedondeoHelper.Redondear(panel3, 15);
+            RedondeoHelper.Redondear(panel4, 15);
+            RedondeoHelper.Redondear(panel5, 15);
+            RedondeoHelper.Redondear(panel6, 15);
+            RedondeoHelper.Redondear(panel7, 15);
+            RedondeoHelper.Redondear(panel8, 15);
+            RedondeoHelper.Redondear(panel9, 15);
+            RedondeoHelper.Redondear(panel11, 15);
+            RedondeoHelper.Redondear(panel9, 11);
+            RedondeoHelper.Redondear(btnCrear, 15);
+            RedondeoHelper.Redondear(btnActualizar, 15);
+            RedondeoHelper.Redondear(btnConsultar, 15);
+            RedondeoHelper.Redondear(btnLimpiar, 15);
+            RedondeoHelper.Redondear(btnEliminar, 15);
 
-            // ===================== DESABILITAR BOTONES =====================
 
+            // Configuración de botones
             btnActualizar.Enabled = false;
             btnEliminar.Enabled = false;
 
-            // ===================== PROPIEDADES =====================
-            cboAutor.Items.Add("Gabriel García Márquez");
-            cboAutor.Items.Add("Jorge Icaza");
-            cboAutor.Items.Add("Isabel Allende");
+            // Carga de datos en ComboBox
+            cboAutor.Items.AddRange(new string[] { "Gabriel García Márquez", "Jorge Icaza", "Isabel Allende" });
+            cboCategoria.Items.AddRange(new string[] { "Novela", "Ciencia", "Historia" });
+            cboEditorial.Items.AddRange(new string[] { "Planeta", "Alfaguara", "Santillana" });
+
+            // Propiedades de los controles
             cboAutor.DropDownStyle = ComboBoxStyle.DropDownList;
-
-            cboCategoria.Items.Add("Novela");
-            cboCategoria.Items.Add("Ciencia");
-            cboCategoria.Items.Add("Historia");
             cboCategoria.DropDownStyle = ComboBoxStyle.DropDownList;
-
-            cboEditorial.Items.Add("Planeta");
-            cboEditorial.Items.Add("Alfaguara");
-            cboEditorial.Items.Add("Santillana");
             cboEditorial.DropDownStyle = ComboBoxStyle.DropDownList;
 
             dtpFechaPublicacion.MinDate = new DateTime(1900, 1, 1);
@@ -46,9 +56,9 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
 
             nudEjemplares.Minimum = 0;
             nudEjemplares.Maximum = 10000;
-
             chkDisponible.Enabled = false;
 
+            // Configuración del DataGridView
             dgvLibros.ReadOnly = true;
             dgvLibros.AllowUserToAddRows = false;
             dgvLibros.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
@@ -56,7 +66,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             dgvLibros.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvLibros.RowHeadersVisible = false;
 
-            // Columnas del grid
+            // Creación de columnas
             dgvLibros.Columns.Clear();
             dgvLibros.Columns.Add("Id", "Id");
             dgvLibros.Columns.Add("Isbn", "ISBN");
@@ -67,14 +77,10 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             dgvLibros.Columns.Add("Fecha", "Fecha Publicación");
             dgvLibros.Columns.Add("Ejemplares", "Ejemplares");
             dgvLibros.Columns.Add("Disponible", "Disponible");
-
             dgvLibros.Columns["Id"]?.Visible = false;
-
-
         }
 
-
-        // ================ REGISTRAR ================ //
+        // ===================== LÓGICA CRUD (BOTONES) =====================
 
         private void btnCrear_Click(object sender, EventArgs e)
         {
@@ -95,23 +101,16 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             MostrarLibros();
             LimpiarFormulario();
 
-            MessageBox.Show("Libro registrado correctamente.", "Registro exitoso",
-                MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show("Libro registrado correctamente.", "Registro exitoso", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
-
-
-
-        // ================ MODIFICAR ================ //
 
         private void btnActualizar_Click_1(object sender, EventArgs e)
         {
             if (idSeleccionado == 0)
             {
-                MessageBox.Show("Seleccione un libro de la tabla.", "Aviso",
-                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Seleccione un libro de la tabla.", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
-
             if (!ValidarFormulario()) return;
 
             foreach (string[] libro in libros)
@@ -129,29 +128,20 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
                     break;
                 }
             }
-
             MostrarLibros();
             LimpiarFormulario();
-
-            MessageBox.Show("Libro modificado correctamente.", "Éxito",
-                MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show("Libro modificado correctamente.", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
-
-
-        // ================ ELIMINAR ================ //
 
         private void btnEliminar_Click_1(object sender, EventArgs e)
         {
             if (idSeleccionado == 0)
             {
-                MessageBox.Show("Seleccione un libro de la tabla.", "Aviso",
-                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Seleccione un libro de la tabla.", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
-            DialogResult r = MessageBox.Show("¿Eliminar este libro?", "Confirmar",
-                MessageBoxButtons.YesNo, MessageBoxIcon.Question);
-
+            DialogResult r = MessageBox.Show("¿Eliminar este libro?", "Confirmar", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
             if (r == DialogResult.Yes)
             {
                 for (int i = 0; i < libros.Count; i++)
@@ -162,43 +152,33 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
                         break;
                     }
                 }
-
                 MostrarLibros();
                 LimpiarFormulario();
-
-                MessageBox.Show("Libro eliminado.", "Éxito",
-                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show("Libro eliminado.", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         }
-
-
-
-        // ================ LIMPIAR ================ //
 
         private void btnLimpiar_Click(object sender, EventArgs e)
         {
             LimpiarFormulario();
         }
 
+        // ===================== MÉTODOS =====================
+
         public void LimpiarFormulario()
         {
             idSeleccionado = 0;
             txtIsbn.Clear();
             txtTitulo.Clear();
-
             cboAutor.SelectedIndex = -1;
-            cboAutor.BackColor = System.Drawing.Color.MistyRose; // Rosado
-
+            cboAutor.BackColor = System.Drawing.Color.MistyRose;
             cboCategoria.SelectedIndex = -1;
-            cboCategoria.BackColor = System.Drawing.Color.MistyRose; // Rosado
-
+            cboCategoria.BackColor = System.Drawing.Color.MistyRose;
             cboEditorial.SelectedIndex = -1;
-            cboEditorial.BackColor = System.Drawing.Color.MistyRose; // Rosado
-
+            cboEditorial.BackColor = System.Drawing.Color.MistyRose;
             dtpFechaPublicacion.Value = DateTime.Today;
             nudEjemplares.Value = 0;
             chkDisponible.Checked = false;
-
             dgvLibros.ClearSelection();
             txtIsbn.Focus();
         }
@@ -211,11 +191,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
                 dgvLibros.Rows.Add(libro);
             }
         }
-
-
-
-
-        // ================ VALIRDAR FORULARIO ================ //
 
         private bool ValidarFormulario()
         {
@@ -262,43 +237,12 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
                 return false;
             }
 
-            if (dtpFechaPublicacion.Value.Date > DateTime.Today)
-            {
-                MessageBox.Show("La fecha no puede ser futura.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                return false;
-            }
-
-
-
             return true;
         }
 
-
-
-
-        // ================ SELECCIÓN EN LA TABLA ================ //
-
-        private void dgvLibros_CellClick(object sender, DataGridViewCellEventArgs e)
-        {
-            if (e.RowIndex < 0) return;
-
-            DataGridViewRow fila = dgvLibros.Rows[e.RowIndex];
-
-            idSeleccionado = Convert.ToInt32(fila.Cells["Id"].Value);
-            txtIsbn.Text = fila.Cells["Isbn"].Value?.ToString() ?? "";
-            txtTitulo.Text = fila.Cells["Titulo"].Value?.ToString() ?? "";
-            cboAutor.SelectedItem = fila.Cells["Autor"].Value?.ToString() ?? "";
-            cboCategoria.SelectedItem = fila.Cells["Categoria"].Value?.ToString() ?? "";
-            cboEditorial.SelectedItem = fila.Cells["Editorial"].Value?.ToString() ?? "";
-            dtpFechaPublicacion.Value = Convert.ToDateTime(fila.Cells["Fecha"].Value);
-            nudEjemplares.Value = Convert.ToDecimal(fila.Cells["Ejemplares"].Value);
-            chkDisponible.Checked = fila.Cells["Disponible"].Value?.ToString() == "Sí";
-        }
-
-
-
-
-        // ================ VALIDACIONES POR EVENTOS ============= //
+        // =========================================================
+        // ========== EVENTOS DE VALIDACIÓN (PUNTO E) ==============
+        // =========================================================
 
         private void txtIsbn_KeyPress_1(object sender, KeyPressEventArgs e)
         {
@@ -315,10 +259,12 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             if (digitos == "")
             {
                 MessageBox.Show("El ISBN es obligatorio.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                txtIsbn.Focus();
             }
             else if (digitos.Length != 10 && digitos.Length != 13)
             {
                 MessageBox.Show("El ISBN debe tener 10 o 13 dígitos.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                txtIsbn.Focus();
             }
         }
 
@@ -336,7 +282,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
         {
             txtTitulo.Text = txtTitulo.Text.ToUpper();
         }
-
 
         private void dtpFechaPublicacion_ValueChanged_1(object sender, EventArgs e)
         {
@@ -369,14 +314,28 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             }
         }
 
+        private void dgvLibros_CellClick(object sender, DataGridViewCellEventArgs e)
+        {
+            if (e.RowIndex < 0) return;
+
+            DataGridViewRow fila = dgvLibros.Rows[e.RowIndex];
+            idSeleccionado = Convert.ToInt32(fila.Cells["Id"].Value);
+            txtIsbn.Text = fila.Cells["Isbn"].Value?.ToString() ?? "";
+            txtTitulo.Text = fila.Cells["Titulo"].Value?.ToString() ?? "";
+            cboAutor.SelectedItem = fila.Cells["Autor"].Value?.ToString() ?? "";
+            cboCategoria.SelectedItem = fila.Cells["Categoria"].Value?.ToString() ?? "";
+            cboEditorial.SelectedItem = fila.Cells["Editorial"].Value?.ToString() ?? "";
+            dtpFechaPublicacion.Value = Convert.ToDateTime(fila.Cells["Fecha"].Value);
+            nudEjemplares.Value = Convert.ToDecimal(fila.Cells["Ejemplares"].Value);
+            chkDisponible.Checked = fila.Cells["Disponible"].Value?.ToString() == "Sí";
+        }
+
         private void dgvLibros_SelectionChanged_1(object sender, EventArgs e)
         {
             bool haySeleccion = dgvLibros.SelectedRows.Count > 0;
             btnActualizar.Enabled = haySeleccion;
             btnEliminar.Enabled = haySeleccion;
         }
-
-        // ================ EVENTOS DE CAMBIO DE COLOR ============= //
 
         private void cboAutor_SelectedIndexChanged_1(object sender, EventArgs e)
         {
@@ -386,8 +345,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
                 cboAutor.ForeColor = System.Drawing.Color.Gray;
             }
         }
-
-
 
         private void cboEditorial_SelectedIndexChanged(object sender, EventArgs e)
         {
