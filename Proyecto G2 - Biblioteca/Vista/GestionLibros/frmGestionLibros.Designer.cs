@@ -99,7 +99,7 @@
             lblIsbn.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
             lblIsbn.Location = new Point(35, 63);
             lblIsbn.Name = "lblIsbn";
-            lblIsbn.Size = new Size(32, 14);
+            lblIsbn.Size = new Size(36, 16);
             lblIsbn.TabIndex = 0;
             lblIsbn.Text = "ISBN";
             // 
@@ -110,7 +110,7 @@
             txtIsbn.Location = new Point(14, 13);
             txtIsbn.MaxLength = 17;
             txtIsbn.Name = "txtIsbn";
-            txtIsbn.Size = new Size(346, 18);
+            txtIsbn.Size = new Size(346, 23);
             txtIsbn.TabIndex = 1;
             txtIsbn.KeyPress += txtIsbn_KeyPress_1;
             txtIsbn.Leave += txtIsbn_Leave_1;
@@ -121,7 +121,7 @@
             lblTitulo.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
             lblTitulo.Location = new Point(35, 142);
             lblTitulo.Name = "lblTitulo";
-            lblTitulo.Size = new Size(37, 14);
+            lblTitulo.Size = new Size(44, 16);
             lblTitulo.TabIndex = 2;
             lblTitulo.Text = "Título";
             // 
@@ -131,7 +131,7 @@
             txtTitulo.BorderStyle = BorderStyle.None;
             txtTitulo.Location = new Point(17, 15);
             txtTitulo.Name = "txtTitulo";
-            txtTitulo.Size = new Size(346, 18);
+            txtTitulo.Size = new Size(346, 23);
             txtTitulo.TabIndex = 3;
             txtTitulo.KeyPress += txtTitulo_KeyPress_1;
             txtTitulo.Leave += txtTitulo_Leave_1;
@@ -142,7 +142,7 @@
             lblAutor.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
             lblAutor.Location = new Point(34, 221);
             lblAutor.Name = "lblAutor";
-            lblAutor.Size = new Size(37, 14);
+            lblAutor.Size = new Size(42, 16);
             lblAutor.TabIndex = 4;
             lblAutor.Text = "Autor";
             // 
@@ -154,7 +154,7 @@
             cboAutor.FormattingEnabled = true;
             cboAutor.Location = new Point(13, 10);
             cboAutor.Name = "cboAutor";
-            cboAutor.Size = new Size(346, 25);
+            cboAutor.Size = new Size(346, 31);
             cboAutor.TabIndex = 5;
             cboAutor.SelectedIndexChanged += cboAutor_SelectedIndexChanged_1;
             // 
@@ -164,7 +164,7 @@
             lblCategoria.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
             lblCategoria.Location = new Point(35, 303);
             lblCategoria.Name = "lblCategoria";
-            lblCategoria.Size = new Size(57, 14);
+            lblCategoria.Size = new Size(66, 16);
             lblCategoria.TabIndex = 6;
             lblCategoria.Text = "Categoría";
             // 
@@ -174,7 +174,7 @@
             lblEditorial.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
             lblEditorial.Location = new Point(537, 63);
             lblEditorial.Name = "lblEditorial";
-            lblEditorial.Size = new Size(50, 14);
+            lblEditorial.Size = new Size(59, 16);
             lblEditorial.TabIndex = 8;
             lblEditorial.Text = "Editorial";
             // 
@@ -186,7 +186,7 @@
             cboEditorial.FormattingEnabled = true;
             cboEditorial.Location = new Point(555, 90);
             cboEditorial.Name = "cboEditorial";
-            cboEditorial.Size = new Size(346, 25);
+            cboEditorial.Size = new Size(346, 31);
             cboEditorial.TabIndex = 9;
             cboEditorial.SelectedIndexChanged += cboEditorial_SelectedIndexChanged;
             // 
@@ -196,7 +196,7 @@
             lblFechaPublicacion.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
             lblFechaPublicacion.Location = new Point(537, 142);
             lblFechaPublicacion.Name = "lblFechaPublicacion";
-            lblFechaPublicacion.Size = new Size(100, 14);
+            lblFechaPublicacion.Size = new Size(117, 16);
             lblFechaPublicacion.TabIndex = 10;
             lblFechaPublicacion.Text = "Fecha publicación";
             // 
@@ -207,7 +207,7 @@
             dtpFechaPublicacion.Format = DateTimePickerFormat.Short;
             dtpFechaPublicacion.Location = new Point(555, 170);
             dtpFechaPublicacion.Name = "dtpFechaPublicacion";
-            dtpFechaPublicacion.Size = new Size(346, 25);
+            dtpFechaPublicacion.Size = new Size(346, 30);
             dtpFechaPublicacion.TabIndex = 11;
             dtpFechaPublicacion.ValueChanged += dtpFechaPublicacion_ValueChanged_1;
             // 
@@ -217,7 +217,7 @@
             lblEjemplares.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
             lblEjemplares.Location = new Point(537, 221);
             lblEjemplares.Name = "lblEjemplares";
-            lblEjemplares.Size = new Size(63, 14);
+            lblEjemplares.Size = new Size(74, 16);
             lblEjemplares.TabIndex = 12;
             lblEjemplares.Text = "Ejemplares";
             // 
@@ -228,7 +228,7 @@
             nudEjemplares.Location = new Point(18, 12);
             nudEjemplares.Maximum = new decimal(new int[] { 999, 0, 0, 0 });
             nudEjemplares.Name = "nudEjemplares";
-            nudEjemplares.Size = new Size(346, 21);
+            nudEjemplares.Size = new Size(346, 26);
             nudEjemplares.TabIndex = 13;
             nudEjemplares.ValueChanged += nudEjemplares_ValueChanged_1;
             // 
@@ -237,7 +237,7 @@
             chkDisponible.AutoSize = true;
             chkDisponible.Location = new Point(537, 336);
             chkDisponible.Name = "chkDisponible";
-            chkDisponible.Size = new Size(92, 23);
+            chkDisponible.Size = new Size(112, 27);
             chkDisponible.TabIndex = 14;
             chkDisponible.Text = "Disponible";
             chkDisponible.UseVisualStyleBackColor = true;
@@ -468,7 +468,7 @@
             cboCategoria.FormattingEnabled = true;
             cboCategoria.Location = new Point(13, 10);
             cboCategoria.Name = "cboCategoria";
-            cboCategoria.Size = new Size(346, 25);
+            cboCategoria.Size = new Size(346, 31);
             cboCategoria.TabIndex = 29;
             cboCategoria.SelectedIndexChanged += cboCategoria_SelectedIndexChanged;
             // 
@@ -542,7 +542,7 @@
             label1.ForeColor = Color.FromArgb(31, 58, 95);
             label1.Location = new Point(28, 23);
             label1.Name = "label1";
-            label1.Size = new Size(122, 21);
+            label1.Size = new Size(152, 28);
             label1.TabIndex = 15;
             label1.Text = "Datos del libro";
             // 
@@ -614,15 +614,15 @@
             label2.ForeColor = Color.FromArgb(31, 58, 95);
             label2.Location = new Point(11, 12);
             label2.Name = "label2";
-            label2.Size = new Size(138, 21);
+            label2.Size = new Size(172, 28);
             label2.TabIndex = 16;
             label2.Text = "Listado de Libros";
             // 
             // FrmGestionLibros
             // 
-            AutoScaleDimensions = new SizeF(7F, 17F);
+            AutoScaleDimensions = new SizeF(9F, 23F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1194, 839);
+            ClientSize = new Size(1201, 840);
             Controls.Add(panel1);
             Font = new Font("Segoe UI", 10F);
             FormBorderStyle = FormBorderStyle.FixedDialog;

@@ -55,14 +55,14 @@
             // mnuLibrosGestion
             // 
             mnuLibrosGestion.Name = "mnuLibrosGestion";
-            mnuLibrosGestion.Size = new Size(180, 22);
+            mnuLibrosGestion.Size = new Size(224, 26);
             mnuLibrosGestion.Text = "Gestion de Libros";
             mnuLibrosGestion.Click += mnuLibrosGestion_Click;
             // 
             // MnuLibrosBusqueda
             // 
             MnuLibrosBusqueda.Name = "MnuLibrosBusqueda";
-            MnuLibrosBusqueda.Size = new Size(180, 22);
+            MnuLibrosBusqueda.Size = new Size(224, 26);
             MnuLibrosBusqueda.Text = "Busqueda de Libros";
             MnuLibrosBusqueda.Click += MnuLibrosBusqueda_Click;
             // 
@@ -72,7 +72,7 @@
             menuStrip1.Items.AddRange(new ToolStripItem[] { mnuLibros, prestamosYDevolucionesToolStripMenuItem, prestamosYDevolucionesToolStripMenuItem1, consultaYReportesToolStripMenuItem, sancionesYNotificaionesToolStripMenuItem });
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
-            menuStrip1.Size = new Size(1194, 24);
+            menuStrip1.Size = new Size(1201, 28);
             menuStrip1.TabIndex = 1;
             menuStrip1.Text = "menuStrip1";
             // 
@@ -87,14 +87,14 @@
             // registrarUsuariosToolStripMenuItem
             // 
             registrarUsuariosToolStripMenuItem.Name = "registrarUsuariosToolStripMenuItem";
-            registrarUsuariosToolStripMenuItem.Size = new Size(180, 22);
+            registrarUsuariosToolStripMenuItem.Size = new Size(211, 26);
             registrarUsuariosToolStripMenuItem.Text = "Registrar Usuarios";
             registrarUsuariosToolStripMenuItem.Click += registrarUsuariosToolStripMenuItem_Click;
             // 
             // gestionUsuariosToolStripMenuItem
             // 
             gestionUsuariosToolStripMenuItem.Name = "gestionUsuariosToolStripMenuItem";
-            gestionUsuariosToolStripMenuItem.Size = new Size(180, 22);
+            gestionUsuariosToolStripMenuItem.Size = new Size(211, 26);
             gestionUsuariosToolStripMenuItem.Text = "Gestion Usuarios";
             gestionUsuariosToolStripMenuItem.Click += gestionUsuariosToolStripMenuItem_Click;
             // 
@@ -117,21 +117,21 @@
             // consultaToolStripMenuItem
             // 
             consultaToolStripMenuItem.Name = "consultaToolStripMenuItem";
-            consultaToolStripMenuItem.Size = new Size(180, 22);
+            consultaToolStripMenuItem.Size = new Size(224, 26);
             consultaToolStripMenuItem.Text = "Consultas";
             consultaToolStripMenuItem.Click += consultaToolStripMenuItem_Click;
             // 
             // reportesToolStripMenuItem
             // 
             reportesToolStripMenuItem.Name = "reportesToolStripMenuItem";
-            reportesToolStripMenuItem.Size = new Size(180, 22);
+            reportesToolStripMenuItem.Size = new Size(224, 26);
             reportesToolStripMenuItem.Text = "Reportes";
             reportesToolStripMenuItem.Click += reportesToolStripMenuItem_Click;
             // 
             // catalogosToolStripMenuItem
             // 
             catalogosToolStripMenuItem.Name = "catalogosToolStripMenuItem";
-            catalogosToolStripMenuItem.Size = new Size(180, 22);
+            catalogosToolStripMenuItem.Size = new Size(224, 26);
             catalogosToolStripMenuItem.Text = "Catalogos";
             catalogosToolStripMenuItem.Click += catalogosToolStripMenuItem_Click;
             // 
@@ -148,9 +148,9 @@
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
-            ClientSize = new Size(1194, 911);
+            ClientSize = new Size(1201, 840);
             Controls.Add(menuStrip1);
-            ForeColor = Color.White;
+            ForeColor = Color.Black;
             IsMdiContainer = true;
             MainMenuStrip = menuStrip1;
             Name = "FormPrincipal";
