@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmUsuarios));
-            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle7 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle8 = new DataGridViewCellStyle();
             pnlContenedor = new Panel();
             pnlVistaRoles = new Panel();
             panel12 = new Panel();
@@ -124,6 +124,7 @@
             pnlContenedor.Name = "pnlContenedor";
             pnlContenedor.Size = new Size(1201, 840);
             pnlContenedor.TabIndex = 2;
+            pnlContenedor.Paint += pnlContenedor_Paint;
             // 
             // pnlVistaRoles
             // 
@@ -147,20 +148,20 @@
             // 
             dgvPermisosRol.AllowUserToAddRows = false;
             dgvPermisosRol.AllowUserToDeleteRows = false;
-            dataGridViewCellStyle1.BackColor = Color.WhiteSmoke;
-            dgvPermisosRol.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle5.BackColor = Color.WhiteSmoke;
+            dgvPermisosRol.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle5;
             dgvPermisosRol.BackgroundColor = SystemColors.Window;
             dgvPermisosRol.BorderStyle = BorderStyle.None;
             dgvPermisosRol.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
             dgvPermisosRol.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = Color.LightSteelBlue;
-            dataGridViewCellStyle2.Font = new Font("Mongolian Baiti", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle2.ForeColor = Color.Black;
-            dataGridViewCellStyle2.SelectionBackColor = Color.LightSteelBlue;
-            dataGridViewCellStyle2.SelectionForeColor = Color.Black;
-            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.True;
-            dgvPermisosRol.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle6.BackColor = Color.LightSteelBlue;
+            dataGridViewCellStyle6.Font = new Font("Mongolian Baiti", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle6.ForeColor = Color.Black;
+            dataGridViewCellStyle6.SelectionBackColor = Color.LightSteelBlue;
+            dataGridViewCellStyle6.SelectionForeColor = Color.Black;
+            dataGridViewCellStyle6.WrapMode = DataGridViewTriState.True;
+            dgvPermisosRol.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle6;
             dgvPermisosRol.ColumnHeadersHeight = 32;
             dgvPermisosRol.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             dgvPermisosRol.Columns.AddRange(new DataGridViewColumn[] { dataGridViewTextBoxColumn1, dataGridViewTextBoxColumn2, dataGridViewTextBoxColumn3, dataGridViewTextBoxColumn4 });
@@ -423,20 +424,20 @@
             // 
             dgvDirectorio.AllowUserToAddRows = false;
             dgvDirectorio.AllowUserToDeleteRows = false;
-            dataGridViewCellStyle3.BackColor = Color.WhiteSmoke;
-            dgvDirectorio.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle7.BackColor = Color.WhiteSmoke;
+            dgvDirectorio.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle7;
             dgvDirectorio.BackgroundColor = SystemColors.Window;
             dgvDirectorio.BorderStyle = BorderStyle.None;
             dgvDirectorio.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
             dgvDirectorio.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle4.BackColor = Color.LightSteelBlue;
-            dataGridViewCellStyle4.Font = new Font("Mongolian Baiti", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle4.ForeColor = Color.Black;
-            dataGridViewCellStyle4.SelectionBackColor = Color.LightSteelBlue;
-            dataGridViewCellStyle4.SelectionForeColor = Color.Black;
-            dataGridViewCellStyle4.WrapMode = DataGridViewTriState.True;
-            dgvDirectorio.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle8.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle8.BackColor = Color.LightSteelBlue;
+            dataGridViewCellStyle8.Font = new Font("Mongolian Baiti", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle8.ForeColor = Color.Black;
+            dataGridViewCellStyle8.SelectionBackColor = Color.LightSteelBlue;
+            dataGridViewCellStyle8.SelectionForeColor = Color.Black;
+            dataGridViewCellStyle8.WrapMode = DataGridViewTriState.True;
+            dgvDirectorio.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle8;
             dgvDirectorio.ColumnHeadersHeight = 32;
             dgvDirectorio.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             dgvDirectorio.Columns.AddRange(new DataGridViewColumn[] { colIsbn, colTitulo, colAutor, colCategoria, colEditorial, colEjemplares });

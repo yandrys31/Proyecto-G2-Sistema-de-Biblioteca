@@ -564,5 +564,10 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores
             celda.Value = SiguientePermiso(permisoActual, esLector);
             ActualizarEstilosPermisos();
         }
+
+        private void pnlContenedor_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }
