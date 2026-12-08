@@ -20,22 +20,25 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
         // =====================================================================
         private void AbrirFormularioHijo(Form formularioHijo)
         {
-            // 1. Revisar si ya hay una ventana de este tipo abierta
+            // Revisar si ya está abierto
             foreach (Form hijo in this.MdiChildren)
             {
                 if (hijo.GetType() == formularioHijo.GetType())
                 {
-                    hijo.Activate(); // Si ya está abierta, la trae al frente
-                    hijo.WindowState = FormWindowState.Maximized;
-                    return; // Sale del método para no crear otra
+                    hijo.Activate();
+                    return;
                 }
             }
 
-            // 2. Si no está abierta, se configura y se muestra
+            // Configurar y mostrar
             formularioHijo.MdiParent = this;
-            formularioHijo.WindowState = FormWindowState.Maximized;
+
+            // ESTO ES LO QUE HACE QUE SE AJUSTE AL 100% DEL ESPACIO
+            formularioHijo.Dock = DockStyle.Fill;
+
             formularioHijo.Show();
         }
+
 
         // =====================================================================
         // EVENTOS DEL MENÚ

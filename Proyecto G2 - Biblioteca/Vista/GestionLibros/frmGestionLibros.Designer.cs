@@ -107,7 +107,7 @@
             // 
             txtIsbn.BackColor = Color.FromArgb(203, 213, 225);
             txtIsbn.BorderStyle = BorderStyle.None;
-            txtIsbn.Location = new Point(14, 11);
+            txtIsbn.Location = new Point(14, 13);
             txtIsbn.MaxLength = 17;
             txtIsbn.Name = "txtIsbn";
             txtIsbn.Size = new Size(346, 18);
@@ -129,7 +129,7 @@
             // 
             txtTitulo.BackColor = Color.FromArgb(203, 213, 225);
             txtTitulo.BorderStyle = BorderStyle.None;
-            txtTitulo.Location = new Point(17, 11);
+            txtTitulo.Location = new Point(17, 15);
             txtTitulo.Name = "txtTitulo";
             txtTitulo.Size = new Size(346, 18);
             txtTitulo.TabIndex = 3;
@@ -271,6 +271,7 @@
             btnConsultar.TabIndex = 2;
             btnConsultar.Text = "     Consultar";
             btnConsultar.UseVisualStyleBackColor = false;
+            btnConsultar.Click += btnConsultar_Click;
             // 
             // btnActualizar
             // 
@@ -447,7 +448,7 @@
             panel2.Controls.Add(panel9);
             panel2.Location = new Point(34, 18);
             panel2.Name = "panel2";
-            panel2.Size = new Size(1130, 462);
+            panel2.Size = new Size(1130, 466);
             panel2.TabIndex = 9;
             // 
             // panel6
@@ -611,7 +612,7 @@
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.FromArgb(31, 58, 95);
-            label2.Location = new Point(28, 12);
+            label2.Location = new Point(11, 12);
             label2.Name = "label2";
             label2.Size = new Size(138, 21);
             label2.TabIndex = 16;
@@ -621,7 +622,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1201, 840);
+            ClientSize = new Size(1194, 839);
             Controls.Add(panel1);
             Font = new Font("Segoe UI", 10F);
             FormBorderStyle = FormBorderStyle.FixedDialog;
@@ -629,7 +630,7 @@
             MinimizeBox = false;
             Name = "FrmGestionLibros";
             StartPosition = FormStartPosition.CenterParent;
-            Text = "GestionLibros";
+            Text = "Gestion Libros";
             WindowState = FormWindowState.Maximized;
             Load += FrmLibros_Load_1;
             ((System.ComponentModel.ISupportInitialize)nudEjemplares).EndInit();

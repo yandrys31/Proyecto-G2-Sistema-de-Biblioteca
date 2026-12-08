@@ -35,7 +35,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             RedondeoHelper.Redondear(btnLimpiar, 15);
             RedondeoHelper.Redondear(btnEliminar, 15);
 
-
             // Configuración de botones
             btnActualizar.Enabled = false;
             btnEliminar.Enabled = false;
@@ -104,6 +103,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             MessageBox.Show("Libro registrado correctamente.", "Registro exitoso", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
+
         private void btnActualizar_Click_1(object sender, EventArgs e)
         {
             if (idSeleccionado == 0)
@@ -132,6 +132,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             LimpiarFormulario();
             MessageBox.Show("Libro modificado correctamente.", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
+
 
         private void btnEliminar_Click_1(object sender, EventArgs e)
         {
@@ -163,6 +164,54 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             LimpiarFormulario();
         }
 
+
+
+        private void btnConsultar_Click(object sender, EventArgs e)
+        {
+            // Validar que se haya ingresado un ISBN
+            string isbnBuscar = txtIsbn.Text.Replace("-", "").Trim();
+
+            if (string.IsNullOrWhiteSpace(isbnBuscar))
+            {
+                MessageBox.Show("Por favor, ingrese un ISBN para consultar.", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                txtIsbn.Focus();
+                return;
+            }
+
+            bool encontrado = false;
+
+            // Recorrer la lista de libros para buscar coincidencia
+            foreach (string[] libro in libros)
+            {
+                // Comparar el ISBN (ignorando guiones)
+                if (libro[1].Replace("-", "").Trim() == isbnBuscar)
+                {
+                    // Si se encuentra, cargar los datos en los controles
+                    idSeleccionado = Convert.ToInt32(libro[0]);
+                    txtTitulo.Text = libro[2];
+                    cboAutor.SelectedItem = libro[3];
+                    cboCategoria.SelectedItem = libro[4];
+                    cboEditorial.SelectedItem = libro[5];
+                    dtpFechaPublicacion.Value = Convert.ToDateTime(libro[6]);
+                    nudEjemplares.Value = Convert.ToDecimal(libro[7]);
+                    chkDisponible.Checked = libro[8] == "Sí";
+
+                    // Habilitar botones de modificar y eliminar
+                    btnActualizar.Enabled = true;
+                    btnEliminar.Enabled = true;
+
+                    encontrado = true;
+                    break;
+                }
+            }
+
+            if (!encontrado)
+            {
+                MessageBox.Show("No se encontró ningún libro con ese ISBN.", "Sin resultados", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                LimpiarFormulario();
+            }
+        }
+
         // ===================== MÉTODOS =====================
 
         public void LimpiarFormulario()
@@ -171,16 +220,17 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             txtIsbn.Clear();
             txtTitulo.Clear();
             cboAutor.SelectedIndex = -1;
-            cboAutor.BackColor = System.Drawing.Color.MistyRose;
             cboCategoria.SelectedIndex = -1;
-            cboCategoria.BackColor = System.Drawing.Color.MistyRose;
             cboEditorial.SelectedIndex = -1;
-            cboEditorial.BackColor = System.Drawing.Color.MistyRose;
             dtpFechaPublicacion.Value = DateTime.Today;
             nudEjemplares.Value = 0;
             chkDisponible.Checked = false;
             dgvLibros.ClearSelection();
             txtIsbn.Focus();
+
+            // Deshabilitar botones al limpiar
+            btnActualizar.Enabled = false;
+            btnEliminar.Enabled = false;
         }
 
         private void MostrarLibros()
@@ -328,6 +378,10 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             dtpFechaPublicacion.Value = Convert.ToDateTime(fila.Cells["Fecha"].Value);
             nudEjemplares.Value = Convert.ToDecimal(fila.Cells["Ejemplares"].Value);
             chkDisponible.Checked = fila.Cells["Disponible"].Value?.ToString() == "Sí";
+
+            // Habilitar botones al seleccionar
+            btnActualizar.Enabled = true;
+            btnEliminar.Enabled = true;
         }
 
         private void dgvLibros_SelectionChanged_1(object sender, EventArgs e)
