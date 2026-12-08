@@ -28,35 +28,35 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle7 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle8 = new DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmUsuarios));
-            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
             pnlContenedor = new Panel();
-            btnRoles = new Button();
-            panel3 = new Panel();
-            label4 = new Label();
-            label3 = new Label();
-            label2 = new Label();
-            btnUsuarios = new Button();
-            pnlVistaUsuarios = new Panel();
             pnlVistaRoles = new Panel();
             panel12 = new Panel();
-            dataGridView1 = new DataGridView();
+            dgvPermisosRol = new DataGridView();
             dataGridViewTextBoxColumn1 = new DataGridViewTextBoxColumn();
             dataGridViewTextBoxColumn2 = new DataGridViewTextBoxColumn();
             dataGridViewTextBoxColumn3 = new DataGridViewTextBoxColumn();
             dataGridViewTextBoxColumn4 = new DataGridViewTextBoxColumn();
             label19 = new Label();
+            btnRolesAccesos = new Button();
+            panel3 = new Panel();
+            label4 = new Label();
+            label3 = new Label();
+            label2 = new Label();
+            btnUsuariosLectores = new Button();
+            pnlVistaUsuarios = new Panel();
             panel11 = new Panel();
             pictureBox4 = new PictureBox();
             btnEliminar = new Button();
             pictureBox3 = new PictureBox();
-            btnActualizar = new Button();
+            btnModificar = new Button();
             pictureBox2 = new PictureBox();
-            btnCrear = new Button();
-            dgvLibros = new DataGridView();
+            btnRegistrar = new Button();
+            dgvDirectorio = new DataGridView();
             colIsbn = new DataGridViewTextBoxColumn();
             colTitulo = new DataGridViewTextBoxColumn();
             colAutor = new DataGridViewTextBoxColumn();
@@ -66,10 +66,10 @@
             label18 = new Label();
             label17 = new Label();
             label16 = new Label();
-            comboBox2 = new ComboBox();
-            comboBox1 = new ComboBox();
+            cmbFiltroEstado = new ComboBox();
+            cmbFiltroRol = new ComboBox();
             panel9 = new Panel();
-            textBox1 = new TextBox();
+            txtBuscarDirectorio = new TextBox();
             pictureBox1 = new PictureBox();
             label15 = new Label();
             panel2 = new Panel();
@@ -92,16 +92,16 @@
             label10 = new Label();
             label6 = new Label();
             pnlContenedor.SuspendLayout();
-            panel3.SuspendLayout();
-            pnlVistaUsuarios.SuspendLayout();
             pnlVistaRoles.SuspendLayout();
             panel12.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgvPermisosRol).BeginInit();
+            panel3.SuspendLayout();
+            pnlVistaUsuarios.SuspendLayout();
             panel11.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)dgvLibros).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgvDirectorio).BeginInit();
             panel9.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             panel2.SuspendLayout();
@@ -113,10 +113,9 @@
             // pnlContenedor
             // 
             pnlContenedor.BackColor = Color.FromArgb(246, 241, 231);
-            pnlContenedor.Controls.Add(pnlVistaRoles);
-            pnlContenedor.Controls.Add(btnRoles);
+            pnlContenedor.Controls.Add(btnRolesAccesos);
             pnlContenedor.Controls.Add(panel3);
-            pnlContenedor.Controls.Add(btnUsuarios);
+            pnlContenedor.Controls.Add(btnUsuariosLectores);
             pnlContenedor.Controls.Add(pnlVistaUsuarios);
             pnlContenedor.Dock = DockStyle.Fill;
             pnlContenedor.Location = new Point(0, 0);
@@ -125,105 +124,10 @@
             pnlContenedor.Size = new Size(1201, 840);
             pnlContenedor.TabIndex = 2;
             // 
-            // btnRoles
-            // 
-            btnRoles.BackColor = Color.White;
-            btnRoles.Cursor = Cursors.Hand;
-            btnRoles.FlatAppearance.BorderSize = 0;
-            btnRoles.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-            btnRoles.ForeColor = Color.FromArgb(31, 58, 95);
-            btnRoles.Location = new Point(297, 149);
-            btnRoles.Margin = new Padding(3, 4, 3, 4);
-            btnRoles.Name = "btnRoles";
-            btnRoles.Size = new Size(229, 47);
-            btnRoles.TabIndex = 11;
-            btnRoles.Text = "Roles y accesos";
-            btnRoles.UseVisualStyleBackColor = false;
-            btnRoles.Click += btnRoles_Click;
-            // 
-            // panel3
-            // 
-            panel3.BackColor = Color.FromArgb(31, 58, 95);
-            panel3.Controls.Add(label4);
-            panel3.Controls.Add(label3);
-            panel3.Controls.Add(label2);
-            panel3.Location = new Point(-67, 0);
-            panel3.Name = "panel3";
-            panel3.Size = new Size(1268, 123);
-            panel3.TabIndex = 10;
-            // 
-            // label4
-            // 
-            label4.AutoSize = true;
-            label4.Font = new Font("Segoe UI Variable Display", 20F, FontStyle.Bold);
-            label4.ForeColor = SystemColors.ButtonHighlight;
-            label4.Location = new Point(99, 32);
-            label4.Name = "label4";
-            label4.Size = new Size(494, 46);
-            label4.TabIndex = 2;
-            label4.Text = "Gestion de usuarios y lectores";
-            // 
-            // label3
-            // 
-            label3.AutoSize = true;
-            label3.Font = new Font("Palatino Linotype", 7F, FontStyle.Bold);
-            label3.ForeColor = SystemColors.ButtonHighlight;
-            label3.Location = new Point(109, 17);
-            label3.Name = "label3";
-            label3.Size = new Size(228, 17);
-            label3.TabIndex = 1;
-            label3.Text = "ADMINISTRACION DE BIBLIOTECA";
-            // 
-            // label2
-            // 
-            label2.AutoSize = true;
-            label2.Font = new Font("Segoe UI", 8F);
-            label2.ForeColor = Color.FromArgb(224, 224, 224);
-            label2.Location = new Point(109, 78);
-            label2.Name = "label2";
-            label2.Size = new Size(359, 19);
-            label2.TabIndex = 0;
-            label2.Text = "Administra personas, credenciales y acceso a tu biblioteca";
-            // 
-            // btnUsuarios
-            // 
-            btnUsuarios.BackColor = Color.FromArgb(219, 229, 237);
-            btnUsuarios.Cursor = Cursors.Hand;
-            btnUsuarios.FlatAppearance.BorderSize = 0;
-            btnUsuarios.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-            btnUsuarios.ForeColor = Color.FromArgb(31, 58, 95);
-            btnUsuarios.Location = new Point(32, 149);
-            btnUsuarios.Margin = new Padding(3, 4, 3, 4);
-            btnUsuarios.Name = "btnUsuarios";
-            btnUsuarios.Size = new Size(229, 47);
-            btnUsuarios.TabIndex = 4;
-            btnUsuarios.Text = "Usuarios y lectores";
-            btnUsuarios.UseVisualStyleBackColor = false;
-            btnUsuarios.Click += btnUsuarios_Click;
-            // 
-            // pnlVistaUsuarios
-            // 
-            pnlVistaUsuarios.Controls.Add(panel11);
-            pnlVistaUsuarios.Controls.Add(label17);
-            pnlVistaUsuarios.Controls.Add(label16);
-            pnlVistaUsuarios.Controls.Add(comboBox2);
-            pnlVistaUsuarios.Controls.Add(comboBox1);
-            pnlVistaUsuarios.Controls.Add(panel9);
-            pnlVistaUsuarios.Controls.Add(label15);
-            pnlVistaUsuarios.Controls.Add(panel2);
-            pnlVistaUsuarios.Controls.Add(panel4);
-            pnlVistaUsuarios.Controls.Add(panel5);
-            pnlVistaUsuarios.Controls.Add(panel1);
-            pnlVistaUsuarios.Location = new Point(3, 209);
-            pnlVistaUsuarios.Name = "pnlVistaUsuarios";
-            pnlVistaUsuarios.Size = new Size(1198, 631);
-            pnlVistaUsuarios.TabIndex = 16;
-            pnlVistaUsuarios.Paint += pnlVistaUsuarios_Paint;
-            // 
             // pnlVistaRoles
             // 
             pnlVistaRoles.Controls.Add(panel12);
-            pnlVistaRoles.Location = new Point(3, 209);
+            pnlVistaRoles.Location = new Point(11, 320);
             pnlVistaRoles.Name = "pnlVistaRoles";
             pnlVistaRoles.Size = new Size(1192, 628);
             pnlVistaRoles.TabIndex = 17;
@@ -231,46 +135,47 @@
             // panel12
             // 
             panel12.BackColor = Color.White;
-            panel12.Controls.Add(dataGridView1);
+            panel12.Controls.Add(dgvPermisosRol);
             panel12.Controls.Add(label19);
-            panel12.Location = new Point(9, 18);
+            panel12.Location = new Point(3, 15);
             panel12.Name = "panel12";
             panel12.Size = new Size(1172, 583);
             panel12.TabIndex = 34;
             // 
-            // dataGridView1
+            // dgvPermisosRol
             // 
-            dataGridView1.AllowUserToAddRows = false;
-            dataGridView1.AllowUserToDeleteRows = false;
-            dataGridViewCellStyle1.BackColor = Color.WhiteSmoke;
-            dataGridView1.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
-            dataGridView1.BackgroundColor = SystemColors.Window;
-            dataGridView1.BorderStyle = BorderStyle.None;
-            dataGridView1.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
-            dataGridView1.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = Color.LightSteelBlue;
-            dataGridViewCellStyle2.Font = new Font("Mongolian Baiti", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle2.ForeColor = Color.Black;
-            dataGridViewCellStyle2.SelectionBackColor = Color.LightSteelBlue;
-            dataGridViewCellStyle2.SelectionForeColor = Color.Black;
-            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.True;
-            dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
-            dataGridView1.ColumnHeadersHeight = 32;
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            dataGridView1.Columns.AddRange(new DataGridViewColumn[] { dataGridViewTextBoxColumn1, dataGridViewTextBoxColumn2, dataGridViewTextBoxColumn3, dataGridViewTextBoxColumn4 });
-            dataGridView1.EnableHeadersVisualStyles = false;
-            dataGridView1.GridColor = SystemColors.ButtonHighlight;
-            dataGridView1.Location = new Point(3, 66);
-            dataGridView1.MultiSelect = false;
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.ReadOnly = true;
-            dataGridView1.RowHeadersVisible = false;
-            dataGridView1.RowHeadersWidth = 51;
-            dataGridView1.RowTemplate.Height = 28;
-            dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dataGridView1.Size = new Size(1166, 517);
-            dataGridView1.TabIndex = 28;
+            dgvPermisosRol.AllowUserToAddRows = false;
+            dgvPermisosRol.AllowUserToDeleteRows = false;
+            dataGridViewCellStyle7.BackColor = Color.WhiteSmoke;
+            dgvPermisosRol.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle7;
+            dgvPermisosRol.BackgroundColor = SystemColors.Window;
+            dgvPermisosRol.BorderStyle = BorderStyle.None;
+            dgvPermisosRol.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
+            dgvPermisosRol.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle8.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle8.BackColor = Color.LightSteelBlue;
+            dataGridViewCellStyle8.Font = new Font("Mongolian Baiti", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle8.ForeColor = Color.Black;
+            dataGridViewCellStyle8.SelectionBackColor = Color.LightSteelBlue;
+            dataGridViewCellStyle8.SelectionForeColor = Color.Black;
+            dataGridViewCellStyle8.WrapMode = DataGridViewTriState.True;
+            dgvPermisosRol.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle8;
+            dgvPermisosRol.ColumnHeadersHeight = 32;
+            dgvPermisosRol.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            dgvPermisosRol.Columns.AddRange(new DataGridViewColumn[] { dataGridViewTextBoxColumn1, dataGridViewTextBoxColumn2, dataGridViewTextBoxColumn3, dataGridViewTextBoxColumn4 });
+            dgvPermisosRol.EnableHeadersVisualStyles = false;
+            dgvPermisosRol.GridColor = SystemColors.ButtonHighlight;
+            dgvPermisosRol.Location = new Point(3, 66);
+            dgvPermisosRol.MultiSelect = false;
+            dgvPermisosRol.Name = "dgvPermisosRol";
+            dgvPermisosRol.ReadOnly = true;
+            dgvPermisosRol.RowHeadersVisible = false;
+            dgvPermisosRol.RowHeadersWidth = 51;
+            dgvPermisosRol.RowTemplate.Height = 28;
+            dgvPermisosRol.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvPermisosRol.Size = new Size(1166, 517);
+            dgvPermisosRol.TabIndex = 28;
+            dgvPermisosRol.SelectionChanged += DgvPermisosRol_SelectionChanged;
             // 
             // dataGridViewTextBoxColumn1
             // 
@@ -323,16 +228,112 @@
             label19.TabIndex = 27;
             label19.Text = "Permisos por rol";
             // 
+            // btnRolesAccesos
+            // 
+            btnRolesAccesos.BackColor = Color.White;
+            btnRolesAccesos.Cursor = Cursors.Hand;
+            btnRolesAccesos.FlatAppearance.BorderSize = 0;
+            btnRolesAccesos.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            btnRolesAccesos.ForeColor = Color.FromArgb(31, 58, 95);
+            btnRolesAccesos.Location = new Point(297, 149);
+            btnRolesAccesos.Margin = new Padding(3, 4, 3, 4);
+            btnRolesAccesos.Name = "btnRolesAccesos";
+            btnRolesAccesos.Size = new Size(229, 47);
+            btnRolesAccesos.TabIndex = 11;
+            btnRolesAccesos.Text = "Roles y accesos";
+            btnRolesAccesos.UseVisualStyleBackColor = false;
+            btnRolesAccesos.Click += BtnRolesAccesos_Click;
+            // 
+            // panel3
+            // 
+            panel3.BackColor = Color.FromArgb(31, 58, 95);
+            panel3.Controls.Add(label4);
+            panel3.Controls.Add(label3);
+            panel3.Controls.Add(label2);
+            panel3.Location = new Point(-67, 0);
+            panel3.Name = "panel3";
+            panel3.Size = new Size(1268, 123);
+            panel3.TabIndex = 10;
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Font = new Font("Segoe UI Variable Display", 20F, FontStyle.Bold);
+            label4.ForeColor = SystemColors.ButtonHighlight;
+            label4.Location = new Point(99, 32);
+            label4.Name = "label4";
+            label4.Size = new Size(494, 46);
+            label4.TabIndex = 2;
+            label4.Text = "Gestion de usuarios y lectores";
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Font = new Font("Palatino Linotype", 7F, FontStyle.Bold);
+            label3.ForeColor = SystemColors.ButtonHighlight;
+            label3.Location = new Point(109, 17);
+            label3.Name = "label3";
+            label3.Size = new Size(228, 17);
+            label3.TabIndex = 1;
+            label3.Text = "ADMINISTRACION DE BIBLIOTECA";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Segoe UI", 8F);
+            label2.ForeColor = Color.FromArgb(224, 224, 224);
+            label2.Location = new Point(109, 78);
+            label2.Name = "label2";
+            label2.Size = new Size(359, 19);
+            label2.TabIndex = 0;
+            label2.Text = "Administra personas, credenciales y acceso a tu biblioteca";
+            // 
+            // btnUsuariosLectores
+            // 
+            btnUsuariosLectores.BackColor = Color.FromArgb(219, 229, 237);
+            btnUsuariosLectores.Cursor = Cursors.Hand;
+            btnUsuariosLectores.FlatAppearance.BorderSize = 0;
+            btnUsuariosLectores.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            btnUsuariosLectores.ForeColor = Color.FromArgb(31, 58, 95);
+            btnUsuariosLectores.Location = new Point(32, 149);
+            btnUsuariosLectores.Margin = new Padding(3, 4, 3, 4);
+            btnUsuariosLectores.Name = "btnUsuariosLectores";
+            btnUsuariosLectores.Size = new Size(229, 47);
+            btnUsuariosLectores.TabIndex = 4;
+            btnUsuariosLectores.Text = "Usuarios y lectores";
+            btnUsuariosLectores.UseVisualStyleBackColor = false;
+            btnUsuariosLectores.Click += BtnUsuariosLectores_Click;
+            // 
+            // pnlVistaUsuarios
+            // 
+            pnlVistaUsuarios.Controls.Add(panel11);
+            pnlVistaUsuarios.Controls.Add(label17);
+            pnlVistaUsuarios.Controls.Add(label16);
+            pnlVistaUsuarios.Controls.Add(cmbFiltroEstado);
+            pnlVistaUsuarios.Controls.Add(cmbFiltroRol);
+            pnlVistaUsuarios.Controls.Add(panel9);
+            pnlVistaUsuarios.Controls.Add(label15);
+            pnlVistaUsuarios.Controls.Add(panel2);
+            pnlVistaUsuarios.Controls.Add(panel4);
+            pnlVistaUsuarios.Controls.Add(panel5);
+            pnlVistaUsuarios.Controls.Add(panel1);
+            pnlVistaUsuarios.Location = new Point(3, 209);
+            pnlVistaUsuarios.Name = "pnlVistaUsuarios";
+            pnlVistaUsuarios.Size = new Size(1198, 631);
+            pnlVistaUsuarios.TabIndex = 16;
+            pnlVistaUsuarios.Paint += pnlVistaUsuarios_Paint;
+            // 
             // panel11
             // 
             panel11.BackColor = Color.White;
+            panel11.Controls.Add(pnlVistaRoles);
             panel11.Controls.Add(pictureBox4);
             panel11.Controls.Add(btnEliminar);
             panel11.Controls.Add(pictureBox3);
-            panel11.Controls.Add(btnActualizar);
+            panel11.Controls.Add(btnModificar);
             panel11.Controls.Add(pictureBox2);
-            panel11.Controls.Add(btnCrear);
-            panel11.Controls.Add(dgvLibros);
+            panel11.Controls.Add(btnRegistrar);
+            panel11.Controls.Add(dgvDirectorio);
             panel11.Controls.Add(label18);
             panel11.Location = new Point(28, 241);
             panel11.Name = "panel11";
@@ -363,6 +364,7 @@
             btnEliminar.TabIndex = 33;
             btnEliminar.Text = "   Eliminar";
             btnEliminar.UseVisualStyleBackColor = false;
+            btnEliminar.Click += BtnAccionFila_Click;
             // 
             // pictureBox3
             // 
@@ -375,19 +377,20 @@
             pictureBox3.TabIndex = 32;
             pictureBox3.TabStop = false;
             // 
-            // btnActualizar
+            // btnModificar
             // 
-            btnActualizar.BackColor = Color.FromArgb(47, 93, 140);
-            btnActualizar.Cursor = Cursors.Hand;
-            btnActualizar.FlatAppearance.BorderColor = Color.FromArgb(31, 58, 95);
-            btnActualizar.FlatStyle = FlatStyle.Flat;
-            btnActualizar.ForeColor = Color.White;
-            btnActualizar.Location = new Point(879, 11);
-            btnActualizar.Name = "btnActualizar";
-            btnActualizar.Size = new Size(122, 38);
-            btnActualizar.TabIndex = 31;
-            btnActualizar.Text = "     Modificar";
-            btnActualizar.UseVisualStyleBackColor = false;
+            btnModificar.BackColor = Color.FromArgb(47, 93, 140);
+            btnModificar.Cursor = Cursors.Hand;
+            btnModificar.FlatAppearance.BorderColor = Color.FromArgb(31, 58, 95);
+            btnModificar.FlatStyle = FlatStyle.Flat;
+            btnModificar.ForeColor = Color.White;
+            btnModificar.Location = new Point(879, 11);
+            btnModificar.Name = "btnModificar";
+            btnModificar.Size = new Size(122, 38);
+            btnModificar.TabIndex = 31;
+            btnModificar.Text = "     Modificar";
+            btnModificar.UseVisualStyleBackColor = false;
+            btnModificar.Click += BtnAccionFila_Click;
             // 
             // pictureBox2
             // 
@@ -400,53 +403,54 @@
             pictureBox2.TabIndex = 30;
             pictureBox2.TabStop = false;
             // 
-            // btnCrear
+            // btnRegistrar
             // 
-            btnCrear.BackColor = Color.FromArgb(31, 58, 95);
-            btnCrear.Cursor = Cursors.Hand;
-            btnCrear.FlatAppearance.BorderSize = 0;
-            btnCrear.FlatStyle = FlatStyle.Flat;
-            btnCrear.ForeColor = Color.White;
-            btnCrear.Location = new Point(751, 12);
-            btnCrear.Name = "btnCrear";
-            btnCrear.Size = new Size(122, 38);
-            btnCrear.TabIndex = 29;
-            btnCrear.Text = "     Registrar";
-            btnCrear.UseVisualStyleBackColor = false;
+            btnRegistrar.BackColor = Color.FromArgb(31, 58, 95);
+            btnRegistrar.Cursor = Cursors.Hand;
+            btnRegistrar.FlatAppearance.BorderSize = 0;
+            btnRegistrar.FlatStyle = FlatStyle.Flat;
+            btnRegistrar.ForeColor = Color.White;
+            btnRegistrar.Location = new Point(751, 12);
+            btnRegistrar.Name = "btnRegistrar";
+            btnRegistrar.Size = new Size(122, 38);
+            btnRegistrar.TabIndex = 29;
+            btnRegistrar.Text = "     Registrar";
+            btnRegistrar.UseVisualStyleBackColor = false;
             // 
-            // dgvLibros
+            // dgvDirectorio
             // 
-            dgvLibros.AllowUserToAddRows = false;
-            dgvLibros.AllowUserToDeleteRows = false;
-            dataGridViewCellStyle3.BackColor = Color.WhiteSmoke;
-            dgvLibros.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle3;
-            dgvLibros.BackgroundColor = SystemColors.Window;
-            dgvLibros.BorderStyle = BorderStyle.None;
-            dgvLibros.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
-            dgvLibros.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle4.BackColor = Color.LightSteelBlue;
-            dataGridViewCellStyle4.Font = new Font("Mongolian Baiti", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle4.ForeColor = Color.Black;
-            dataGridViewCellStyle4.SelectionBackColor = Color.LightSteelBlue;
-            dataGridViewCellStyle4.SelectionForeColor = Color.Black;
-            dataGridViewCellStyle4.WrapMode = DataGridViewTriState.True;
-            dgvLibros.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle4;
-            dgvLibros.ColumnHeadersHeight = 32;
-            dgvLibros.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            dgvLibros.Columns.AddRange(new DataGridViewColumn[] { colIsbn, colTitulo, colAutor, colCategoria, colEditorial, colEjemplares });
-            dgvLibros.EnableHeadersVisualStyles = false;
-            dgvLibros.GridColor = SystemColors.ButtonHighlight;
-            dgvLibros.Location = new Point(0, 66);
-            dgvLibros.MultiSelect = false;
-            dgvLibros.Name = "dgvLibros";
-            dgvLibros.ReadOnly = true;
-            dgvLibros.RowHeadersVisible = false;
-            dgvLibros.RowHeadersWidth = 51;
-            dgvLibros.RowTemplate.Height = 28;
-            dgvLibros.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvLibros.Size = new Size(1143, 294);
-            dgvLibros.TabIndex = 28;
+            dgvDirectorio.AllowUserToAddRows = false;
+            dgvDirectorio.AllowUserToDeleteRows = false;
+            dataGridViewCellStyle5.BackColor = Color.WhiteSmoke;
+            dgvDirectorio.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle5;
+            dgvDirectorio.BackgroundColor = SystemColors.Window;
+            dgvDirectorio.BorderStyle = BorderStyle.None;
+            dgvDirectorio.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
+            dgvDirectorio.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle6.BackColor = Color.LightSteelBlue;
+            dataGridViewCellStyle6.Font = new Font("Mongolian Baiti", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle6.ForeColor = Color.Black;
+            dataGridViewCellStyle6.SelectionBackColor = Color.LightSteelBlue;
+            dataGridViewCellStyle6.SelectionForeColor = Color.Black;
+            dataGridViewCellStyle6.WrapMode = DataGridViewTriState.True;
+            dgvDirectorio.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle6;
+            dgvDirectorio.ColumnHeadersHeight = 32;
+            dgvDirectorio.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            dgvDirectorio.Columns.AddRange(new DataGridViewColumn[] { colIsbn, colTitulo, colAutor, colCategoria, colEditorial, colEjemplares });
+            dgvDirectorio.EnableHeadersVisualStyles = false;
+            dgvDirectorio.GridColor = SystemColors.ButtonHighlight;
+            dgvDirectorio.Location = new Point(0, 66);
+            dgvDirectorio.MultiSelect = false;
+            dgvDirectorio.Name = "dgvDirectorio";
+            dgvDirectorio.ReadOnly = true;
+            dgvDirectorio.RowHeadersVisible = false;
+            dgvDirectorio.RowHeadersWidth = 51;
+            dgvDirectorio.RowTemplate.Height = 28;
+            dgvDirectorio.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvDirectorio.Size = new Size(1143, 294);
+            dgvDirectorio.TabIndex = 28;
+            dgvDirectorio.SelectionChanged += DgvDirectorio_SelectionChanged;
             // 
             // colIsbn
             // 
@@ -539,43 +543,45 @@
             label16.TabIndex = 31;
             label16.Text = "Rol";
             // 
-            // comboBox2
+            // cmbFiltroEstado
             // 
-            comboBox2.FlatStyle = FlatStyle.Popup;
-            comboBox2.FormattingEnabled = true;
-            comboBox2.Location = new Point(935, 192);
-            comboBox2.Name = "comboBox2";
-            comboBox2.Size = new Size(236, 28);
-            comboBox2.TabIndex = 30;
-            comboBox2.Text = "  Todos";
+            cmbFiltroEstado.FlatStyle = FlatStyle.Popup;
+            cmbFiltroEstado.FormattingEnabled = true;
+            cmbFiltroEstado.Location = new Point(935, 192);
+            cmbFiltroEstado.Name = "cmbFiltroEstado";
+            cmbFiltroEstado.Size = new Size(236, 28);
+            cmbFiltroEstado.TabIndex = 30;
+            cmbFiltroEstado.Text = "  Todos";
             // 
-            // comboBox1
+            // cmbFiltroRol
             // 
-            comboBox1.FlatStyle = FlatStyle.Popup;
-            comboBox1.FormattingEnabled = true;
-            comboBox1.Location = new Point(684, 192);
-            comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(236, 28);
-            comboBox1.TabIndex = 29;
-            comboBox1.Text = "  Todos los roles";
+            cmbFiltroRol.FlatStyle = FlatStyle.Popup;
+            cmbFiltroRol.FormattingEnabled = true;
+            cmbFiltroRol.Location = new Point(684, 192);
+            cmbFiltroRol.Name = "cmbFiltroRol";
+            cmbFiltroRol.Size = new Size(236, 28);
+            cmbFiltroRol.TabIndex = 29;
+            cmbFiltroRol.Text = "  Todos los roles";
+            cmbFiltroRol.SelectedIndexChanged += Filtro_SelectedIndexChanged;
             // 
             // panel9
             // 
             panel9.BackColor = Color.White;
-            panel9.Controls.Add(textBox1);
+            panel9.Controls.Add(txtBuscarDirectorio);
             panel9.Controls.Add(pictureBox1);
             panel9.Location = new Point(32, 192);
             panel9.Name = "panel9";
             panel9.Size = new Size(637, 33);
             panel9.TabIndex = 28;
             // 
-            // textBox1
+            // txtBuscarDirectorio
             // 
-            textBox1.BorderStyle = BorderStyle.None;
-            textBox1.Location = new Point(65, 8);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(569, 20);
-            textBox1.TabIndex = 1;
+            txtBuscarDirectorio.BorderStyle = BorderStyle.None;
+            txtBuscarDirectorio.Location = new Point(65, 8);
+            txtBuscarDirectorio.Name = "txtBuscarDirectorio";
+            txtBuscarDirectorio.Size = new Size(569, 20);
+            txtBuscarDirectorio.TabIndex = 1;
+            txtBuscarDirectorio.TextChanged += TxtBuscarDirectorio_TextChanged;
             // 
             // pictureBox1
             // 
@@ -787,30 +793,30 @@
             label6.Size = new Size(80, 10);
             label6.TabIndex = 27;
             // 
-            // FrmRegistro
+            // FrmUsuarios
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1201, 840);
             Controls.Add(pnlContenedor);
-            Name = "FrmRegistro";
+            Name = "FrmUsuarios";
             Text = "FrmUsuarios";
             Load += FrmRegistro_Load;
             pnlContenedor.ResumeLayout(false);
+            pnlVistaRoles.ResumeLayout(false);
+            panel12.ResumeLayout(false);
+            panel12.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvPermisosRol).EndInit();
             panel3.ResumeLayout(false);
             panel3.PerformLayout();
             pnlVistaUsuarios.ResumeLayout(false);
             pnlVistaUsuarios.PerformLayout();
-            pnlVistaRoles.ResumeLayout(false);
-            panel12.ResumeLayout(false);
-            panel12.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             panel11.ResumeLayout(false);
             panel11.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
-            ((System.ComponentModel.ISupportInitialize)dgvLibros).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvDirectorio).EndInit();
             panel9.ResumeLayout(false);
             panel9.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
@@ -828,13 +834,13 @@
         #endregion
 
         private Panel pnlContenedor;
-        private Button btnUsuarios;
+        private Button btnUsuariosLectores;
         private Panel panel3;
         private Label label4;
         private Label label3;
         private Label label2;
         private Panel panel4;
-        private Button btnRoles;
+        private Button btnRolesAccesos;
         private Panel panel2;
         private Label label7;
         private Panel panel1;
@@ -854,17 +860,17 @@
         private Label label13;
         private Label label14;
         private Panel pnlVistaUsuarios;
-        private ComboBox comboBox1;
+        private ComboBox cmbFiltroRol;
         private Panel panel9;
-        private TextBox textBox1;
+        private TextBox txtBuscarDirectorio;
         private PictureBox pictureBox1;
         private Label label15;
         private Label label17;
         private Label label16;
-        private ComboBox comboBox2;
+        private ComboBox cmbFiltroEstado;
         private Panel panel11;
         private Label label18;
-        private DataGridView dgvLibros;
+        private DataGridView dgvDirectorio;
         private DataGridViewTextBoxColumn colIsbn;
         private DataGridViewTextBoxColumn colTitulo;
         private DataGridViewTextBoxColumn colAutor;
@@ -873,11 +879,11 @@
         private DataGridViewTextBoxColumn colEjemplares;
         private Panel pnlVistaRoles;
         private PictureBox pictureBox2;
-        private Button btnCrear;
+        private Button btnRegistrar;
         private PictureBox pictureBox3;
-        private Button btnActualizar;
+        private Button btnModificar;
         private Panel panel12;
-        private DataGridView dataGridView1;
+        private DataGridView dgvPermisosRol;
         private Label label19;
         private PictureBox pictureBox4;
         private Button btnEliminar;
