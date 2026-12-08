@@ -36,6 +36,11 @@
             label4 = new Label();
             label3 = new Label();
             panel2 = new Panel();
+            panel4 = new Panel();
+            dateTimePicker1 = new DateTimePicker();
+            label5 = new Label();
+            panel14 = new Panel();
+            dtpFechaPublicacion = new DateTimePicker();
             panel5 = new Panel();
             cboAutor = new ComboBox();
             label1 = new Label();
@@ -46,32 +51,27 @@
             lblCategoria = new Label();
             lblCriterio = new Label();
             panel11 = new Panel();
+            pictureBox1 = new PictureBox();
+            button1 = new Button();
             dgvResultados = new DataGridView();
-            label2 = new Label();
-            panel14 = new Panel();
-            dtpFechaPublicacion = new DateTimePicker();
-            panel4 = new Panel();
-            dateTimePicker1 = new DateTimePicker();
-            label5 = new Label();
             colIsbn = new DataGridViewTextBoxColumn();
             colTitulo = new DataGridViewTextBoxColumn();
             colAutor = new DataGridViewTextBoxColumn();
             colCategoria = new DataGridViewTextBoxColumn();
             colEditorial = new DataGridViewTextBoxColumn();
             colEjemplares = new DataGridViewTextBoxColumn();
-            button1 = new Button();
-            pictureBox1 = new PictureBox();
+            label2 = new Label();
             panel1.SuspendLayout();
             panel3.SuspendLayout();
             panel2.SuspendLayout();
+            panel4.SuspendLayout();
+            panel14.SuspendLayout();
             panel5.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
             panel11.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvResultados).BeginInit();
-            panel14.SuspendLayout();
-            panel4.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgvResultados).BeginInit();
             SuspendLayout();
             // 
             // panel1
@@ -82,7 +82,7 @@
             panel1.Controls.Add(panel11);
             panel1.Location = new Point(-9, -1);
             panel1.Name = "panel1";
-            panel1.Size = new Size(1211, 821);
+            panel1.Size = new Size(1211, 849);
             panel1.TabIndex = 4;
             // 
             // panel3
@@ -135,6 +135,54 @@
             panel2.Name = "panel2";
             panel2.Size = new Size(1130, 174);
             panel2.TabIndex = 19;
+            // 
+            // panel4
+            // 
+            panel4.BackColor = Color.FromArgb(203, 213, 225);
+            panel4.Controls.Add(dateTimePicker1);
+            panel4.Location = new Point(632, 85);
+            panel4.Name = "panel4";
+            panel4.Size = new Size(221, 48);
+            panel4.TabIndex = 76;
+            // 
+            // dateTimePicker1
+            // 
+            dateTimePicker1.CalendarTitleForeColor = SystemColors.ActiveCaption;
+            dateTimePicker1.CalendarTrailingForeColor = Color.FromArgb(203, 213, 225);
+            dateTimePicker1.Format = DateTimePickerFormat.Short;
+            dateTimePicker1.Location = new Point(14, 11);
+            dateTimePicker1.Name = "dateTimePicker1";
+            dateTimePicker1.Size = new Size(195, 27);
+            dateTimePicker1.TabIndex = 12;
+            // 
+            // label5
+            // 
+            label5.AutoSize = true;
+            label5.Font = new Font("Microsoft Tai Le", 10F, FontStyle.Bold);
+            label5.Location = new Point(632, 59);
+            label5.Name = "label5";
+            label5.Size = new Size(55, 22);
+            label5.TabIndex = 75;
+            label5.Text = "Hasta";
+            // 
+            // panel14
+            // 
+            panel14.BackColor = Color.FromArgb(203, 213, 225);
+            panel14.Controls.Add(dtpFechaPublicacion);
+            panel14.Location = new Point(395, 85);
+            panel14.Name = "panel14";
+            panel14.Size = new Size(221, 48);
+            panel14.TabIndex = 74;
+            // 
+            // dtpFechaPublicacion
+            // 
+            dtpFechaPublicacion.CalendarTitleForeColor = SystemColors.ActiveCaption;
+            dtpFechaPublicacion.CalendarTrailingForeColor = Color.FromArgb(203, 213, 225);
+            dtpFechaPublicacion.Format = DateTimePickerFormat.Short;
+            dtpFechaPublicacion.Location = new Point(14, 11);
+            dtpFechaPublicacion.Name = "dtpFechaPublicacion";
+            dtpFechaPublicacion.Size = new Size(195, 27);
+            dtpFechaPublicacion.TabIndex = 12;
             // 
             // panel5
             // 
@@ -248,6 +296,32 @@
             panel11.Size = new Size(1130, 414);
             panel11.TabIndex = 18;
             // 
+            // pictureBox1
+            // 
+            pictureBox1.BackColor = Color.White;
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(955, 24);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(20, 21);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 43;
+            pictureBox1.TabStop = false;
+            // 
+            // button1
+            // 
+            button1.BackColor = Color.White;
+            button1.Cursor = Cursors.Hand;
+            button1.FlatAppearance.BorderColor = Color.FromArgb(31, 58, 95);
+            button1.FlatStyle = FlatStyle.Popup;
+            button1.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            button1.ForeColor = Color.FromArgb(47, 93, 140);
+            button1.Location = new Point(943, 16);
+            button1.Name = "button1";
+            button1.Size = new Size(159, 38);
+            button1.TabIndex = 40;
+            button1.Text = "     Exportar PDF";
+            button1.UseVisualStyleBackColor = false;
+            // 
             // dgvResultados
             // 
             dgvResultados.AllowUserToAddRows = false;
@@ -283,65 +357,6 @@
             dgvResultados.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dgvResultados.Size = new Size(1103, 324);
             dgvResultados.TabIndex = 17;
-            // 
-            // label2
-            // 
-            label2.AutoSize = true;
-            label2.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label2.ForeColor = Color.FromArgb(31, 58, 95);
-            label2.Location = new Point(10, 12);
-            label2.Name = "label2";
-            label2.Size = new Size(236, 28);
-            label2.TabIndex = 16;
-            label2.Text = "Vista previa del reporte";
-            // 
-            // panel14
-            // 
-            panel14.BackColor = Color.FromArgb(203, 213, 225);
-            panel14.Controls.Add(dtpFechaPublicacion);
-            panel14.Location = new Point(395, 85);
-            panel14.Name = "panel14";
-            panel14.Size = new Size(221, 48);
-            panel14.TabIndex = 74;
-            // 
-            // dtpFechaPublicacion
-            // 
-            dtpFechaPublicacion.CalendarTitleForeColor = SystemColors.ActiveCaption;
-            dtpFechaPublicacion.CalendarTrailingForeColor = Color.FromArgb(203, 213, 225);
-            dtpFechaPublicacion.Format = DateTimePickerFormat.Short;
-            dtpFechaPublicacion.Location = new Point(14, 11);
-            dtpFechaPublicacion.Name = "dtpFechaPublicacion";
-            dtpFechaPublicacion.Size = new Size(195, 27);
-            dtpFechaPublicacion.TabIndex = 12;
-            // 
-            // panel4
-            // 
-            panel4.BackColor = Color.FromArgb(203, 213, 225);
-            panel4.Controls.Add(dateTimePicker1);
-            panel4.Location = new Point(632, 85);
-            panel4.Name = "panel4";
-            panel4.Size = new Size(221, 48);
-            panel4.TabIndex = 76;
-            // 
-            // dateTimePicker1
-            // 
-            dateTimePicker1.CalendarTitleForeColor = SystemColors.ActiveCaption;
-            dateTimePicker1.CalendarTrailingForeColor = Color.FromArgb(203, 213, 225);
-            dateTimePicker1.Format = DateTimePickerFormat.Short;
-            dateTimePicker1.Location = new Point(14, 11);
-            dateTimePicker1.Name = "dateTimePicker1";
-            dateTimePicker1.Size = new Size(195, 27);
-            dateTimePicker1.TabIndex = 12;
-            // 
-            // label5
-            // 
-            label5.AutoSize = true;
-            label5.Font = new Font("Microsoft Tai Le", 10F, FontStyle.Bold);
-            label5.Location = new Point(632, 59);
-            label5.Name = "label5";
-            label5.Size = new Size(55, 22);
-            label5.TabIndex = 75;
-            label5.Text = "Hasta";
             // 
             // colIsbn
             // 
@@ -403,37 +418,22 @@
             colEjemplares.ReadOnly = true;
             colEjemplares.Width = 170;
             // 
-            // button1
+            // label2
             // 
-            button1.BackColor = Color.White;
-            button1.Cursor = Cursors.Hand;
-            button1.FlatAppearance.BorderColor = Color.FromArgb(31, 58, 95);
-            button1.FlatStyle = FlatStyle.Popup;
-            button1.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button1.ForeColor = Color.FromArgb(47, 93, 140);
-            button1.Location = new Point(943, 16);
-            button1.Name = "button1";
-            button1.Size = new Size(159, 38);
-            button1.TabIndex = 40;
-            button1.Text = "     Exportar PDF";
-            button1.UseVisualStyleBackColor = false;
-            // 
-            // pictureBox1
-            // 
-            pictureBox1.BackColor = Color.White;
-            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(955, 24);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(20, 21);
-            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox1.TabIndex = 43;
-            pictureBox1.TabStop = false;
+            label2.AutoSize = true;
+            label2.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.ForeColor = Color.FromArgb(31, 58, 95);
+            label2.Location = new Point(10, 12);
+            label2.Name = "label2";
+            label2.Size = new Size(236, 28);
+            label2.TabIndex = 16;
+            label2.Text = "Vista previa del reporte";
             // 
             // FrmReportes
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1193, 797);
+            ClientSize = new Size(1201, 840);
             Controls.Add(panel1);
             Name = "FrmReportes";
             Text = "Reportes";
@@ -443,15 +443,15 @@
             panel3.PerformLayout();
             panel2.ResumeLayout(false);
             panel2.PerformLayout();
+            panel4.ResumeLayout(false);
+            panel14.ResumeLayout(false);
             panel5.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
             panel11.ResumeLayout(false);
             panel11.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvResultados).EndInit();
-            panel14.ResumeLayout(false);
-            panel4.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvResultados).EndInit();
             ResumeLayout(false);
         }
 

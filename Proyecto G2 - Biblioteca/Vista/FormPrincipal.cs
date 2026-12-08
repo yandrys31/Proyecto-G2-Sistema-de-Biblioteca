@@ -88,5 +88,10 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
         {
             AbrirFormularioHijo(new FrmSancionesNotificaciones());
         }
+
+        private void FormPrincipal_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

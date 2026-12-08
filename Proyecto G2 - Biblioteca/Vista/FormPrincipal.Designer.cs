@@ -49,20 +49,20 @@
             mnuLibros.DropDownItems.AddRange(new ToolStripItem[] { mnuLibrosGestion, MnuLibrosBusqueda });
             mnuLibros.ForeColor = Color.Black;
             mnuLibros.Name = "mnuLibros";
-            mnuLibros.Size = new Size(63, 24);
+            mnuLibros.Size = new Size(63, 26);
             mnuLibros.Text = "Libros";
             // 
             // mnuLibrosGestion
             // 
             mnuLibrosGestion.Name = "mnuLibrosGestion";
-            mnuLibrosGestion.Size = new Size(224, 26);
+            mnuLibrosGestion.Size = new Size(222, 26);
             mnuLibrosGestion.Text = "Gestion de Libros";
             mnuLibrosGestion.Click += mnuLibrosGestion_Click;
             // 
             // MnuLibrosBusqueda
             // 
             MnuLibrosBusqueda.Name = "MnuLibrosBusqueda";
-            MnuLibrosBusqueda.Size = new Size(224, 26);
+            MnuLibrosBusqueda.Size = new Size(222, 26);
             MnuLibrosBusqueda.Text = "Busqueda de Libros";
             MnuLibrosBusqueda.Click += MnuLibrosBusqueda_Click;
             // 
@@ -72,7 +72,7 @@
             menuStrip1.Items.AddRange(new ToolStripItem[] { mnuLibros, prestamosYDevolucionesToolStripMenuItem, prestamosYDevolucionesToolStripMenuItem1, consultaYReportesToolStripMenuItem, sancionesYNotificaionesToolStripMenuItem });
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
-            menuStrip1.Size = new Size(1201, 28);
+            menuStrip1.Size = new Size(1243, 30);
             menuStrip1.TabIndex = 1;
             menuStrip1.Text = "menuStrip1";
             // 
@@ -81,7 +81,7 @@
             prestamosYDevolucionesToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { registrarUsuariosToolStripMenuItem, gestionUsuariosToolStripMenuItem });
             prestamosYDevolucionesToolStripMenuItem.ForeColor = Color.Black;
             prestamosYDevolucionesToolStripMenuItem.Name = "prestamosYDevolucionesToolStripMenuItem";
-            prestamosYDevolucionesToolStripMenuItem.Size = new Size(143, 24);
+            prestamosYDevolucionesToolStripMenuItem.Size = new Size(143, 26);
             prestamosYDevolucionesToolStripMenuItem.Text = "Usuario y Lectores";
             // 
             // registrarUsuariosToolStripMenuItem
@@ -102,7 +102,7 @@
             // 
             prestamosYDevolucionesToolStripMenuItem1.ForeColor = Color.Black;
             prestamosYDevolucionesToolStripMenuItem1.Name = "prestamosYDevolucionesToolStripMenuItem1";
-            prestamosYDevolucionesToolStripMenuItem1.Size = new Size(195, 24);
+            prestamosYDevolucionesToolStripMenuItem1.Size = new Size(195, 26);
             prestamosYDevolucionesToolStripMenuItem1.Text = "Prestamos y Devoluciones";
             prestamosYDevolucionesToolStripMenuItem1.Click += prestamosYDevolucionesToolStripMenuItem1_Click;
             // 
@@ -111,35 +111,36 @@
             consultaYReportesToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { consultaToolStripMenuItem, reportesToolStripMenuItem, catalogosToolStripMenuItem });
             consultaYReportesToolStripMenuItem.ForeColor = Color.Black;
             consultaYReportesToolStripMenuItem.Name = "consultaYReportesToolStripMenuItem";
-            consultaYReportesToolStripMenuItem.Size = new Size(154, 24);
+            consultaYReportesToolStripMenuItem.Size = new Size(154, 26);
             consultaYReportesToolStripMenuItem.Text = "Consulta y Reportes";
             // 
             // consultaToolStripMenuItem
             // 
             consultaToolStripMenuItem.Name = "consultaToolStripMenuItem";
-            consultaToolStripMenuItem.Size = new Size(224, 26);
+            consultaToolStripMenuItem.Size = new Size(159, 26);
             consultaToolStripMenuItem.Text = "Consultas";
             consultaToolStripMenuItem.Click += consultaToolStripMenuItem_Click;
             // 
             // reportesToolStripMenuItem
             // 
             reportesToolStripMenuItem.Name = "reportesToolStripMenuItem";
-            reportesToolStripMenuItem.Size = new Size(224, 26);
+            reportesToolStripMenuItem.Size = new Size(159, 26);
             reportesToolStripMenuItem.Text = "Reportes";
             reportesToolStripMenuItem.Click += reportesToolStripMenuItem_Click;
             // 
             // catalogosToolStripMenuItem
             // 
             catalogosToolStripMenuItem.Name = "catalogosToolStripMenuItem";
-            catalogosToolStripMenuItem.Size = new Size(224, 26);
+            catalogosToolStripMenuItem.Size = new Size(159, 26);
             catalogosToolStripMenuItem.Text = "Catalogos";
             catalogosToolStripMenuItem.Click += catalogosToolStripMenuItem_Click;
             // 
             // sancionesYNotificaionesToolStripMenuItem
             // 
+            sancionesYNotificaionesToolStripMenuItem.AutoSize = false;
             sancionesYNotificaionesToolStripMenuItem.ForeColor = Color.Black;
             sancionesYNotificaionesToolStripMenuItem.Name = "sancionesYNotificaionesToolStripMenuItem";
-            sancionesYNotificaionesToolStripMenuItem.Size = new Size(192, 24);
+            sancionesYNotificaionesToolStripMenuItem.Size = new Size(224, 26);
             sancionesYNotificaionesToolStripMenuItem.Text = "Sanciones y Notificaiones";
             sancionesYNotificaionesToolStripMenuItem.Click += sancionesYNotificaionesToolStripMenuItem_Click;
             // 
@@ -148,7 +149,7 @@
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
-            ClientSize = new Size(1201, 840);
+            ClientSize = new Size(1243, 976);
             Controls.Add(menuStrip1);
             ForeColor = Color.Black;
             IsMdiContainer = true;
@@ -157,6 +158,7 @@
             StartPosition = FormStartPosition.CenterScreen;
             Text = "SistemaBiblioteca";
             TransparencyKey = Color.FromArgb(64, 64, 64);
+            Load += FormPrincipal_Load;
             menuStrip1.ResumeLayout(false);
             menuStrip1.PerformLayout();
             ResumeLayout(false);
