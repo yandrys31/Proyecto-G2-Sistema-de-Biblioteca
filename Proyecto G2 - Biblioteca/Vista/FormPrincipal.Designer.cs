@@ -49,7 +49,7 @@
             mnuLibros.DropDownItems.AddRange(new ToolStripItem[] { mnuLibrosGestion, MnuLibrosBusqueda });
             mnuLibros.ForeColor = Color.Black;
             mnuLibros.Name = "mnuLibros";
-            mnuLibros.Size = new Size(51, 20);
+            mnuLibros.Size = new Size(63, 24);
             mnuLibros.Text = "Libros";
             // 
             // mnuLibrosGestion
@@ -81,7 +81,7 @@
             prestamosYDevolucionesToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { registrarUsuariosToolStripMenuItem, gestionUsuariosToolStripMenuItem });
             prestamosYDevolucionesToolStripMenuItem.ForeColor = Color.Black;
             prestamosYDevolucionesToolStripMenuItem.Name = "prestamosYDevolucionesToolStripMenuItem";
-            prestamosYDevolucionesToolStripMenuItem.Size = new Size(115, 20);
+            prestamosYDevolucionesToolStripMenuItem.Size = new Size(143, 24);
             prestamosYDevolucionesToolStripMenuItem.Text = "Usuario y Lectores";
             // 
             // registrarUsuariosToolStripMenuItem
@@ -102,7 +102,7 @@
             // 
             prestamosYDevolucionesToolStripMenuItem1.ForeColor = Color.Black;
             prestamosYDevolucionesToolStripMenuItem1.Name = "prestamosYDevolucionesToolStripMenuItem1";
-            prestamosYDevolucionesToolStripMenuItem1.Size = new Size(157, 20);
+            prestamosYDevolucionesToolStripMenuItem1.Size = new Size(195, 24);
             prestamosYDevolucionesToolStripMenuItem1.Text = "Prestamos y Devoluciones";
             prestamosYDevolucionesToolStripMenuItem1.Click += prestamosYDevolucionesToolStripMenuItem1_Click;
             // 
@@ -111,7 +111,7 @@
             consultaYReportesToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { consultaToolStripMenuItem, reportesToolStripMenuItem, catalogosToolStripMenuItem });
             consultaYReportesToolStripMenuItem.ForeColor = Color.Black;
             consultaYReportesToolStripMenuItem.Name = "consultaYReportesToolStripMenuItem";
-            consultaYReportesToolStripMenuItem.Size = new Size(124, 20);
+            consultaYReportesToolStripMenuItem.Size = new Size(154, 24);
             consultaYReportesToolStripMenuItem.Text = "Consulta y Reportes";
             // 
             // consultaToolStripMenuItem
@@ -139,13 +139,13 @@
             // 
             sancionesYNotificaionesToolStripMenuItem.ForeColor = Color.Black;
             sancionesYNotificaionesToolStripMenuItem.Name = "sancionesYNotificaionesToolStripMenuItem";
-            sancionesYNotificaionesToolStripMenuItem.Size = new Size(154, 20);
+            sancionesYNotificaionesToolStripMenuItem.Size = new Size(192, 24);
             sancionesYNotificaionesToolStripMenuItem.Text = "Sanciones y Notificaiones";
             sancionesYNotificaionesToolStripMenuItem.Click += sancionesYNotificaionesToolStripMenuItem_Click;
             // 
             // FormPrincipal
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
             ClientSize = new Size(1194, 911);
