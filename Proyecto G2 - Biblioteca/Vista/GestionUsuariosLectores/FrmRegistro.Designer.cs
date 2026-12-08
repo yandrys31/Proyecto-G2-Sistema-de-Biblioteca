@@ -202,7 +202,7 @@
             btnRegistrar.TabIndex = 1;
             btnRegistrar.Text = "     Registrar";
             btnRegistrar.UseVisualStyleBackColor = false;
-            btnRegistrar.Click += BtnRegistrar_Click;
+            btnRegistrar.Click += btnRegistrar_Click_1;
             // 
             // btnLimpiar
             // 
@@ -263,8 +263,8 @@
             txtUsuario.Size = new Size(385, 16);
             txtUsuario.TabIndex = 1;
             txtUsuario.TextChanged += TxtUsuario_TextChanged;
-            txtUsuario.KeyPress += TxtAlfanumericoSinEspacios_KeyPress;
-            txtUsuario.Validating += TxtObligatorio_Validating;
+            txtUsuario.KeyPress += txtUsuario_KeyPress;
+            txtUsuario.Validating += txtUsuario_Validating;
             // 
             // panel8
             // 
@@ -286,7 +286,7 @@
             txtTelefono.Name = "txtTelefono";
             txtTelefono.Size = new Size(385, 16);
             txtTelefono.TabIndex = 1;
-            txtTelefono.KeyPress += TxtSoloNumeros_KeyPress;
+            txtTelefono.KeyPress += txtTelefono_KeyPress;
             txtTelefono.Validating += TxtTelefono_Validating;
             // 
             // panel7
@@ -309,8 +309,8 @@
             txtDocumento.Name = "txtDocumento";
             txtDocumento.Size = new Size(385, 16);
             txtDocumento.TabIndex = 1;
-            txtDocumento.KeyPress += TxtSoloNumeros_KeyPress;
-            txtDocumento.Validating += TxtDocumento_Validating;
+            txtDocumento.KeyPress += txtDocumento_KeyPress;
+            txtDocumento.Validating += txtDocumento_Validating_1;
             // 
             // panel5
             // 
@@ -332,7 +332,7 @@
             txtCorreo.Name = "txtCorreo";
             txtCorreo.Size = new Size(385, 16);
             txtCorreo.TabIndex = 1;
-            txtCorreo.Validating += TxtCorreo_Validating;
+            txtCorreo.Validating += txtCorreo_Validating_1;
             // 
             // label23
             // 
@@ -437,9 +437,9 @@
             txtNombreCompleto.Name = "txtNombreCompleto";
             txtNombreCompleto.Size = new Size(385, 16);
             txtNombreCompleto.TabIndex = 1;
-            txtNombreCompleto.TextChanged += txtNombreCompleto_TextChanged;
-            txtNombreCompleto.KeyPress += TxtSoloLetrasEspacios_KeyPress;
-            txtNombreCompleto.Validating += TxtObligatorio_Validating;
+            txtNombreCompleto.TextChanged += CmbTipoRegistro_SelectedIndexChanged;
+            txtNombreCompleto.KeyPress += txtNombreCompleto_KeyPress;
+            txtNombreCompleto.Validating += txtNombreCompleto_Validating;
             // 
             // panel6
             // 
@@ -461,8 +461,8 @@
             cmbTipoRegistro.Size = new Size(386, 23);
             cmbTipoRegistro.TabIndex = 48;
             cmbTipoRegistro.Text = "  Seleccionar una opcion";
-            cmbTipoRegistro.SelectedIndexChanged += CmbTipoRegistro_SelectedIndexChanged;
-            cmbTipoRegistro.Validating += CmbObligatorio_Validating;
+            cmbTipoRegistro.SelectedIndexChanged += cmbTipoRegistro_SelectedIndexChanged_1;
+            cmbTipoRegistro.Validating += cmbTipoRegistro_Validating;
             // 
             // panel10
             // 
@@ -499,7 +499,7 @@
             txtEstadoLector.Name = "txtEstadoLector";
             txtEstadoLector.Size = new Size(385, 16);
             txtEstadoLector.TabIndex = 1;
-            txtEstadoLector.Validating += TxtObligatorio_Validating;
+            txtEstadoLector.Validating += txtEstadoLector_Validating;
             // 
             // panel11
             // 
@@ -522,7 +522,7 @@
             cmbRol.TabIndex = 48;
             cmbRol.Text = "  Seleccionar una opcion";
             cmbRol.SelectedIndexChanged += CmbRol_SelectedIndexChanged;
-            cmbRol.Validating += CmbObligatorio_Validating;
+            cmbRol.Validating += cmbRol_Validating;
             // 
             // label26
             // 

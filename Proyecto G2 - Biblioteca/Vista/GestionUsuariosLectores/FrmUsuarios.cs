@@ -49,7 +49,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores
             RedondeoHelper.Redondear(btnEliminar, 15);
 
 
-            MostrarPanel(true); 
+            MostrarPanel(true);
         }
         private void MostrarPanel(bool mostrarUsuarios)
         {
@@ -61,7 +61,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores
             else
                 pnlVistaRoles.BringToFront();
 
-            
+
             btnUsuariosLectores.BackColor = mostrarUsuarios
                 ? ColorTranslator.FromHtml("#DCE4EE")
                 : ColorTranslator.FromHtml("#F6F1E7");
@@ -181,6 +181,80 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores
             {
                 errorProvider1.SetError(dgvDirectorio, "");
                 errorProvider1.SetError(dgvDirectorio, "");
+            }
+        }
+
+        private void cmbFiltroRol_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if (cmbFiltroRol.SelectedIndex < 0)
+            {
+                errorProvider1.SetError(cmbFiltroRol, "Seleccione una opción válida del filtro.");
+            }
+            else
+            {
+                errorProvider1.SetError(cmbFiltroRol, "");
+            }
+        }
+
+        private void cmbFiltroEstado_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if (cmbFiltroEstado.SelectedIndex < 0)
+            {
+                errorProvider1.SetError(cmbFiltroEstado, "Seleccione una opción válida del filtro.");
+            }
+            else
+            {
+                errorProvider1.SetError(cmbFiltroEstado, "");
+            }
+        }
+
+        private void dgvDirectorio_SelectionChanged_1(object sender, EventArgs e)
+        {
+            bool hayFilaSeleccionada = dgvDirectorio.CurrentRow != null && dgvDirectorio.SelectedRows.Count > 0;
+            btnModificar.Enabled = hayFilaSeleccionada;
+            btnEliminar.Enabled = hayFilaSeleccionada;
+
+            if (hayFilaSeleccionada)
+            {
+                errorProvider1.SetError(dgvDirectorio, "");
+            }
+        }
+
+        private void btnModificar_Click(object sender, EventArgs e)
+        {
+            if (dgvDirectorio.CurrentRow == null || dgvDirectorio.SelectedRows.Count == 0)
+            {
+                errorProvider1.SetError(dgvDirectorio, "Seleccione un usuario o lector en el directorio.");
+                MessageBox.Show("Debe seleccionar un registro de la tabla antes de continuar.", "Validación",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            errorProvider1.SetError(dgvDirectorio, "");
+        }
+
+        private void btnEliminar_Click(object sender, EventArgs e)
+        {
+            if (dgvDirectorio.CurrentRow == null || dgvDirectorio.SelectedRows.Count == 0)
+            {
+                errorProvider1.SetError(dgvDirectorio, "Seleccione un usuario o lector en el directorio.");
+                MessageBox.Show("Debe seleccionar un registro de la tabla antes de continuar.", "Validación",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            errorProvider1.SetError(dgvDirectorio, "");
+        }
+
+        private void dgvPermisosRol_SelectionChanged_1(object sender, EventArgs e)
+        {
+            if (dgvPermisosRol.CurrentRow == null)
+            {
+                errorProvider1.SetError(dgvPermisosRol, "Seleccione una función del sistema para revisar sus permisos.");
+            }
+            else
+            {
+                errorProvider1.SetError(dgvPermisosRol, "");
             }
         }
     }

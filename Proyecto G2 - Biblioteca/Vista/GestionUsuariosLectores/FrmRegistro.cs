@@ -55,10 +55,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores
         // 2. Solo números
         private void TxtSoloNumeros_KeyPress(object sender, KeyPressEventArgs e)
         {
-            if (!char.IsControl(e.KeyChar) && !char.IsDigit(e.KeyChar))
-            {
-                e.Handled = true;
-            }
+
         }
 
         // 3. Alfanumérico sin espacios para usuario
@@ -195,7 +192,12 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores
 
         private void CmbRol_SelectedIndexChanged(object sender, EventArgs e)
         {
-            ValidarCompatibilidadRol();
+            if (cmbTipoRegistro.SelectedIndex > 0 && cmbRol.SelectedIndex > 0)
+            {
+                bool incompatible = cmbTipoRegistro.Text.Trim().ToLower().Contains("interno") &&
+                                    cmbRol.Text.Trim().ToLower().Contains("lector");
+                errorProvider1.SetError(cmbRol, incompatible ? "Un registro interno no es compatible con el rol de lector." : "");
+            }
         }
 
         private void ValidarCompatibilidadRol()
@@ -243,6 +245,175 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.GestionUsuariosLectores
 
 
 
+        }
+
+        private void txtNombreCompleto_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (!char.IsControl(e.KeyChar) && !char.IsLetter(e.KeyChar) && !char.IsWhiteSpace(e.KeyChar))
+            {
+                e.Handled = true;
+            }
+        }
+
+        private void txtNombreCompleto_Validating(object sender, CancelEventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(txtNombreCompleto.Text))
+            {
+                errorProvider1.SetError(txtNombreCompleto, "El nombre completo es obligatorio.");
+                e.Cancel = true;
+            }
+            else
+            {
+                errorProvider1.SetError(txtNombreCompleto, "");
+            }
+        }
+
+        private void txtDocumento_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (!char.IsControl(e.KeyChar) && !char.IsDigit(e.KeyChar))
+            {
+                e.Handled = true;
+            }
+        }
+
+        private void txtDocumento_Validating_1(object sender, CancelEventArgs e)
+        {
+            string doc = txtDocumento.Text.Trim();
+            if (string.IsNullOrWhiteSpace(doc))
+            {
+                errorProvider1.SetError(txtDocumento, "El documento es obligatorio.");
+                e.Cancel = true;
+            }
+            else if (doc.Length < 10)
+            {
+                errorProvider1.SetError(txtDocumento, "Ingrese un documento válido (mínimo 10 dígitos).");
+                e.Cancel = true;
+            }
+            else
+            {
+                errorProvider1.SetError(txtDocumento, "");
+            }
+        }
+
+        private void txtCorreo_Validating_1(object sender, CancelEventArgs e)
+        {
+            string correo = txtCorreo.Text.Trim();
+            string patron = @"^[^@\s]+@[^@\s]+\.[^@\s]+$";
+
+            if (string.IsNullOrWhiteSpace(correo))
+            {
+                errorProvider1.SetError(txtCorreo, "El correo electrónico es obligatorio.");
+                e.Cancel = true;
+            }
+            else if (!Regex.IsMatch(correo, patron))
+            {
+                errorProvider1.SetError(txtCorreo, "Ingrese un correo electrónico válido.");
+                e.Cancel = true;
+            }
+            else
+            {
+                errorProvider1.SetError(txtCorreo, "");
+            }
+        }
+
+        private void txtTelefono_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (!char.IsControl(e.KeyChar) && !char.IsDigit(e.KeyChar))
+            {
+                e.Handled = true;
+            }
+        }
+
+        private void txtUsuario_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (!char.IsControl(e.KeyChar) && !char.IsLetterOrDigit(e.KeyChar))
+            {
+                e.Handled = true;
+            }
+        }
+
+        private void txtUsuario_Validating(object sender, CancelEventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(txtUsuario.Text))
+            {
+                errorProvider1.SetError(txtUsuario, "El nombre de usuario es obligatorio.");
+                e.Cancel = true;
+            }
+            else
+            {
+                errorProvider1.SetError(txtUsuario, "");
+            }
+        }
+
+        private void cmbTipoRegistro_SelectedIndexChanged_1(object sender, EventArgs e)
+        {
+            bool esInterno = cmbTipoRegistro.Text.Trim().ToLower().Contains("interno");
+            txtCodigoCredencial.Enabled = !esInterno;
+            dtpFechaEmision.Enabled = !esInterno;
+
+            if (esInterno)
+            {
+                txtCodigoCredencial.Clear();
+                errorProvider1.SetError(txtCodigoCredencial, "");
+            }
+
+            if (cmbTipoRegistro.SelectedIndex > 0 && cmbRol.SelectedIndex > 0)
+            {
+                bool incompatible = esInterno && cmbRol.Text.Trim().ToLower().Contains("lector");
+                errorProvider1.SetError(cmbRol, incompatible ? "Un registro interno no es compatible con el rol de lector." : "");
+            }
+        }
+
+        private void cmbTipoRegistro_Validating(object sender, CancelEventArgs e)
+        {
+            if (cmbTipoRegistro.SelectedIndex <= 0)
+            {
+                errorProvider1.SetError(cmbTipoRegistro, "Seleccione un tipo de registro.");
+                e.Cancel = true;
+            }
+            else
+            {
+                errorProvider1.SetError(cmbTipoRegistro, "");
+            }
+        }
+
+        private void cmbRol_Validating(object sender, CancelEventArgs e)
+        {
+            if (cmbRol.SelectedIndex <= 0)
+            {
+                errorProvider1.SetError(cmbRol, "Seleccione un rol.");
+                e.Cancel = true;
+            }
+            else
+            {
+                errorProvider1.SetError(cmbRol, "");
+            }
+        }
+
+        private void txtEstadoLector_Validating(object sender, CancelEventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(txtEstadoLector.Text))
+            {
+                errorProvider1.SetError(txtEstadoLector, "El estado inicial del lector es obligatorio.");
+                e.Cancel = true;
+            }
+            else
+            {
+                errorProvider1.SetError(txtEstadoLector, "");
+            }
+        }
+
+        private void btnRegistrar_Click_1(object sender, EventArgs e)
+        {
+            if (!this.ValidateChildren())
+            {
+                MessageBox.Show("Revise los campos marcados antes de continuar.", "Validación",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            MessageBox.Show("Validaciones correctas.", "Éxito",
+                MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
     }
 }
