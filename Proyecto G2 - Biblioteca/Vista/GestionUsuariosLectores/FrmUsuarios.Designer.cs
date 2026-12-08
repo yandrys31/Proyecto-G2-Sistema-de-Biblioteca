@@ -34,14 +34,6 @@
             DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
             pnlContenedor = new Panel();
-            btnRolesAccesos = new Button();
-            panel3 = new Panel();
-            label4 = new Label();
-            label3 = new Label();
-            label2 = new Label();
-            btnUsuariosLectores = new Button();
-            pnlVistaUsuarios = new Panel();
-            panel11 = new Panel();
             pnlVistaRoles = new Panel();
             panel12 = new Panel();
             dgvPermisosRol = new DataGridView();
@@ -50,6 +42,14 @@
             dataGridViewTextBoxColumn3 = new DataGridViewTextBoxColumn();
             dataGridViewTextBoxColumn4 = new DataGridViewTextBoxColumn();
             label19 = new Label();
+            btnRolesAccesos = new Button();
+            panel3 = new Panel();
+            label4 = new Label();
+            label3 = new Label();
+            label2 = new Label();
+            btnUsuariosLectores = new Button();
+            pnlVistaUsuarios = new Panel();
+            panel11 = new Panel();
             pictureBox4 = new PictureBox();
             btnEliminar = new Button();
             pictureBox3 = new PictureBox();
@@ -92,12 +92,12 @@
             label10 = new Label();
             label6 = new Label();
             pnlContenedor.SuspendLayout();
-            panel3.SuspendLayout();
-            pnlVistaUsuarios.SuspendLayout();
-            panel11.SuspendLayout();
             pnlVistaRoles.SuspendLayout();
             panel12.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dgvPermisosRol).BeginInit();
+            panel3.SuspendLayout();
+            pnlVistaUsuarios.SuspendLayout();
+            panel11.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
@@ -124,6 +124,111 @@
             pnlContenedor.Name = "pnlContenedor";
             pnlContenedor.Size = new Size(1201, 840);
             pnlContenedor.TabIndex = 2;
+            // 
+            // pnlVistaRoles
+            // 
+            pnlVistaRoles.Controls.Add(panel12);
+            pnlVistaRoles.Location = new Point(3, 200);
+            pnlVistaRoles.Name = "pnlVistaRoles";
+            pnlVistaRoles.Size = new Size(1192, 628);
+            pnlVistaRoles.TabIndex = 17;
+            // 
+            // panel12
+            // 
+            panel12.BackColor = Color.White;
+            panel12.Controls.Add(dgvPermisosRol);
+            panel12.Controls.Add(label19);
+            panel12.Location = new Point(3, 15);
+            panel12.Name = "panel12";
+            panel12.Size = new Size(1172, 583);
+            panel12.TabIndex = 34;
+            // 
+            // dgvPermisosRol
+            // 
+            dgvPermisosRol.AllowUserToAddRows = false;
+            dgvPermisosRol.AllowUserToDeleteRows = false;
+            dataGridViewCellStyle1.BackColor = Color.WhiteSmoke;
+            dgvPermisosRol.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dgvPermisosRol.BackgroundColor = SystemColors.Window;
+            dgvPermisosRol.BorderStyle = BorderStyle.None;
+            dgvPermisosRol.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
+            dgvPermisosRol.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = Color.LightSteelBlue;
+            dataGridViewCellStyle2.Font = new Font("Mongolian Baiti", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle2.ForeColor = Color.Black;
+            dataGridViewCellStyle2.SelectionBackColor = Color.LightSteelBlue;
+            dataGridViewCellStyle2.SelectionForeColor = Color.Black;
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.True;
+            dgvPermisosRol.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dgvPermisosRol.ColumnHeadersHeight = 32;
+            dgvPermisosRol.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            dgvPermisosRol.Columns.AddRange(new DataGridViewColumn[] { dataGridViewTextBoxColumn1, dataGridViewTextBoxColumn2, dataGridViewTextBoxColumn3, dataGridViewTextBoxColumn4 });
+            dgvPermisosRol.EnableHeadersVisualStyles = false;
+            dgvPermisosRol.GridColor = SystemColors.ButtonHighlight;
+            dgvPermisosRol.Location = new Point(3, 66);
+            dgvPermisosRol.MultiSelect = false;
+            dgvPermisosRol.Name = "dgvPermisosRol";
+            dgvPermisosRol.ReadOnly = true;
+            dgvPermisosRol.RowHeadersVisible = false;
+            dgvPermisosRol.RowHeadersWidth = 51;
+            dgvPermisosRol.RowTemplate.Height = 28;
+            dgvPermisosRol.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvPermisosRol.Size = new Size(1166, 517);
+            dgvPermisosRol.TabIndex = 28;
+            dgvPermisosRol.CellClick += dgvPermisosRol_CellClick;
+            dgvPermisosRol.SelectionChanged += DgvPermisosRol_SelectionChanged;
+            // 
+            // dataGridViewTextBoxColumn1
+            // 
+            dataGridViewTextBoxColumn1.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
+            dataGridViewTextBoxColumn1.FillWeight = 93.8502655F;
+            dataGridViewTextBoxColumn1.HeaderText = "Funcion del sistema";
+            dataGridViewTextBoxColumn1.MinimumWidth = 6;
+            dataGridViewTextBoxColumn1.Name = "dataGridViewTextBoxColumn1";
+            dataGridViewTextBoxColumn1.ReadOnly = true;
+            dataGridViewTextBoxColumn1.Width = 750;
+            // 
+            // dataGridViewTextBoxColumn2
+            // 
+            dataGridViewTextBoxColumn2.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
+            dataGridViewTextBoxColumn2.FillWeight = 7.159712F;
+            dataGridViewTextBoxColumn2.HeaderText = "Administrador";
+            dataGridViewTextBoxColumn2.MinimumWidth = 6;
+            dataGridViewTextBoxColumn2.Name = "dataGridViewTextBoxColumn2";
+            dataGridViewTextBoxColumn2.ReadOnly = true;
+            dataGridViewTextBoxColumn2.Width = 150;
+            // 
+            // dataGridViewTextBoxColumn3
+            // 
+            dataGridViewTextBoxColumn3.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
+            dataGridViewTextBoxColumn3.FillWeight = 5.96642637F;
+            dataGridViewTextBoxColumn3.HeaderText = "Bibliotecario";
+            dataGridViewTextBoxColumn3.MinimumWidth = 6;
+            dataGridViewTextBoxColumn3.Name = "dataGridViewTextBoxColumn3";
+            dataGridViewTextBoxColumn3.ReadOnly = true;
+            dataGridViewTextBoxColumn3.Width = 150;
+            // 
+            // dataGridViewTextBoxColumn4
+            // 
+            dataGridViewTextBoxColumn4.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
+            dataGridViewTextBoxColumn4.FillWeight = 3.579856F;
+            dataGridViewTextBoxColumn4.HeaderText = "Lector";
+            dataGridViewTextBoxColumn4.MinimumWidth = 6;
+            dataGridViewTextBoxColumn4.Name = "dataGridViewTextBoxColumn4";
+            dataGridViewTextBoxColumn4.ReadOnly = true;
+            dataGridViewTextBoxColumn4.Width = 150;
+            // 
+            // label19
+            // 
+            label19.AutoSize = true;
+            label19.Font = new Font("Arial Rounded MT Bold", 13.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label19.ForeColor = Color.FromArgb(54, 73, 99);
+            label19.Location = new Point(23, 22);
+            label19.Name = "label19";
+            label19.Size = new Size(195, 27);
+            label19.TabIndex = 27;
+            label19.Text = "Permisos por rol";
             // 
             // btnRolesAccesos
             // 
@@ -236,110 +341,6 @@
             panel11.Size = new Size(1143, 360);
             panel11.TabIndex = 33;
             // 
-            // pnlVistaRoles
-            // 
-            pnlVistaRoles.Controls.Add(panel12);
-            pnlVistaRoles.Location = new Point(3, 209);
-            pnlVistaRoles.Name = "pnlVistaRoles";
-            pnlVistaRoles.Size = new Size(1192, 628);
-            pnlVistaRoles.TabIndex = 17;
-            // 
-            // panel12
-            // 
-            panel12.BackColor = Color.White;
-            panel12.Controls.Add(dgvPermisosRol);
-            panel12.Controls.Add(label19);
-            panel12.Location = new Point(3, 15);
-            panel12.Name = "panel12";
-            panel12.Size = new Size(1172, 583);
-            panel12.TabIndex = 34;
-            // 
-            // dgvPermisosRol
-            // 
-            dgvPermisosRol.AllowUserToAddRows = false;
-            dgvPermisosRol.AllowUserToDeleteRows = false;
-            dataGridViewCellStyle1.BackColor = Color.WhiteSmoke;
-            dgvPermisosRol.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
-            dgvPermisosRol.BackgroundColor = SystemColors.Window;
-            dgvPermisosRol.BorderStyle = BorderStyle.None;
-            dgvPermisosRol.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
-            dgvPermisosRol.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = Color.LightSteelBlue;
-            dataGridViewCellStyle2.Font = new Font("Mongolian Baiti", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle2.ForeColor = Color.Black;
-            dataGridViewCellStyle2.SelectionBackColor = Color.LightSteelBlue;
-            dataGridViewCellStyle2.SelectionForeColor = Color.Black;
-            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.True;
-            dgvPermisosRol.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
-            dgvPermisosRol.ColumnHeadersHeight = 32;
-            dgvPermisosRol.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            dgvPermisosRol.Columns.AddRange(new DataGridViewColumn[] { dataGridViewTextBoxColumn1, dataGridViewTextBoxColumn2, dataGridViewTextBoxColumn3, dataGridViewTextBoxColumn4 });
-            dgvPermisosRol.EnableHeadersVisualStyles = false;
-            dgvPermisosRol.GridColor = SystemColors.ButtonHighlight;
-            dgvPermisosRol.Location = new Point(3, 66);
-            dgvPermisosRol.MultiSelect = false;
-            dgvPermisosRol.Name = "dgvPermisosRol";
-            dgvPermisosRol.ReadOnly = true;
-            dgvPermisosRol.RowHeadersVisible = false;
-            dgvPermisosRol.RowHeadersWidth = 51;
-            dgvPermisosRol.RowTemplate.Height = 28;
-            dgvPermisosRol.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvPermisosRol.Size = new Size(1166, 517);
-            dgvPermisosRol.TabIndex = 28;
-            dgvPermisosRol.SelectionChanged += dgvPermisosRol_SelectionChanged_1;
-            // 
-            // dataGridViewTextBoxColumn1
-            // 
-            dataGridViewTextBoxColumn1.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
-            dataGridViewTextBoxColumn1.FillWeight = 93.8502655F;
-            dataGridViewTextBoxColumn1.HeaderText = "Funcion del sistema";
-            dataGridViewTextBoxColumn1.MinimumWidth = 6;
-            dataGridViewTextBoxColumn1.Name = "dataGridViewTextBoxColumn1";
-            dataGridViewTextBoxColumn1.ReadOnly = true;
-            dataGridViewTextBoxColumn1.Width = 750;
-            // 
-            // dataGridViewTextBoxColumn2
-            // 
-            dataGridViewTextBoxColumn2.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
-            dataGridViewTextBoxColumn2.FillWeight = 7.159712F;
-            dataGridViewTextBoxColumn2.HeaderText = "Administrador";
-            dataGridViewTextBoxColumn2.MinimumWidth = 6;
-            dataGridViewTextBoxColumn2.Name = "dataGridViewTextBoxColumn2";
-            dataGridViewTextBoxColumn2.ReadOnly = true;
-            dataGridViewTextBoxColumn2.Width = 150;
-            // 
-            // dataGridViewTextBoxColumn3
-            // 
-            dataGridViewTextBoxColumn3.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
-            dataGridViewTextBoxColumn3.FillWeight = 5.96642637F;
-            dataGridViewTextBoxColumn3.HeaderText = "Bibliotecario";
-            dataGridViewTextBoxColumn3.MinimumWidth = 6;
-            dataGridViewTextBoxColumn3.Name = "dataGridViewTextBoxColumn3";
-            dataGridViewTextBoxColumn3.ReadOnly = true;
-            dataGridViewTextBoxColumn3.Width = 150;
-            // 
-            // dataGridViewTextBoxColumn4
-            // 
-            dataGridViewTextBoxColumn4.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
-            dataGridViewTextBoxColumn4.FillWeight = 3.579856F;
-            dataGridViewTextBoxColumn4.HeaderText = "Lector";
-            dataGridViewTextBoxColumn4.MinimumWidth = 6;
-            dataGridViewTextBoxColumn4.Name = "dataGridViewTextBoxColumn4";
-            dataGridViewTextBoxColumn4.ReadOnly = true;
-            dataGridViewTextBoxColumn4.Width = 150;
-            // 
-            // label19
-            // 
-            label19.AutoSize = true;
-            label19.Font = new Font("Arial Rounded MT Bold", 13.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label19.ForeColor = Color.FromArgb(54, 73, 99);
-            label19.Location = new Point(23, 22);
-            label19.Name = "label19";
-            label19.Size = new Size(195, 27);
-            label19.TabIndex = 27;
-            label19.Text = "Permisos por rol";
-            // 
             // pictureBox4
             // 
             pictureBox4.BackColor = Color.Brown;
@@ -416,6 +417,7 @@
             btnRegistrar.TabIndex = 29;
             btnRegistrar.Text = "     Registrar";
             btnRegistrar.UseVisualStyleBackColor = false;
+            btnRegistrar.Click += btnRegistrar_Click_1;
             // 
             // dgvDirectorio
             // 
@@ -804,16 +806,16 @@
             Text = "FrmUsuarios";
             Load += FrmRegistro_Load;
             pnlContenedor.ResumeLayout(false);
+            pnlVistaRoles.ResumeLayout(false);
+            panel12.ResumeLayout(false);
+            panel12.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvPermisosRol).EndInit();
             panel3.ResumeLayout(false);
             panel3.PerformLayout();
             pnlVistaUsuarios.ResumeLayout(false);
             pnlVistaUsuarios.PerformLayout();
             panel11.ResumeLayout(false);
             panel11.PerformLayout();
-            pnlVistaRoles.ResumeLayout(false);
-            panel12.ResumeLayout(false);
-            panel12.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvPermisosRol).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
