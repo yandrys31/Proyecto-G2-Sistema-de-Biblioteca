@@ -66,5 +66,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista
                 txtUsuario.Focus();
             }
         }
+
+       
     }
 }

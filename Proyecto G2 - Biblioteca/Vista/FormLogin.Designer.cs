@@ -30,6 +30,7 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormLogin));
             pnlContenedor = new Panel();
+            panel3 = new Panel();
             label8 = new Label();
             label7 = new Label();
             label6 = new Label();
@@ -51,7 +52,9 @@
             panel1 = new Panel();
             pictureBox3 = new PictureBox();
             txtUsuario = new TextBox();
+            label11 = new Label();
             pnlContenedor.SuspendLayout();
+            panel3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
             panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
@@ -65,6 +68,7 @@
             // pnlContenedor
             // 
             pnlContenedor.BackColor = Color.FromArgb(246, 241, 231);
+            pnlContenedor.Controls.Add(panel3);
             pnlContenedor.Controls.Add(label8);
             pnlContenedor.Controls.Add(label7);
             pnlContenedor.Controls.Add(label6);
@@ -82,26 +86,32 @@
             pnlContenedor.Name = "pnlContenedor";
             pnlContenedor.Size = new Size(1051, 630);
             pnlContenedor.TabIndex = 1;
-         
+            // 
+            // panel3
+            // 
+            panel3.Controls.Add(label11);
+            panel3.Location = new Point(734, 4);
+            panel3.Name = "panel3";
+            panel3.Size = new Size(311, 30);
+            panel3.TabIndex = 15;
             // 
             // label8
             // 
             label8.AutoSize = true;
             label8.Font = new Font("Segoe Fluent Icons", 30F, FontStyle.Bold);
             label8.ForeColor = Color.FromArgb(184, 137, 59);
-            label8.Location = new Point(575, 20);
+            label8.Location = new Point(575, 33);
             label8.Name = "label8";
             label8.Size = new Size(28, 40);
             label8.TabIndex = 11;
             label8.Text = "-";
-           
             // 
             // label7
             // 
             label7.AutoSize = true;
             label7.Font = new Font("Segoe Fluent Icons", 9F, FontStyle.Bold);
             label7.ForeColor = Color.FromArgb(31, 58, 95);
-            label7.Location = new Point(603, 44);
+            label7.Location = new Point(603, 57);
             label7.Name = "label7";
             label7.Size = new Size(157, 12);
             label7.TabIndex = 10;
@@ -185,7 +195,6 @@
             pnlHeader.Name = "pnlHeader";
             pnlHeader.Size = new Size(525, 634);
             pnlHeader.TabIndex = 0;
-           
             // 
             // pictureBox2
             // 
@@ -208,7 +217,6 @@
             label4.Size = new Size(196, 34);
             label4.TabIndex = 9;
             label4.Text = "Lumina Libros";
-        
             // 
             // label3
             // 
@@ -247,7 +255,7 @@
             label1.AutoSize = true;
             label1.Font = new Font("Baskerville Old Face", 35F, FontStyle.Bold);
             label1.ForeColor = Color.FromArgb(31, 58, 95);
-            label1.Location = new Point(603, 134);
+            label1.Location = new Point(593, 134);
             label1.Name = "label1";
             label1.Size = new Size(265, 53);
             label1.TabIndex = 0;
@@ -326,6 +334,17 @@
             txtUsuario.TabIndex = 1;
             txtUsuario.KeyPress += txtUsuario_KeyPress_1;
             // 
+            // label11
+            // 
+            label11.AutoSize = true;
+            label11.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label11.ForeColor = SystemColors.ControlText;
+            label11.Location = new Point(3, 8);
+            label11.Name = "label11";
+            label11.Size = new Size(305, 15);
+            label11.TabIndex = 14;
+            label11.Text = "Acesso de prueba  Usuario: admin / Contraseña: admin";
+            // 
             // FormLogin
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -342,6 +361,8 @@
             Load += FormLogin_Load;
             pnlContenedor.ResumeLayout(false);
             pnlContenedor.PerformLayout();
+            panel3.ResumeLayout(false);
+            panel3.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
             panel2.ResumeLayout(false);
             panel2.PerformLayout();
@@ -380,5 +401,7 @@
         private Label label6;
         private Label label7;
         private Label label8;
+        private Panel panel3;
+        private Label label11;
     }
 }

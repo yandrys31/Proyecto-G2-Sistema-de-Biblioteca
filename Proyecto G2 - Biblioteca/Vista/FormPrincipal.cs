@@ -44,10 +44,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
         // EVENTOS DEL MENÚ
         // =====================================================================
 
-        private void mnuLibrosGestion_Click(object sender, EventArgs e)
-        {
-            AbrirFormularioHijo(new FrmGestionLibros());
-        }
+
 
 
 
@@ -85,6 +82,11 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
         private void catalogosToolStripMenuItem_Click(object sender, EventArgs e)
         {
             AbrirFormularioHijo(new FrmReportes());
+        }
+
+        private void mnuLibros_Click(object sender, EventArgs e)
+        {
+            AbrirFormularioHijo(new FrmGestionLibros());
         }
     }
 }

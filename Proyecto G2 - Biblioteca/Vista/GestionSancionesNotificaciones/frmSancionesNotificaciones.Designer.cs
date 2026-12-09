@@ -73,7 +73,6 @@
             btnCalcular = new Button();
             btnCrear = new Button();
             btnActualizar = new Button();
-            btnCerrar = new Button();
             btnLimpiar = new Button();
             btnEliminar = new Button();
             picReferencia = new PictureBox();
@@ -120,7 +119,6 @@
             panel1.Name = "panel1";
             panel1.Size = new Size(1187, 761);
             panel1.TabIndex = 4;
-        
             // 
             // panel4
             // 
@@ -352,7 +350,6 @@
             panel5.Controls.Add(btnCalcular);
             panel5.Controls.Add(btnCrear);
             panel5.Controls.Add(btnActualizar);
-            panel5.Controls.Add(btnCerrar);
             panel5.Controls.Add(btnLimpiar);
             panel5.Controls.Add(btnEliminar);
             panel5.Controls.Add(picReferencia);
@@ -575,25 +572,13 @@
             btnActualizar.UseVisualStyleBackColor = true;
             btnActualizar.Click += btnActualizar_Click;
             // 
-            // btnCerrar
-            // 
-            btnCerrar.FlatStyle = FlatStyle.Popup;
-            btnCerrar.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
-            btnCerrar.Location = new Point(1021, 256);
-            btnCerrar.Name = "btnCerrar";
-            btnCerrar.Size = new Size(105, 38);
-            btnCerrar.TabIndex = 96;
-            btnCerrar.Text = "Cerrar";
-            btnCerrar.UseVisualStyleBackColor = true;
-            btnCerrar.Click += btnCerrar_Click;
-            // 
             // btnLimpiar
             // 
             btnLimpiar.BackColor = Color.DimGray;
             btnLimpiar.FlatStyle = FlatStyle.Popup;
             btnLimpiar.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
             btnLimpiar.ForeColor = Color.White;
-            btnLimpiar.Location = new Point(898, 256);
+            btnLimpiar.Location = new Point(1016, 256);
             btnLimpiar.Name = "btnLimpiar";
             btnLimpiar.Size = new Size(110, 38);
             btnLimpiar.TabIndex = 95;
@@ -607,7 +592,7 @@
             btnEliminar.FlatStyle = FlatStyle.Popup;
             btnEliminar.Font = new Font("Microsoft Tai Le", 7.8F, FontStyle.Bold);
             btnEliminar.ForeColor = Color.White;
-            btnEliminar.Location = new Point(775, 256);
+            btnEliminar.Location = new Point(893, 256);
             btnEliminar.Name = "btnEliminar";
             btnEliminar.Size = new Size(110, 38);
             btnEliminar.TabIndex = 94;
@@ -827,7 +812,6 @@
         private Button btnActualizar;
         private Button btnEliminar;
         private Button btnLimpiar;
-        private Button btnCerrar;
         private Panel panel4;
         private Label label4;
         private Label label3;

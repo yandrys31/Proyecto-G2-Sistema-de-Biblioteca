@@ -38,10 +38,10 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
             RedondeoHelper.Redondear(btnCalcular, 15);
             RedondeoHelper.Redondear(btnEliminar, 15);
             RedondeoHelper.Redondear(btnLimpiar, 15);
-            RedondeoHelper.Redondear(btnCerrar, 15);
+           
 
             this.AutoValidate = AutoValidate.EnableAllowFocusChange;
-            btnCerrar.CausesValidation = false;
+
             btnLimpiar.CausesValidation = false;
 
             btnActualizar.Enabled = false;
@@ -395,7 +395,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
 
         private void txtUsuario_Leave(object sender, EventArgs e)
         {
-            if (omitirSalida || btnCerrar.Focused || btnLimpiar.Focused) return;
+            if (omitirSalida  || btnLimpiar.Focused) return;
 
             string usuario = txtUsuario.Text.Trim();
 
@@ -431,7 +431,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
 
         private void txtLibro_Leave(object sender, EventArgs e)
         {
-            if (omitirSalida || btnCerrar.Focused || btnLimpiar.Focused) return;
+            if (omitirSalida  || btnLimpiar.Focused) return;
 
             string libro = txtLibro.Text.Trim();
             if (string.IsNullOrWhiteSpace(libro))
@@ -490,7 +490,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vista.Sanciones_y_notificaciones
 
         private void txtMontoMulta_Leave(object sender, EventArgs e)
         {
-            if (omitirSalida || btnCerrar.Focused || btnLimpiar.Focused) return;
+            if (omitirSalida || btnLimpiar.Focused) return;
 
             decimal monto = ObtenerMontoDecimal();
             if (monto > 9999.99m) monto = 9999.99m;

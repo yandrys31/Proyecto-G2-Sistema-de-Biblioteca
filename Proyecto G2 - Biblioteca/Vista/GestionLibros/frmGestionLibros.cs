@@ -11,9 +11,14 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
         private readonly List<string[]> libros = new List<string[]>();
         private int idSeleccionado = 0;
 
+        // Bandera para evitar que el mensaje salte en bucle si te vas a otra ventana
+        private bool isbnYaFueValidado = false;
+
         public FrmGestionLibros()
         {
             InitializeComponent();
+            // Evita que el formulario bloquee la salida
+            this.AutoValidate = AutoValidate.EnableAllowFocusChange;
         }
 
         // ===================== CARGA DEL FORMULARIO =====================
@@ -35,16 +40,13 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             RedondeoHelper.Redondear(btnLimpiar, 15);
             RedondeoHelper.Redondear(btnEliminar, 15);
 
-            // Configuración de botones
             btnActualizar.Enabled = false;
             btnEliminar.Enabled = false;
 
-            // Carga de datos en ComboBox
             cboAutor.Items.AddRange(new string[] { "Gabriel García Márquez", "Jorge Icaza", "Isabel Allende" });
             cboCategoria.Items.AddRange(new string[] { "Novela", "Ciencia", "Historia" });
             cboEditorial.Items.AddRange(new string[] { "Planeta", "Alfaguara", "Santillana" });
 
-            // Propiedades de los controles
             cboAutor.DropDownStyle = ComboBoxStyle.DropDownList;
             cboCategoria.DropDownStyle = ComboBoxStyle.DropDownList;
             cboEditorial.DropDownStyle = ComboBoxStyle.DropDownList;
@@ -57,7 +59,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             nudEjemplares.Maximum = 10000;
             chkDisponible.Enabled = false;
 
-            // Configuración del DataGridView
             dgvLibros.ReadOnly = true;
             dgvLibros.AllowUserToAddRows = false;
             dgvLibros.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
@@ -65,7 +66,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             dgvLibros.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvLibros.RowHeadersVisible = false;
 
-            // Creación de columnas
             dgvLibros.Columns.Clear();
             dgvLibros.Columns.Add("Id", "Id");
             dgvLibros.Columns.Add("Isbn", "ISBN");
@@ -103,7 +103,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             MessageBox.Show("Libro registrado correctamente.", "Registro exitoso", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
-
         private void btnActualizar_Click_1(object sender, EventArgs e)
         {
             if (idSeleccionado == 0)
@@ -132,7 +131,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             LimpiarFormulario();
             MessageBox.Show("Libro modificado correctamente.", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
-
 
         private void btnEliminar_Click_1(object sender, EventArgs e)
         {
@@ -164,11 +162,8 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             LimpiarFormulario();
         }
 
-
-
         private void btnConsultar_Click(object sender, EventArgs e)
         {
-            // Validar que se haya ingresado un ISBN
             string isbnBuscar = txtIsbn.Text.Replace("-", "").Trim();
 
             if (string.IsNullOrWhiteSpace(isbnBuscar))
@@ -180,13 +175,10 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
 
             bool encontrado = false;
 
-            // Recorrer la lista de libros para buscar coincidencia
             foreach (string[] libro in libros)
             {
-                // Comparar el ISBN (ignorando guiones)
                 if (libro[1].Replace("-", "").Trim() == isbnBuscar)
                 {
-                    // Si se encuentra, cargar los datos en los controles
                     idSeleccionado = Convert.ToInt32(libro[0]);
                     txtTitulo.Text = libro[2];
                     cboAutor.SelectedItem = libro[3];
@@ -196,7 +188,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
                     nudEjemplares.Value = Convert.ToDecimal(libro[7]);
                     chkDisponible.Checked = libro[8] == "Sí";
 
-                    // Habilitar botones de modificar y eliminar
                     btnActualizar.Enabled = true;
                     btnEliminar.Enabled = true;
 
@@ -228,7 +219,8 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             dgvLibros.ClearSelection();
             txtIsbn.Focus();
 
-            // Deshabilitar botones al limpiar
+            isbnYaFueValidado = false; // Reseteamos la bandera al limpiar
+
             btnActualizar.Enabled = false;
             btnEliminar.Enabled = false;
         }
@@ -242,6 +234,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             }
         }
 
+        // VALIDACIÓN AL PRESIONAR REGISTRAR O ACTUALIZAR
         private bool ValidarFormulario()
         {
             string digitos = txtIsbn.Text.Replace("-", "").Trim();
@@ -291,18 +284,54 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
         }
 
         // =========================================================
-        // ========== EVENTOS DE VALIDACIÓN (PUNTO E) ==============
+        // ========== EVENTOS DE VALIDACIÓN EN TIEMPO REAL =========
         // =========================================================
 
         private void txtIsbn_KeyPress_1(object sender, KeyPressEventArgs e)
         {
+            // Bloquea letras y símbolos (solo deja números, guiones y borrar)
             if (!char.IsControl(e.KeyChar) && !char.IsDigit(e.KeyChar) && e.KeyChar != '-')
             {
                 e.Handled = true;
             }
         }
 
+        // VALIDACIÓN CUANDO SALES DEL CAMPO (Sin bloquear la navegación)
+        private void txtIsbn_Leave(object sender, EventArgs e)
+        {
+            string digitos = txtIsbn.Text.Replace("-", "").Trim();
 
+            // Si el campo está vacío, simplemente salimos y reseteamos
+            if (digitos.Length == 0)
+            {
+                isbnYaFueValidado = false;
+                return;
+            }
+
+            // Si NO tiene 10 ni 13 dígitos
+            if (digitos.Length != 10 && digitos.Length != 13)
+            {
+                // Si aún no le hemos mostrado el error en esta salida, se lo mostramos
+                if (!isbnYaFueValidado)
+                {
+                    MessageBox.Show("El identificador (ISBN) debe tener 10 o 13 dígitos.", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    isbnYaFueValidado = true; // Marcamos que ya se le avisó para que no salte en bucle
+                }
+                // NO PONGAS txtIsbn.Focus() AQUÍ
+            }
+            else
+            {
+                // Si tiene los dígitos correctos, reseteamos la bandera
+                isbnYaFueValidado = false;
+            }
+        }
+
+        // RESETEA LA BANDERA MIENTRAS EL USUARIO ESCRIBE
+        private void txtIsbn_TextChanged(object sender, EventArgs e)
+        {
+            // Cada vez que el usuario escriba o borre, reseteamos la bandera
+            isbnYaFueValidado = false;
+        }
 
         private void txtTitulo_KeyPress_1(object sender, KeyPressEventArgs e)
         {
@@ -365,7 +394,6 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             nudEjemplares.Value = Convert.ToDecimal(fila.Cells["Ejemplares"].Value);
             chkDisponible.Checked = fila.Cells["Disponible"].Value?.ToString() == "Sí";
 
-            // Habilitar botones al seleccionar
             btnActualizar.Enabled = true;
             btnEliminar.Enabled = true;
         }
@@ -395,7 +423,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             }
         }
 
-        private void cboCategoria_SelectedIndexChanged(object sender, EventArgs e)
+        private void cboCategoria_SelectedIndexChanged_1(object sender, EventArgs e)
         {
             if (cboCategoria.SelectedIndex != -1)
             {
