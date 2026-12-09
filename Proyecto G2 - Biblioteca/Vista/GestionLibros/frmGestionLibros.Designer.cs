@@ -113,7 +113,7 @@
             txtIsbn.Size = new Size(346, 18);
             txtIsbn.TabIndex = 1;
             txtIsbn.KeyPress += txtIsbn_KeyPress_1;
-            txtIsbn.Leave += txtIsbn_Leave_1;
+           
             // 
             // lblTitulo
             // 

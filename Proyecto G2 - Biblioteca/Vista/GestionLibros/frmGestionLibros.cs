@@ -302,21 +302,7 @@ namespace Proyecto_G2___Yandry_Cepeda.Vistas
             }
         }
 
-        private void txtIsbn_Leave_1(object sender, EventArgs e)
-        {
-            string digitos = txtIsbn.Text.Replace("-", "").Trim();
 
-            if (digitos == "")
-            {
-                MessageBox.Show("El ISBN es obligatorio.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                txtIsbn.Focus();
-            }
-            else if (digitos.Length != 10 && digitos.Length != 13)
-            {
-                MessageBox.Show("El ISBN debe tener 10 o 13 dígitos.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                txtIsbn.Focus();
-            }
-        }
 
         private void txtTitulo_KeyPress_1(object sender, KeyPressEventArgs e)
         {
